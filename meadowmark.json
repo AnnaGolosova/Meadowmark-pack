@@ -1,12 +1,12 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "server": "silentserver.serv.gs:25570",
-  "commit": "c7a9c8d",
+  "commit": "738dfe9",
   "launcher": {
-    "version": "0.1.5",
-    "url": "https://github.com/AnnaGolosova/Meadowmark-pack/releases/download/launcher-v0.1.5/Meadowmark.exe",
-    "sha256": "bf2bd0034d1756d5b352ddb81981c222e5a311d2e25b4e8a0ae3db9680b2f3ed"
+    "version": "0.1.6",
+    "url": "https://github.com/AnnaGolosova/Meadowmark-pack/releases/download/launcher-v0.1.6/Meadowmark.exe",
+    "sha256": "81a2dc885dcf12b1f7c04d5424c2a5619752a061e6e1447a1ffe45d3ef54b168"
   }
 }

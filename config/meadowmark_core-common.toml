@@ -11,4 +11,4 @@
 	#On the server: turn away players whose pack version differs from packVersion below.
 	checkVersion = true
 	#Version of the Meadowmark pack, the same as `version` in pack/pack.toml (CI checks it).
-	packVersion = "0.2.0"
+	packVersion = "0.3.0"

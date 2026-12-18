@@ -6,7 +6,7 @@ hash = "bc4e46abb3ad48c5d9543450e7866c123af5500ceb98cd86c77e47598e146429"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "4fa93000d07cb2a7361200009afc5489b6e32716e388135adc3f79e4e3fc8b5f"
+hash = "406e0a8a0876b978d66083baac026c84c09eef3598f9999b394731cb84e562ff"
 
 [[files]]
 file = "config/coldsweat/client.toml"
@@ -81,6 +81,10 @@ file = "config/guardvillagers-common.toml"
 hash = "b52ee7a55c2dacd06db31948102e8ffd3081b217fe7c9f57683e68cb31939c44"
 
 [[files]]
+file = "config/jeresources-common.toml"
+hash = "8f60f130070888ec0381be7438fbd152a6fabd0d16e062efcc08be40493ced16"
+
+[[files]]
 file = "config/lc_ftb_hook-server.toml"
 hash = "aa20925498a12a858bcbbe7e887d8cabe85392a910a5c4567652a99de9da6c93"
 
@@ -94,7 +98,7 @@ hash = "3d56cfb892593814611f4e6695a0cbda63b3d46580f4f736aabe608cf9ab6994"
 
 [[files]]
 file = "config/meadowmark_core-common.toml"
-hash = "2eccec95ec59227d3af42c721ed4d792531690aa79df185fed6d6042c90c2f0f"
+hash = "d8b4c03c4da0353cd737c544dfa9e395f45635df9810e8ef32160af6bd49e8b9"
 
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/meadowmark/function/rules.mcfunction"
@@ -116,6 +120,10 @@ hash = "e4c50e4f1462a8de626bd6d2c609b08b93479d98be2148f2d9b96b75913522ce"
 file = "config/paxi/resourcepacks/crop-foliage-variations.pw.toml"
 hash = "6033f028b84104c67a9922174b8e76d5b757b846b3f6242fae65818ea57de847"
 metafile = true
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/animalhusbandry/lang/ru_ru.json"
+hash = "06df44c3adcad2dbf6c7a9b8a5d70640e3e442230ee3ed1b238c69e1a33b0f3f"
 
 [[files]]
 file = "config/paxi/resourcepacks/meadowmark/assets/countryroads/lang/ru_ru.json"
@@ -152,6 +160,14 @@ hash = "721b7e5b204e5bf28c2a4c45e5e2da8e0767071fb0600e9834a218bdd3d66f12"
 [[files]]
 file = "kubejs/client_scripts/meadowmark_troughs.js"
 hash = "46fd57fef19d7a4c119d39373b9cadacb03a80ee13f9e7cc057d4b027512d20b"
+
+[[files]]
+file = "kubejs/server_scripts/meadowmark_item_cleanup.js"
+hash = "d54dc609a58e70bf60e8fde66ef043cbd5baf3bca7976fe7e4b0d0923371f5fb"
+
+[[files]]
+file = "kubejs/server_scripts/meadowmark_spawn_safety.js"
+hash = "2bc25c551993b3cb741064d85bd1af82a13f7cfb5fa4f7c0a6cecdede3b2c214"
 
 [[files]]
 file = "kubejs/server_scripts/meadowmark_troughs.js"
