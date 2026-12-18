@@ -169,7 +169,7 @@
 					id: "3E7DFC27E0F0C2A1"
 					item: {
 						count: 1
-						id: "bakery:dough"
+						id: "farm_and_charm:dough"
 					}
 					type: "item"
 					count: 4L

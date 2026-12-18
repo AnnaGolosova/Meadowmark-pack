@@ -46,7 +46,7 @@ hash = "c117f0fd0c6ac52031f1323d9ea26fd7562ffca85a37961319eec4b4f1324e1e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kitchen.snbt"
-hash = "88e24bbfea9c21a8529d411bf7ab257f479603b821d3214cf54062bca8a0b4ec"
+hash = "72fa2ee20d6fcf93089b5a9fcb7b2f5c1d069ccddfd209e247346248d430a972"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/travel.snbt"
@@ -66,11 +66,11 @@ hash = "baa45686808fad90448052aee88020a366cfa92eb3e0dcf3e2996d5ffa032650"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "251c9076a5d831579c3b0a7bf107ccfd658a3af261e666367dd302bd64277496"
+hash = "cc87ffd1e262a58dc6304864a7fcaed7498e8cd8b14e6c00906582e63a2add09"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "251c9076a5d831579c3b0a7bf107ccfd658a3af261e666367dd302bd64277496"
+hash = "cc87ffd1e262a58dc6304864a7fcaed7498e8cd8b14e6c00906582e63a2add09"
 
 [[files]]
 file = "config/guardvillagers-common.toml"

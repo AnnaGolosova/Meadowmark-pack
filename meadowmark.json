@@ -3,7 +3,7 @@
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "server": "silentserver.serv.gs:25570",
-  "commit": "20cd245",
+  "commit": "e079d79",
   "launcher": {
     "version": "0.1.0",
     "url": "https://github.com/AnnaGolosova/Meadowmark-pack/releases/download/launcher-v0.1.0/Meadowmark.exe",
