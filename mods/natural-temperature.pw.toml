@@ -1,0 +1,13 @@
+name = "Natural Temperature"
+filename = "naturaltemperature-1.2.6-NEOFORGE-MC-1.21.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/QZt2fevq/versions/rUGFoz5V/naturaltemperature-1.2.6-NEOFORGE-MC-1.21.1.jar"
+hash-format = "sha512"
+hash = "bce1d9a842576ed76e1303a2e852688e7358903a38d34e73c899492c2a0328b12c8903462f0e9507e471b81f04b1cc09de067900aa24765fa7809977245084c2"
+
+[update]
+[update.modrinth]
+mod-id = "QZt2fevq"
+version = "rUGFoz5V"

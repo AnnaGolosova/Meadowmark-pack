@@ -6,7 +6,7 @@ hash = "bc4e46abb3ad48c5d9543450e7866c123af5500ceb98cd86c77e47598e146429"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "d07c03088bd98953fd50a475ad5d2f5b60e1c0737e977b6203145e38e536ab0a"
+hash = "4fa93000d07cb2a7361200009afc5489b6e32716e388135adc3f79e4e3fc8b5f"
 
 [[files]]
 file = "config/coldsweat/client.toml"
@@ -15,6 +15,10 @@ hash = "ec647e2bec47c16213a015b7ea0bb1664073237ad895395b8a800fd257191ba2"
 [[files]]
 file = "config/coldsweat/item.toml"
 hash = "c2fb444f5a3f866b5b05d31e486711646d036d28728b92e834227f49fe9e0476"
+
+[[files]]
+file = "config/coldsweat/world.toml"
+hash = "cf358b2b159a491e55db1e02b55aad8cde63c48b1969733eec029db8cc894aef"
 
 [[files]]
 file = "config/customwindowtitle-client.toml"
@@ -66,11 +70,11 @@ hash = "baa45686808fad90448052aee88020a366cfa92eb3e0dcf3e2996d5ffa032650"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "cc87ffd1e262a58dc6304864a7fcaed7498e8cd8b14e6c00906582e63a2add09"
+hash = "78976da83811f2aa699551b9dd50a205c751fc174c263652b70bc020401ac95e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "cc87ffd1e262a58dc6304864a7fcaed7498e8cd8b14e6c00906582e63a2add09"
+hash = "78976da83811f2aa699551b9dd50a205c751fc174c263652b70bc020401ac95e"
 
 [[files]]
 file = "config/guardvillagers-common.toml"
@@ -90,7 +94,7 @@ hash = "3d56cfb892593814611f4e6695a0cbda63b3d46580f4f736aabe608cf9ab6994"
 
 [[files]]
 file = "config/meadowmark_core-common.toml"
-hash = "5886012b57ceccfaa00f8b67a3a62838babccb24e207b81767b79875ca55393f"
+hash = "2eccec95ec59227d3af42c721ed4d792531690aa79df185fed6d6042c90c2f0f"
 
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/meadowmark/function/rules.mcfunction"
@@ -99,6 +103,10 @@ hash = "2f6733b16ef6e7aa61f9a1c0c25cbabea81036386826754d417ab024e9d62a13"
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/minecraft/tags/function/load.json"
 hash = "1eef98b4a57913b941c3db4cd414b6a57d1af8f25f5dc567c4c53b4729c01a09"
+
+[[files]]
+file = "config/paxi/datapacks/meadowmark/data/sereneseasons/tags/worldgen/biome/tropical_biomes.json"
+hash = "135d2627fa156163dd1601ab766b195af50d7d149b0ca643552153cd3de1dfd6"
 
 [[files]]
 file = "config/paxi/datapacks/meadowmark/pack.mcmeta"
@@ -110,12 +118,24 @@ hash = "6033f028b84104c67a9922174b8e76d5b757b846b3f6242fae65818ea57de847"
 metafile = true
 
 [[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/countryroads/lang/ru_ru.json"
+hash = "54b7cd88fccf1aed8d44e74dd7b1f48b2f13b61f9d33915a9e7f6b1c254a81d2"
+
+[[files]]
 file = "config/paxi/resourcepacks/meadowmark/assets/lc_ftb_hook/lang/ru_ru.json"
 hash = "0a93999556b7081ab00dfb9d3958845c5944f4afab820004411c8a03ee1411bb"
 
 [[files]]
 file = "config/paxi/resourcepacks/meadowmark/assets/openpartiesandclaims/lang/ru_ru.json"
-hash = "63104b8f41ef4484bf404c4beec32825a7b5ffb3420891db5d39e98976457ec9"
+hash = "50a61195b4599f0927283842a99b234d72f0cc50da27c930b04ac7a5f51641c2"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/shippy_ships/lang/ru_ru.json"
+hash = "47520be8ae68c4ae3a9c5720fef0b6a95ed1ff093cb42575adf376292b781f09"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/skinrestorer/lang/ru_ru.json"
+hash = "7727389f1dfab8eabef61054268f52286d68eae88f7552272eea69ac0b974064"
 
 [[files]]
 file = "config/paxi/resourcepacks/meadowmark/pack.mcmeta"
@@ -127,7 +147,15 @@ hash = "58cbdcfa94060c9d741b7e783dd1af8167fc3bd42e31d1ee6997e86a4671265d"
 
 [[files]]
 file = "config/sereneseasons/seasons.toml"
-hash = "e63454b2c8ee0ec6aa55eb319b1a303a488c540720b85bdf2fc95f320aa8e1ef"
+hash = "721b7e5b204e5bf28c2a4c45e5e2da8e0767071fb0600e9834a218bdd3d66f12"
+
+[[files]]
+file = "kubejs/client_scripts/meadowmark_troughs.js"
+hash = "46fd57fef19d7a4c119d39373b9cadacb03a80ee13f9e7cc057d4b027512d20b"
+
+[[files]]
+file = "kubejs/server_scripts/meadowmark_troughs.js"
+hash = "3ff06f0ea0c4ec85619672cd33fec0c6650822083187780256b650ea9f6057bc"
 
 [[files]]
 file = "mods/advancementdisable.pw.toml"
@@ -606,6 +634,11 @@ metafile = true
 [[files]]
 file = "mods/multi-piston.pw.toml"
 hash = "70ff80566117b3c6c61064b543e88468181677c895b9fef67da7a8582f2e4d2b"
+metafile = true
+
+[[files]]
+file = "mods/natural-temperature.pw.toml"
+hash = "17934d68f66c7367ea87f4ad752cbb74ae1f5a9b61bdb9e9332f5aae8d6a69ad"
 metafile = true
 
 [[files]]

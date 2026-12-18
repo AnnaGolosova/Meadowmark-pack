@@ -1,0 +1,11 @@
+{
+  "skinrestorer.command.skin.affected_players": "Скин изменён: %s",
+  "skinrestorer.command.skin.restored_players": "Исходный скин возвращён: %s",
+  "skinrestorer.command.skin.saved_for_offline": "Скин для %s сохранён и появится при следующем входе",
+  "skinrestorer.command.skin.cleared_for_offline": "Сохранённый скин для %s удалён",
+  "skinrestorer.command.skin.no_changes": "Скин не изменился",
+  "skinrestorer.command.skin.failed": "Не удалось сменить скин: %s",
+  "skinrestorer.command.skin.ok": "Скин изменён",
+  "skinrestorer.command.skin.loading": "Загрузка скина...",
+  "skinrestorer.command.skin.config_reloaded": "Настройки перезагружены"
+}

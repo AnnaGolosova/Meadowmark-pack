@@ -52,8 +52,8 @@
 	biome_temp_adjustment = -0.8
 	min_rain_time = 12000
 	max_rain_time = 36000
-	min_thunder_time = -1
-	max_thunder_time = -1
+	min_thunder_time = 24000
+	max_thunder_time = 72000
 	grass_colour = 0xAF4F4F
 	grass_saturation = 0.45
 	foliage_colour = 0xDB3030
@@ -76,7 +76,7 @@
 	season = "LATE_SUMMER"
 	melt_percent = 25.0
 	melt_rolls = 1
-	biome_temp_adjustment = 0.0
+	biome_temp_adjustment = 0.15
 	min_rain_time = 12000
 	max_rain_time = 96000
 	min_thunder_time = 12000
@@ -238,7 +238,7 @@
 	season = "MID_SUMMER"
 	melt_percent = 25.0
 	melt_rolls = 1
-	biome_temp_adjustment = 0.0
+	biome_temp_adjustment = 0.25
 	min_rain_time = 12000
 	max_rain_time = 96000
 	min_thunder_time = 12000
@@ -265,7 +265,7 @@
 	season = "EARLY_SUMMER"
 	melt_percent = 25.0
 	melt_rolls = 1
-	biome_temp_adjustment = 0.0
+	biome_temp_adjustment = 0.1
 	min_rain_time = 12000
 	max_rain_time = 96000
 	min_thunder_time = 12000
@@ -349,8 +349,8 @@
 	biome_temp_adjustment = -0.8
 	min_rain_time = 12000
 	max_rain_time = 36000
-	min_thunder_time = -1
-	max_thunder_time = -1
+	min_thunder_time = 24000
+	max_thunder_time = 72000
 	grass_colour = 0x8E8181
 	grass_saturation = 0.6
 	foliage_colour = 0xA57070

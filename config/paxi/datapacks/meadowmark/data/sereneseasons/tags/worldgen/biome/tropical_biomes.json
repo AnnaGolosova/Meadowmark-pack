@@ -1,0 +1,30 @@
+{
+  "replace": false,
+  "values": [
+    "terralith:ancient_sands",
+    "terralith:bryce_canyon",
+    "terralith:desert_canyon",
+    "terralith:desert_oasis",
+    "terralith:desert_spires",
+    "terralith:lush_desert",
+    "terralith:red_oasis",
+    "terralith:sandstone_valley",
+    "terralith:warped_mesa",
+    "terralith:white_mesa",
+    "terralith:arid_highlands",
+    "terralith:hot_shrubland",
+    "terralith:fractured_savanna",
+    "terralith:ashen_savanna",
+    "terralith:savanna_badlands",
+    "terralith:savanna_slopes",
+    "terralith:painted_mountains",
+    "terralith:volcanic_crater",
+    "terralith:volcanic_peaks",
+    "terralith:amethyst_canyon",
+    "terralith:amethyst_rainforest",
+    "terralith:jungle_mountains",
+    "terralith:rocky_jungle",
+    "terralith:tropical_jungle",
+    "terralith:orchid_swamp"
+  ]
+}

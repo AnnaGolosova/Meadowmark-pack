@@ -1,12 +1,12 @@
 name = "Meadowmark"
 author = "AnnaGolosova"
-version = "0.1.0-dev"
+version = "0.2.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "95ae0ea977b3b2f33fdf2bd7a5d4712058f0826bd84365b18a8334ff80d1e062"
+hash = "7d16c74f393c02ccc78c67fc5db5ec8d44d645a06251331b1e223022f4aebbaf"
 
 [versions]
 minecraft = "1.21.1"

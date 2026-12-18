@@ -212,7 +212,7 @@
   "gui.xaero_claims_protection_create_cant_use_glue": "Вам нельзя приклеивать часть выбранного (или все выбранное).",
   "gui.xaero_claims_protection_create_cant_remove_glue": "Вам нельзя снимать клей в некоторых (или во всех) приватах, где находится это выделение клея.",
   "gui.xaero_claims_protection_create_train_controls_protected": "Вам нельзя управлять этим поездом (ID блока create:controls)! Нажмите Esc, чтобы освободиться.",
-  "gui.xaero_pac_full_title_format": "%1$s",
+  "gui.xaero_pac_full_title_format": "%1$s - %2$s",
   "gui.xaero_pac_title_wilderness": "Дикая местность",
   "gui.xaero_pac_title_player_claim": "Приват игрока %1$s%2$s",
   "gui.xaero_pac_title_server_claim": "Серверный приват%1$s",
