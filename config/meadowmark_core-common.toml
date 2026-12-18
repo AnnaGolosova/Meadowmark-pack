@@ -1,0 +1,14 @@
+[pause]
+	#Freeze the world (/tick freeze) while no player is online and unfreeze it when someone joins.
+	pauseWhenEmpty = true
+	#Value for the spawnChunkRadius game rule, set when the server starts: 0 keeps no spawn
+	#chunks loaded while nobody is near them. -1 leaves the game rule alone.
+	# Default: 0
+	# Range: -1 ~ 32
+	spawnChunkRadius = 0
+
+[version]
+	#On the server: turn away players whose pack version differs from packVersion below.
+	checkVersion = true
+	#Version of the Meadowmark pack, the same as `version` in pack/pack.toml (CI checks it).
+	packVersion = "0.1.0-dev"

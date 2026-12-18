@@ -1,0 +1,13 @@
+name = "ColonyAutopilot - MineColonies Simplified/Automated"
+filename = "colonyautopilot-1.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "325f228981b015a8e219f95730db6f4117c79a16"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9804091
+project-id = 1609517

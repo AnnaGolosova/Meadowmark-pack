@@ -1,0 +1,7 @@
+{
+  "version": "0.1.0-dev",
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.268",
+  "server": "silentserver.serv.gs:25570",
+  "commit": "88251d9"
+}

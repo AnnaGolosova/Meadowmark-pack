@@ -1,0 +1,13 @@
+name = "Meadowmark"
+author = "AnnaGolosova"
+version = "0.1.0-dev"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "a0013de9dbb5e89f5309adbf7f69824b1a1f113712d3d4a7b11e61f9b68dd9a4"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"
