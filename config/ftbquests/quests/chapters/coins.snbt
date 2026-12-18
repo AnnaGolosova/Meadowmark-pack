@@ -1,0 +1,178 @@
+{
+	default_quest_shape: "circle"
+	filename: "coins"
+	group: ""
+	icon: {
+		id: "lightmanscurrency:coin_gold"
+	}
+	id: "42CC5F51E17766E0"
+	order_index: 5
+	quests: [
+		{
+			id: "5E6D7548D33673BC"
+			rewards: [
+				{
+					count: 1
+					id: "1F9DB6C2D658BF7B"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2E8306F40FDD87B9"
+					type: "checkmark"
+				}
+			]
+			x: 0.00d
+			y: 0.00d
+		}
+		{
+			id: "69B89026433298AA"
+			rewards: [
+				{
+					count: 1
+					id: "69F41F764EE91A0A"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "65AEA74C7ABEB1C8"
+					item: {
+						count: 1
+						id: "lightmanscurrency:wallet_iron"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: -0.90d
+			dependencies: [
+				"5E6D7548D33673BC"
+			]
+		}
+		{
+			id: "54412D7693C149E4"
+			rewards: [
+				{
+					count: 1
+					id: "6DE306AB56A90611"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6BC71CACE57E5EAD"
+					item: {
+						count: 1
+						id: "lightmanscurrency:piggy_bank"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: 0.90d
+			dependencies: [
+				"5E6D7548D33673BC"
+			]
+		}
+		{
+			id: "2751662608547D33"
+			rewards: [
+				{
+					count: 1
+					id: "5D2FD54D66734B3E"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "550C9603D4800849"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_chest"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: 0.00d
+			dependencies: [
+				"69B89026433298AA"
+				"54412D7693C149E4"
+			]
+		}
+		{
+			id: "3236247CB5B15785"
+			rewards: [
+				{
+					count: 1
+					id: "7E89D2535FBB48A9"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "277F695377EBCAC6"
+					item: {
+						count: 1
+						id: "lightmanscurrency:atm"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: -0.90d
+			dependencies: [
+				"2751662608547D33"
+			]
+		}
+		{
+			id: "7875169D5DD6A59E"
+			rewards: [
+				{
+					count: 1
+					id: "050561D4D9B1448B"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_emerald"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "77680D6B54A35CDE"
+					type: "checkmark"
+				}
+			]
+			x: 5.40d
+			y: 0.90d
+			dependencies: [
+				"2751662608547D33"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}

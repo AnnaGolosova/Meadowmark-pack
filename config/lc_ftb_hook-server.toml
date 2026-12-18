@@ -158,7 +158,7 @@
 [backends]
 	#Backend for team/chunk-claim management. Priority order under AUTO: FTB (FTB Teams +
 	#FTB Chunks) first, then OPAC (Open Parties and Claims). Valid values: AUTO, FTB, OPAC.
-	claimBackend = "AUTO"
+	claimBackend = "OPAC"
 	#Backend for money/banking. Priority order under AUTO: LIGHTMANS_CURRENCY first, then
 	#NUMISMATICS. Valid values: AUTO, LIGHTMANS_CURRENCY, NUMISMATICS.
 	currencyBackend = "AUTO"

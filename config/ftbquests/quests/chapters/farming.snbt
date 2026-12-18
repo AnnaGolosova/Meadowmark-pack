@@ -1,0 +1,294 @@
+{
+	default_quest_shape: "circle"
+	filename: "farming"
+	group: ""
+	icon: {
+		id: "minecraft:wheat"
+	}
+	id: "496529E4CB5DA7AF"
+	order_index: 1
+	quests: [
+		{
+			id: "31F2BB1384AD5D7C"
+			rewards: [
+				{
+					count: 5
+					id: "65F4B0E4A56AAE2D"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "61078B2DCC47DCEB"
+					item: {
+						count: 1
+						id: "minecraft:wooden_hoe"
+					}
+					type: "item"
+				}
+			]
+			x: 0.00d
+			y: 0.00d
+		}
+		{
+			id: "11A9BEBA2748E665"
+			rewards: [
+				{
+					count: 1
+					id: "61BC9ADD959F1327"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "72E44D275E1C72D9"
+					item: {
+						count: 1
+						id: "minecraft:wheat"
+					}
+					type: "item"
+					count: 16L
+				}
+			]
+			x: 1.80d
+			y: 0.00d
+			dependencies: [
+				"31F2BB1384AD5D7C"
+			]
+		}
+		{
+			id: "632FD86FEE0566B2"
+			rewards: [
+				{
+					count: 1
+					id: "51E88E331D8ED7B7"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "36EC4507B67127A8"
+					item: {
+						count: 1
+						id: "sereneseasons:season_sensor"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: -1.50d
+			dependencies: [
+				"31F2BB1384AD5D7C"
+			]
+		}
+		{
+			id: "7F19278ECCA5115A"
+			rewards: [
+				{
+					count: 2
+					id: "675A2DC6E4351CA7"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "52AE806BFB54FD11"
+					item: {
+						count: 1
+						id: "farmersdelight:tomato"
+					}
+					type: "item"
+					count: 4L
+				}
+				{
+					id: "71C605508CB7BAE1"
+					item: {
+						count: 1
+						id: "farmersdelight:cabbage"
+					}
+					type: "item"
+					count: 4L
+				}
+				{
+					id: "728B352522F986AB"
+					item: {
+						count: 1
+						id: "farmersdelight:onion"
+					}
+					type: "item"
+					count: 4L
+				}
+			]
+			x: 3.60d
+			y: -0.90d
+			dependencies: [
+				"11A9BEBA2748E665"
+			]
+		}
+		{
+			id: "66255EFA16557566"
+			rewards: [
+				{
+					count: 1
+					id: "75C45CA10833AB41"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3F5AA60501142254"
+					item: {
+						count: 1
+						id: "farmersdelight:rice"
+					}
+					type: "item"
+					count: 8L
+				}
+			]
+			x: 3.60d
+			y: 0.90d
+			dependencies: [
+				"11A9BEBA2748E665"
+			]
+		}
+		{
+			id: "52BB264609625CDB"
+			rewards: [
+				{
+					count: 2
+					id: "67E2CA86EED15A2C"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3A4871F39FE92409"
+					item: {
+						count: 1
+						id: "farm_and_charm:barley"
+					}
+					type: "item"
+					count: 4L
+				}
+				{
+					id: "3764FAC970D24FA8"
+					item: {
+						count: 1
+						id: "farm_and_charm:oat"
+					}
+					type: "item"
+					count: 4L
+				}
+				{
+					id: "052B3576E9ADE8B3"
+					item: {
+						count: 1
+						id: "farm_and_charm:lettuce"
+					}
+					type: "item"
+					count: 4L
+				}
+			]
+			x: 5.40d
+			y: -0.90d
+			dependencies: [
+				"7F19278ECCA5115A"
+			]
+		}
+		{
+			id: "317CDD1FD48DC23F"
+			rewards: [
+				{
+					count: 1
+					id: "0FE322926147968B"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4D3CC879251FBCD6"
+					item: {
+						count: 1
+						id: "farm_and_charm:fertilizer"
+					}
+					type: "item"
+					count: 4L
+				}
+			]
+			x: 5.40d
+			y: 0.90d
+			dependencies: [
+				"66255EFA16557566"
+			]
+		}
+		{
+			id: "08949FD01A31C166"
+			rewards: [
+				{
+					count: 1
+					id: "013975FD71516DD9"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7543EAF79C16A97B"
+					item: {
+						count: 1
+						id: "farmersdelight:straw"
+					}
+					type: "item"
+					count: 16L
+				}
+				{
+					id: "5765466CBFF730B1"
+					item: {
+						count: 1
+						id: "farm_and_charm:silo_wood"
+					}
+					type: "item"
+				}
+			]
+			x: 7.20d
+			y: 0.00d
+			dependencies: [
+				"52BB264609625CDB"
+				"317CDD1FD48DC23F"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}

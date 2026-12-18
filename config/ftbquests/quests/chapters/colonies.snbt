@@ -1,0 +1,157 @@
+{
+	default_quest_shape: "circle"
+	filename: "colonies"
+	group: ""
+	icon: {
+		id: "minecolonies:blockhuttownhall"
+	}
+	id: "3C5553994C705868"
+	order_index: 6
+	quests: [
+		{
+			id: "39C849E2C4AAE0FF"
+			rewards: [
+				{
+					count: 2
+					id: "38AF24C55EA10CC3"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "24FF0324FD1B7EF8"
+					item: {
+						count: 1
+						id: "minecolonies:supplycampdeployer"
+					}
+					type: "item"
+				}
+			]
+			x: 0.00d
+			y: 0.00d
+		}
+		{
+			id: "0D99ABD5E58EBD22"
+			rewards: [
+				{
+					count: 1
+					id: "49B78F122C47D541"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4BBC35921A070F0F"
+					item: {
+						count: 1
+						id: "minecolonies:blockhuttownhall"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: 0.00d
+			dependencies: [
+				"39C849E2C4AAE0FF"
+			]
+		}
+		{
+			id: "538C863C36A22199"
+			rewards: [
+				{
+					count: 1
+					id: "2EB5DFC391E36ACF"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1A3AA6E8D4836B44"
+					item: {
+						count: 1
+						id: "minecolonies:blockhutbuilder"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: -0.90d
+			dependencies: [
+				"0D99ABD5E58EBD22"
+			]
+		}
+		{
+			id: "6AD292256C16F1C0"
+			rewards: [
+				{
+					count: 1
+					id: "7940D10BEEAE97DF"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6D12BB87EA48FE12"
+					item: {
+						count: 1
+						id: "minecolonies:blockhutfarmer"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: 0.90d
+			dependencies: [
+				"0D99ABD5E58EBD22"
+			]
+		}
+		{
+			id: "6B47642DF10EBA1B"
+			rewards: [
+				{
+					count: 1
+					id: "525F3237405AAB53"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0ED1E9EFFAE7DA0A"
+					item: {
+						count: 1
+						id: "minecolonies:blockhutcook"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: 0.00d
+			dependencies: [
+				"538C863C36A22199"
+				"6AD292256C16F1C0"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}

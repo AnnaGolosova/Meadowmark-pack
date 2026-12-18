@@ -1,0 +1,125 @@
+{
+	default_quest_shape: "circle"
+	filename: "travel"
+	group: ""
+	icon: {
+		id: "shippy_ships:ship_builder"
+	}
+	id: "77956B2763E6FF17"
+	order_index: 8
+	quests: [
+		{
+			id: "752AA6386672873F"
+			rewards: [
+				{
+					count: 5
+					id: "3B9E9C5CC575118E"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "435BC2A9ED3966DB"
+					item: {
+						count: 1
+						id: "minecraft:oak_boat"
+					}
+					type: "item"
+				}
+			]
+			x: 0.00d
+			y: 0.00d
+		}
+		{
+			id: "015D4DBA627CCE0D"
+			rewards: [
+				{
+					count: 2
+					id: "5AE4958A0289B5E8"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7CBB481F8DEF0D3D"
+					item: {
+						count: 1
+						id: "shippy_ships:ship_builder"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: -0.90d
+			dependencies: [
+				"752AA6386672873F"
+			]
+		}
+		{
+			id: "7881B05ADFC5570A"
+			rewards: [
+				{
+					count: 1
+					id: "055A17016685DC5C"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0EC416C5449872C6"
+					item: {
+						count: 1
+						id: "shippy_ships:flower_sail_pattern"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: -0.90d
+			dependencies: [
+				"015D4DBA627CCE0D"
+			]
+		}
+		{
+			id: "3C535F1AFFAAF3F3"
+			rewards: [
+				{
+					count: 1
+					id: "5C6C63289241A085"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "28E9FB92C62D9320"
+					item: {
+						count: 1
+						id: "supplementaries:globe"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: 0.90d
+			dependencies: [
+				"752AA6386672873F"
+			]
+		}
+	]
+}

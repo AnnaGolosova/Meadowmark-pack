@@ -1,0 +1,212 @@
+{
+	default_quest_shape: "circle"
+	filename: "animals"
+	group: ""
+	icon: {
+		id: "animalhusbandry:brush"
+	}
+	id: "19647DB2FBFA1430"
+	order_index: 4
+	quests: [
+		{
+			id: "0F35A657E5F4D784"
+			rewards: [
+				{
+					count: 5
+					id: "7A4728023502B402"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "60C892BA54336B13"
+					item: {
+						count: 1
+						id: "minecraft:lead"
+					}
+					type: "item"
+				}
+			]
+			x: 0.00d
+			y: 0.00d
+		}
+		{
+			id: "265A94C2A6CAAE00"
+			rewards: [
+				{
+					count: 1
+					id: "2AB858A41748A2E8"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "323208E42DF882C8"
+					item: {
+						count: 1
+						id: "animalhusbandry:brush"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: -0.90d
+			dependencies: [
+				"0F35A657E5F4D784"
+			]
+		}
+		{
+			id: "597532C126F1754F"
+			rewards: [
+				{
+					count: 1
+					id: "68F23A45F0C7070C"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "51D07D43DB8F6E41"
+					item: {
+						count: 1
+						id: "animalhusbandry:feeding_trough"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: 0.90d
+			dependencies: [
+				"0F35A657E5F4D784"
+			]
+		}
+		{
+			id: "5E9B61B217BDC43C"
+			rewards: [
+				{
+					count: 1
+					id: "396E32C254CEAF23"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "58D900B72A8A49B9"
+					item: {
+						count: 1
+						id: "animalhusbandry:magnifying_glass"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: -0.90d
+			dependencies: [
+				"265A94C2A6CAAE00"
+			]
+		}
+		{
+			id: "7346888986E0E95D"
+			rewards: [
+				{
+					count: 1
+					id: "7F5DD5B6DBC18121"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "659439D09FB7C933"
+					item: {
+						count: 1
+						id: "animalhusbandry:farm_ledger"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: 0.90d
+			dependencies: [
+				"597532C126F1754F"
+			]
+		}
+		{
+			id: "6FAAB1F7AD4D6644"
+			rewards: [
+				{
+					count: 1
+					id: "3609A5C1720E3169"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0E16AB47DE957829"
+					item: {
+						count: 1
+						id: "animalhusbandry:animal_medicine"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: -0.90d
+			dependencies: [
+				"5E9B61B217BDC43C"
+			]
+		}
+		{
+			id: "7D4BDCAA3B4889CB"
+			rewards: [
+				{
+					count: 1
+					id: "276F2045F630848F"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "798BABAE57E7D9BA"
+					item: {
+						count: 1
+						id: "animalhusbandry:cheese"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: 0.90d
+			dependencies: [
+				"7346888986E0E95D"
+			]
+		}
+	]
+}

@@ -1,0 +1,243 @@
+{
+	default_quest_shape: "circle"
+	filename: "create"
+	group: ""
+	icon: {
+		id: "create:cogwheel"
+	}
+	id: "1B7C68A918B17EB0"
+	order_index: 7
+	quests: [
+		{
+			id: "29A1164F11FA90FE"
+			rewards: [
+				{
+					count: 1
+					id: "42704887943F8D1E"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0B5251616C08CA35"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+					count: 8L
+				}
+			]
+			x: 0.00d
+			y: 0.00d
+		}
+		{
+			id: "1E32B41B7825F211"
+			rewards: [
+				{
+					count: 1
+					id: "18300879D10E58CF"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "272E088441AFF17C"
+					item: {
+						count: 1
+						id: "create:shaft"
+					}
+					type: "item"
+					count: 8L
+				}
+				{
+					id: "4D4751B84DFCAE04"
+					item: {
+						count: 1
+						id: "create:cogwheel"
+					}
+					type: "item"
+					count: 4L
+				}
+			]
+			x: 1.80d
+			y: 0.00d
+			dependencies: [
+				"29A1164F11FA90FE"
+			]
+		}
+		{
+			id: "229B511140DD6691"
+			rewards: [
+				{
+					count: 2
+					id: "32B9D53853577979"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7FDD513B412962C5"
+					item: {
+						count: 1
+						id: "create:water_wheel"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: -0.90d
+			dependencies: [
+				"1E32B41B7825F211"
+			]
+		}
+		{
+			id: "5CD40580D3FF8E44"
+			rewards: [
+				{
+					count: 1
+					id: "5E3025D2113B119F"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4BB33B82AADC666F"
+					item: {
+						count: 1
+						id: "create:wrench"
+					}
+					type: "item"
+				}
+				{
+					id: "4F5DA492C743EB11"
+					item: {
+						count: 1
+						id: "create:goggles"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: 0.90d
+			dependencies: [
+				"1E32B41B7825F211"
+			]
+		}
+		{
+			id: "43CDFE0D36955627"
+			rewards: [
+				{
+					count: 1
+					id: "401662336A0E809F"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7A64FE5B540883B6"
+					item: {
+						count: 1
+						id: "create:mechanical_press"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: -0.90d
+			dependencies: [
+				"229B511140DD6691"
+			]
+		}
+		{
+			id: "03FE9795096BB208"
+			rewards: [
+				{
+					count: 1
+					id: "5ECC589EFB74F9D0"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4876685C5C8068ED"
+					item: {
+						count: 1
+						id: "create:mechanical_mixer"
+					}
+					type: "item"
+				}
+				{
+					id: "025957F056AFCB7C"
+					item: {
+						count: 1
+						id: "create:basin"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: 0.90d
+			dependencies: [
+				"229B511140DD6691"
+				"5CD40580D3FF8E44"
+			]
+		}
+		{
+			id: "31CEAD159553B261"
+			rewards: [
+				{
+					count: 1
+					id: "4B243AD7F85C7B1A"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3131CA76353DC3DD"
+					item: {
+						count: 1
+						id: "create:windmill_bearing"
+					}
+					type: "item"
+				}
+			]
+			x: 7.20d
+			y: 0.00d
+			dependencies: [
+				"43CDFE0D36955627"
+				"03FE9795096BB208"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}

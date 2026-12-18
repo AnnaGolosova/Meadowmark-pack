@@ -1,8 +1,20 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/advancementdisable.toml"
+hash = "bc4e46abb3ad48c5d9543450e7866c123af5500ceb98cd86c77e47598e146429"
+
+[[files]]
 file = "config/bcc-common.toml"
 hash = "d07c03088bd98953fd50a475ad5d2f5b60e1c0737e977b6203145e38e536ab0a"
+
+[[files]]
+file = "config/coldsweat/client.toml"
+hash = "ec647e2bec47c16213a015b7ea0bb1664073237ad895395b8a800fd257191ba2"
+
+[[files]]
+file = "config/coldsweat/item.toml"
+hash = "c2fb444f5a3f866b5b05d31e486711646d036d28728b92e834227f49fe9e0476"
 
 [[files]]
 file = "config/customwindowtitle-client.toml"
@@ -13,12 +25,60 @@ file = "config/customwindowtitle/icon.png"
 hash = "3d9b24e054064a34a0ecc93e47c9122d0baeb852b5a3de835384a34fce07fb9b"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/animals.snbt"
+hash = "330fd265ca3867c4c4c57c66340d5c027cb2ee9efcef0eb4312fcf22831e4ef1"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/coins.snbt"
+hash = "2b242fb0015fc2b95c1da378da3cfcbe41d46572a078d68edcf1f2cf20f24fcf"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/colonies.snbt"
+hash = "6d629b4c22d9fe1531f47b99fb74ac7d2d992e857d3cd4ba63d404e69e7042b0"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/create.snbt"
+hash = "cbb76fc7cc753615c3812dc90a0f99b719b549aa49e951c919e2b79fc65c3904"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/farming.snbt"
+hash = "c117f0fd0c6ac52031f1323d9ea26fd7562ffca85a37961319eec4b4f1324e1e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/kitchen.snbt"
+hash = "88e24bbfea9c21a8529d411bf7ab257f479603b821d3214cf54062bca8a0b4ec"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/travel.snbt"
+hash = "326e0931a22484545d35b1c4e90a84f659392d2e2c8661510df8dcacd62a9489"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/welcome.snbt"
+hash = "bec81f505fa0d0e80bf728a96e27683f883a8bcbc1877340b8c893b209bc4bcd"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wine.snbt"
+hash = "d3185d6caa774c364718ddac3a4c66310c3b0e0a6a0f551b4d0e710ad26fc5b9"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "baa45686808fad90448052aee88020a366cfa92eb3e0dcf3e2996d5ffa032650"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us.snbt"
+hash = "251c9076a5d831579c3b0a7bf107ccfd658a3af261e666367dd302bd64277496"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru.snbt"
+hash = "251c9076a5d831579c3b0a7bf107ccfd658a3af261e666367dd302bd64277496"
+
+[[files]]
 file = "config/guardvillagers-common.toml"
 hash = "b52ee7a55c2dacd06db31948102e8ffd3081b217fe7c9f57683e68cb31939c44"
 
 [[files]]
 file = "config/lc_ftb_hook-server.toml"
-hash = "f932074166ad1c918c13051c7be5e654978b82fc9c507f3dc5b85c5ec18213cd"
+hash = "aa20925498a12a858bcbbe7e887d8cabe85392a910a5c4567652a99de9da6c93"
 
 [[files]]
 file = "config/lightmanscurrency-common.txt"
@@ -68,6 +128,11 @@ hash = "58cbdcfa94060c9d741b7e783dd1af8167fc3bd42e31d1ee6997e86a4671265d"
 [[files]]
 file = "config/sereneseasons/seasons.toml"
 hash = "e63454b2c8ee0ec6aa55eb319b1a303a488c540720b85bdf2fc95f320aa8e1ef"
+
+[[files]]
+file = "mods/advancementdisable.pw.toml"
+hash = "e3cf622fbfb3d56ef35e74dcde3ea428d4aa575fd2f8dab63bc3c153ca896c2d"
+metafile = true
 
 [[files]]
 file = "mods/alltheleaks.pw.toml"
@@ -350,8 +415,18 @@ hash = "7b6106fe1b2d49a4ef126c49bdc59259734ff6f0c69911aac9c45f6c1c86c4f1"
 metafile = true
 
 [[files]]
+file = "mods/ftb-quests-forge.pw.toml"
+hash = "3917248ee66d098492b2cb91160a28d3ae3c4b52485611e788c76444461721c1"
+metafile = true
+
+[[files]]
 file = "mods/ftb-ranks-forge.pw.toml"
 hash = "f860732e050a8a317084ab8b23410a48c29d17f7e00fe8d7d31f11242fc6986d"
+metafile = true
+
+[[files]]
+file = "mods/ftb-teams-forge.pw.toml"
+hash = "d1665d3000a0857df2d4ea5d3b3a6c5e2b0a60b0c83f8c0f30f05b5305b1878f"
 metafile = true
 
 [[files]]
@@ -616,6 +691,11 @@ metafile = true
 [[files]]
 file = "mods/seasonal-lets-do.pw.toml"
 hash = "ddd75a02997d5856de28bdaf36fc5d08a0d6d6d3401692650f13f04f09d5eaed"
+metafile = true
+
+[[files]]
+file = "mods/seasonhud.pw.toml"
+hash = "9dc091c244677913ee7a0c37ef3021a2315ffdd3495ba85a60760d6497d7b211"
 metafile = true
 
 [[files]]

@@ -1,0 +1,211 @@
+{
+	default_quest_shape: "circle"
+	filename: "welcome"
+	group: ""
+	icon: {
+		id: "minecraft:oak_sapling"
+	}
+	id: "40B137FE2D792459"
+	order_index: 0
+	quests: [
+		{
+			id: "1D5AB9A762B32352"
+			rewards: [
+				{
+					count: 10
+					id: "6A94A454CB3A2F9D"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "24C4929F21EA33F4"
+					type: "checkmark"
+				}
+			]
+			x: 0.00d
+			y: 0.00d
+			shape: "gear"
+			size: 2.0d
+		}
+		{
+			id: "047B5A06722D3771"
+			rewards: [
+				{
+					count: 5
+					id: "3A123BB1342BC7A2"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5B8E89AD5EB03D00"
+					item: {
+						count: 1
+						id: "minecraft:crafting_table"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: -0.90d
+			dependencies: [
+				"1D5AB9A762B32352"
+			]
+		}
+		{
+			id: "6717CD4F4FA76002"
+			rewards: [
+				{
+					count: 5
+					id: "6568068718233BDF"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2B70CD3EF9132861"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+					count: 16L
+				}
+			]
+			x: 1.80d
+			y: 0.90d
+			dependencies: [
+				"1D5AB9A762B32352"
+			]
+		}
+		{
+			id: "3CBEAA09E0AA8A33"
+			rewards: [
+				{
+					count: 1
+					id: "3012D816AD78A846"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5A221A3D3169F4CA"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: -1.50d
+			dependencies: [
+				"047B5A06722D3771"
+			]
+		}
+		{
+			id: "631A6DFDD6AA0EF0"
+			rewards: [
+				{
+					count: 10
+					id: "1A308DBC3FA8DF23"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "722B1AEE757D63D3"
+					item: {
+						count: 1
+						id: "lightmanscurrency:wallet_copper"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: -0.30d
+			dependencies: [
+				"047B5A06722D3771"
+			]
+		}
+		{
+			id: "7DEF5B39F3121FAB"
+			rewards: [
+				{
+					count: 5
+					id: "391F265818D06C7C"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "531ED9268361CF84"
+					item: {
+						count: 1
+						id: "sereneseasons:calendar"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: 0.90d
+			dependencies: [
+				"6717CD4F4FA76002"
+			]
+		}
+		{
+			id: "4111FA8AE28EC478"
+			rewards: [
+				{
+					count: 1
+					id: "1296476C48FCF0DE"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2173065A3E57C5D4"
+					type: "checkmark"
+				}
+			]
+			x: 5.40d
+			y: 0.00d
+			dependencies: [
+				"3CBEAA09E0AA8A33"
+				"631A6DFDD6AA0EF0"
+				"7DEF5B39F3121FAB"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}

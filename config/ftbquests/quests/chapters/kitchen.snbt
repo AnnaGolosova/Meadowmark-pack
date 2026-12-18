@@ -1,0 +1,301 @@
+{
+	default_quest_shape: "circle"
+	filename: "kitchen"
+	group: ""
+	icon: {
+		id: "farmersdelight:cooking_pot"
+	}
+	id: "2F56C0AC09EF740A"
+	order_index: 2
+	quests: [
+		{
+			id: "600897CD5F2EFF5C"
+			rewards: [
+				{
+					count: 5
+					id: "2B75BB9F833714DC"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2C4E60324E0FAC1A"
+					item: {
+						count: 1
+						id: "farmersdelight:flint_knife"
+					}
+					type: "item"
+				}
+			]
+			x: 0.00d
+			y: 0.00d
+		}
+		{
+			id: "18784A97E03A433A"
+			rewards: [
+				{
+					count: 1
+					id: "599F9F49882AC4EB"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "78EAA98CD45D08FD"
+					item: {
+						count: 1
+						id: "farmersdelight:cutting_board"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: -0.90d
+			dependencies: [
+				"600897CD5F2EFF5C"
+			]
+		}
+		{
+			id: "56BA674DAF0ADB8F"
+			rewards: [
+				{
+					count: 1
+					id: "4CA2280EB60608F0"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2A83096ADDB1B3B2"
+					item: {
+						count: 1
+						id: "farmersdelight:stove"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: 0.90d
+			dependencies: [
+				"600897CD5F2EFF5C"
+			]
+		}
+		{
+			id: "2AE88338026C521C"
+			rewards: [
+				{
+					count: 2
+					id: "4344F0D6071B717A"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3190488A5D2E7943"
+					item: {
+						count: 1
+						id: "farmersdelight:cooking_pot"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: -0.90d
+			dependencies: [
+				"18784A97E03A433A"
+				"56BA674DAF0ADB8F"
+			]
+		}
+		{
+			id: "3C7738579429F6B5"
+			rewards: [
+				{
+					count: 1
+					id: "3C2B24D5B5B558F7"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "72F7384D78A4A5CA"
+					item: {
+						count: 1
+						id: "farmersdelight:skillet"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: 0.90d
+			dependencies: [
+				"56BA674DAF0ADB8F"
+			]
+		}
+		{
+			id: "4733AA110714E528"
+			rewards: [
+				{
+					count: 1
+					id: "78A3956AFC52EAEA"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3E7DFC27E0F0C2A1"
+					item: {
+						count: 1
+						id: "bakery:dough"
+					}
+					type: "item"
+					count: 4L
+				}
+			]
+			x: 5.40d
+			y: -1.50d
+			dependencies: [
+				"2AE88338026C521C"
+			]
+		}
+		{
+			id: "77224676164BFD07"
+			rewards: [
+				{
+					count: 1
+					id: "1A3B35E09217794E"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0D092B96C927F2DF"
+					item: {
+						count: 1
+						id: "bakery:strawberry_cake"
+					}
+					type: "item"
+				}
+			]
+			x: 7.20d
+			y: -1.50d
+			dependencies: [
+				"4733AA110714E528"
+			]
+		}
+		{
+			id: "533FDFBE9831CBF8"
+			rewards: [
+				{
+					count: 2
+					id: "123BFF4A5065332E"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4446274043D8D1ED"
+					item: {
+						count: 1
+						id: "brewery:wooden_brewingstation"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: 0.00d
+			dependencies: [
+				"2AE88338026C521C"
+			]
+		}
+		{
+			id: "3C0A22E756F36D68"
+			rewards: [
+				{
+					count: 1
+					id: "62312671FCDF50C4"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3C9051E68A5D57BE"
+					item: {
+						count: 1
+						id: "brewery:beer_wheat"
+					}
+					type: "item"
+				}
+			]
+			x: 7.20d
+			y: 0.00d
+			dependencies: [
+				"533FDFBE9831CBF8"
+			]
+		}
+		{
+			id: "3D60DB3BC34CB5B8"
+			rewards: [
+				{
+					count: 1
+					id: "72D0E4278B4E5C71"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "36441F4DDB4C05B9"
+					item: {
+						count: 1
+						id: "herbalbrews:tea_kettle"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: 1.50d
+			dependencies: [
+				"3C7738579429F6B5"
+			]
+		}
+	]
+}

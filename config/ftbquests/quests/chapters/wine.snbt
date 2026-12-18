@@ -1,0 +1,188 @@
+{
+	default_quest_shape: "circle"
+	filename: "wine"
+	group: ""
+	icon: {
+		id: "vinery:red_wine"
+	}
+	id: "64FD69B08ACA1408"
+	order_index: 3
+	quests: [
+		{
+			id: "61CFC9EF9F3D9652"
+			rewards: [
+				{
+					count: 1
+					id: "515B285899C067A1"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0ECA161A78394716"
+					item: {
+						count: 1
+						id: "vinery:red_grape"
+					}
+					type: "item"
+					count: 8L
+				}
+			]
+			x: 0.00d
+			y: 0.00d
+		}
+		{
+			id: "38745E92C5900AEF"
+			rewards: [
+				{
+					count: 2
+					id: "7B776AF11BECE1BD"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1F1A899E80D76F14"
+					item: {
+						count: 1
+						id: "vinery:apple_press"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: 0.00d
+			dependencies: [
+				"61CFC9EF9F3D9652"
+			]
+		}
+		{
+			id: "6A3B52DEB6E603C4"
+			rewards: [
+				{
+					count: 1
+					id: "0EA5860FED3983F8"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "31D76A872E80FA84"
+					item: {
+						count: 1
+						id: "vinery:red_grapejuice"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: -0.90d
+			dependencies: [
+				"38745E92C5900AEF"
+			]
+		}
+		{
+			id: "16003CD1A32693E9"
+			rewards: [
+				{
+					count: 1
+					id: "4D50565C16246DE6"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "50D0129A44A1C0B2"
+					item: {
+						count: 1
+						id: "vinery:wine_bottle"
+					}
+					type: "item"
+					count: 4L
+				}
+			]
+			x: 3.60d
+			y: 0.90d
+			dependencies: [
+				"38745E92C5900AEF"
+			]
+		}
+		{
+			id: "057A62FB9CE3ED02"
+			rewards: [
+				{
+					count: 2
+					id: "2B641AB703EFBC79"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "23B6E77B8FD0F50B"
+					item: {
+						count: 1
+						id: "vinery:fermentation_barrel"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: 0.00d
+			dependencies: [
+				"6A3B52DEB6E603C4"
+				"16003CD1A32693E9"
+			]
+		}
+		{
+			id: "6897D8C8A124C73A"
+			rewards: [
+				{
+					count: 1
+					id: "2D44BC6810AA8F02"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7B0F3F7A3273A993"
+					item: {
+						count: 1
+						id: "vinery:red_wine"
+					}
+					type: "item"
+				}
+			]
+			x: 7.20d
+			y: 0.00d
+			dependencies: [
+				"057A62FB9CE3ED02"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}
