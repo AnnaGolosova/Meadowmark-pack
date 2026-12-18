@@ -3,10 +3,10 @@
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "server": "silentserver.serv.gs:25570",
-  "commit": "1ed6ef6",
+  "commit": "dd26c03",
   "launcher": {
-    "version": "0.1.2",
-    "url": "https://github.com/AnnaGolosova/Meadowmark-pack/releases/download/launcher-v0.1.2/Meadowmark.exe",
-    "sha256": "7b28c25e50df5c2fb3b1879324881b701665e40b23e540c23bc28f5d8be7f88b"
+    "version": "0.1.4",
+    "url": "https://github.com/AnnaGolosova/Meadowmark-pack/releases/download/launcher-v0.1.4/Meadowmark.exe",
+    "sha256": "8e4760f9f0cf9cfd8406d6422531273f694fbb33a2be3c2e36e146bd397f9067"
   }
 }
