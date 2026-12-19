@@ -11,4 +11,62 @@
 	#On the server: turn away players whose pack version differs from packVersion below.
 	checkVersion = true
 	#Version of the Meadowmark pack, the same as `version` in pack/pack.toml (CI checks it).
-	packVersion = "0.3.0"
+	packVersion = "0.4.0"
+
+[crops]
+	#С9: crops grow only inside their temperature range, frost can kill them (see CropClimate).
+	#Needs Cold Sweat for real temperatures (season, height, day and night); without it the biome base is used.
+	enabled = true
+	#At or below this temperature (°C) a crop whose minimum is above it may die; greenhouses are safe.
+	# Default: -1.0
+	# Range: -50.0 ~ 20.0
+	frostTemperature = -1.0
+	#Chance that a growth attempt in frost kills the crop (0..1).
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	frostKillChance = 0.15
+	#"<block or #tag>;<min °C>;<max °C>;<growth %>" — the first matching rule wins; blocks of mods
+	#that are not installed are skipped. Growth % is the chance that a growth attempt goes through.
+	rules = ["minecraft:wheat;3;32;70", "minecraft:carrots;2;30;70", "minecraft:potatoes;4;30;70", "minecraft:beetroots;2;28;70", "minecraft:melon_stem;15;38;60", "minecraft:pumpkin_stem;10;35;60", "minecraft:sweet_berry_bush;0;30;70", "minecraft:cocoa;18;40;60", "minecraft:sugar_cane;10;40;70", "minecraft:bamboo;12;40;80", "minecraft:cactus;10;50;80", "farmersdelight:cabbages;-4;26;70", "farmersdelight:tomatoes;12;35;70", "farmersdelight:onions;2;30;70", "farmersdelight:rice;15;38;70", "farmersdelight:budding_tomatoes;12;35;70", "bakery:oat_crop;2;28;70", "bakery:strawberry_crop;8;30;70", "brewery:barley_crop;0;28;70", "brewery:hops_crop;8;30;70", "brewery:corn_crop;14;38;70", "candlelight:tomato_crop;12;35;70", "candlelight:lettuce_crop;2;25;70", "farm_and_charm:barley_crop;0;28;70", "farm_and_charm:oat_crop;2;28;70", "farm_and_charm:corn_crop;14;38;70", "farm_and_charm:tomato_crop;12;35;70", "farm_and_charm:lettuce_crop;2;25;70", "farm_and_charm:onion_crop;2;30;70", "farm_and_charm:strawberry_crop;8;30;70", "vinery:red_grape_bush;10;35;60", "vinery:white_grape_bush;10;35;60", "vinery:savanna_grape_bush_red;15;40;60", "vinery:savanna_grape_bush_white;15;40;60", "vinery:taiga_grape_bush_red;0;28;60", "vinery:taiga_grape_bush_white;0;28;60", "vinery:jungle_grape_bush_red;16;40;60", "vinery:jungle_grape_bush_white;16;40;60", "vinery:grapevine_stem;10;35;60", "#minecraft:crops;3;32;70"]
+
+[animals]
+	#С9: farm animals age and die of old age, adults caught in the wild stay less attached, and
+	#animals mate only in their seasons (see AnimalLife). Works on top of Animal Husbandry.
+	enabled = true
+	#Game days in a year: 12 sub-seasons of Serene Seasons (sub_season_duration, 8 in the pack) = 96.
+	# Default: 96
+	# Range: 1 ~ 10000
+	daysPerYear = 96
+	#"<entity>;<days>": after this many game days an animal is old: it no longer mates and may die each day.
+	#Animals not listed do not age.
+	lifespans = ["minecraft:cow;480", "minecraft:sheep;384", "minecraft:goat;384", "minecraft:pig;384", "minecraft:chicken;192", "minecraft:rabbit;192"]
+	#Chance per game day that an old animal dies (0..1).
+	# Default: 0.05
+	# Range: 0.0 ~ 1.0
+	oldAgeDeathChance = 0.05
+	#Animals with a name tag never die of old age.
+	spareNamed = true
+	#Highest Animal Husbandry happiness for an animal first met as an adult in the wild (its young
+	#raised on the farm can reach the full maximum). Below naturalBreedingMinHappiness (70) such
+	#animals do not mate on their own, only when fed. -1 turns the cap off.
+	# Default: 60
+	# Range: -1 ~ 1000
+	wildHappinessCap = 60
+	#"<entity or *>;<seasons>": seasons (spring, summer, autumn, winter, comma-separated) in which
+	#the animal mates; the first matching line wins. Needs Serene Seasons, otherwise any season.
+	breedingSeasons = ["*;spring,summer,autumn"]
+
+[work]
+	#С2: players earn copper coins for felled logs, mined ores and ripe harvests (see WorkPay).
+	#Blocks placed by players or machines pay nothing; creative players and fake players are not paid.
+	enabled = true
+	#"<block or #tag>;<copper>" or "<block or #tag>;<copper>;ripe" (paid only for a fully grown crop).
+	#The first matching line wins. In the main chain 10 copper = 1 iron, 100 = 1 gold, 1000 = 1 emerald coin;
+	#villagers pay about 1 emerald coin for 20 wheat.
+	rates = ["#minecraft:logs;5", "#c:ores/coal;8", "#c:ores/copper;6", "#c:ores/iron;20", "#c:ores/gold;40", "#c:ores/redstone;10", "#c:ores/lapis;15", "#c:ores/quartz;10", "#c:ores/diamond;150", "#c:ores/emerald;150", "#c:ores/netherite_scrap;300", "#c:ores;10", "minecraft:melon;3", "minecraft:pumpkin;3", "#minecraft:crops;3;ripe"]
+	#Most copper one player can earn this way in one game day; 0 = no limit.
+	# Default: 2000
+	# Range: 0 ~ 1000000
+	dailyLimit = 2000
+	#Lightman's Currency coin chain to pay in.
+	coinChain = "main"

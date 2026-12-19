@@ -6,7 +6,7 @@ hash = "bc4e46abb3ad48c5d9543450e7866c123af5500ceb98cd86c77e47598e146429"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "406e0a8a0876b978d66083baac026c84c09eef3598f9999b394731cb84e562ff"
+hash = "a284599dd39a8c4f8fe5d7129cb74034c6dbad394088d4cb56f79c67ca07168b"
 
 [[files]]
 file = "config/coldsweat/client.toml"
@@ -98,7 +98,7 @@ hash = "3d56cfb892593814611f4e6695a0cbda63b3d46580f4f736aabe608cf9ab6994"
 
 [[files]]
 file = "config/meadowmark_core-common.toml"
-hash = "d8b4c03c4da0353cd737c544dfa9e395f45635df9810e8ef32160af6bd49e8b9"
+hash = "ed6406fb431661f3ec33e107cb0a3e6803df06da0b229bc0b68c0986ba941dca"
 
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/meadowmark/function/rules.mcfunction"
@@ -107,6 +107,18 @@ hash = "2f6733b16ef6e7aa61f9a1c0c25cbabea81036386826754d417ab024e9d62a13"
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/minecraft/tags/function/load.json"
 hash = "1eef98b4a57913b941c3db4cd414b6a57d1af8f25f5dc567c4c53b4729c01a09"
+
+[[files]]
+file = "config/paxi/datapacks/meadowmark/data/sereneseasons/tags/block/autumn_crops.json"
+hash = "2580bd6f7ecf1fcf99737a2b30aebcd6d0dd01f5bbd7ce3e5a0a4de274aaf8f4"
+
+[[files]]
+file = "config/paxi/datapacks/meadowmark/data/sereneseasons/tags/block/spring_crops.json"
+hash = "8c4dde3712f58fbeed8c8ff759523f32c44d9a39e946ece7aae252078501148c"
+
+[[files]]
+file = "config/paxi/datapacks/meadowmark/data/sereneseasons/tags/block/summer_crops.json"
+hash = "ac6e5ca134ff274427f15a3ecee7191624430d801ff7d00f439f5985e705b73b"
 
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/sereneseasons/tags/worldgen/biome/tropical_biomes.json"
@@ -126,12 +138,52 @@ file = "config/paxi/resourcepacks/meadowmark/assets/animalhusbandry/lang/ru_ru.j
 hash = "06df44c3adcad2dbf6c7a9b8a5d70640e3e442230ee3ed1b238c69e1a33b0f3f"
 
 [[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/chefsdelight/lang/ru_ru.json"
+hash = "a30b08fbedd84ee57f8a76b12f9455b7f1b6b07447d3fdc759e2b4ba6d027c53"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/colonyautopilot/lang/ru_ru.json"
+hash = "160a1091eef3895fa0af9472b1e4c9bc0d2f8794a3c98da73c685ae3b301de4b"
+
+[[files]]
 file = "config/paxi/resourcepacks/meadowmark/assets/countryroads/lang/ru_ru.json"
 hash = "54b7cd88fccf1aed8d44e74dd7b1f48b2f13b61f9d33915a9e7f6b1c254a81d2"
 
 [[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/domum_ornamentum/lang/ru_ru.json"
+hash = "eccbbc8da858fce62f5fcb4dfae5ac4a45f00bf1275bb751c954617995a5c7d5"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/everycomp/lang/ru_ru.json"
+hash = "436c3ece85d2035f44fda593710ebc69a6adecc4834828a6c8a6fb9b337bf71d"
+
+[[files]]
 file = "config/paxi/resourcepacks/meadowmark/assets/lc_ftb_hook/lang/ru_ru.json"
 hash = "0a93999556b7081ab00dfb9d3958845c5944f4afab820004411c8a03ee1411bb"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/mca/lang/ru_ru.json"
+hash = "8056924c8fa9291373b4904dc010c68c6ae7f0708a12dfac0ed4fc9806a7e493"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/mca_dialogue/lang/ru_ru.json"
+hash = "5a5a057ef991b738ea26aab5cfb7b9951278e324c2163dd09969ba933f016ae0"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/mca_dialogue_crabby/lang/ru_ru.json"
+hash = "b5a36b52e5a7fa10671669ef1055d7a18cfad4d14910e570cb4f074de4cfe935"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/mca_dialogue_introverted/lang/ru_ru.json"
+hash = "10f5eb43295561568847b6281324c0d2955959d41f0ab3b566de495634e1f37c"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/mca_dialogue_playful/lang/ru_ru.json"
+hash = "76f7052f3755f5ad30f67fb578727268d3c3a67ee4a966ffdaf508a218855bd5"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/mca_dialogue_relaxed/lang/ru_ru.json"
+hash = "262286feff7068a423aea2d1a6ee55108b6b2dac09de68bb62cb49a27a83e27f"
 
 [[files]]
 file = "config/paxi/resourcepacks/meadowmark/assets/openpartiesandclaims/lang/ru_ru.json"
@@ -146,6 +198,14 @@ file = "config/paxi/resourcepacks/meadowmark/assets/skinrestorer/lang/ru_ru.json
 hash = "7727389f1dfab8eabef61054268f52286d68eae88f7552272eea69ac0b974064"
 
 [[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/structurize/lang/ru_ru.json"
+hash = "c17027551c97d975949c245706cc7b4ac913fec66384133553cd5e0ed37183f6"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/xaeroworldmap/lang/ru_ru.json"
+hash = "9e7a50da7f570d7b24f5192aa6b7ac7da51c5ceed6e8458c221b961d9a7b0b1f"
+
+[[files]]
 file = "config/paxi/resourcepacks/meadowmark/pack.mcmeta"
 hash = "067a45adf3bc70573adf722aa16b2097f46f0208ab01575d09ffa30702c3dd0e"
 
@@ -156,6 +216,10 @@ hash = "58cbdcfa94060c9d741b7e783dd1af8167fc3bd42e31d1ee6997e86a4671265d"
 [[files]]
 file = "config/sereneseasons/seasons.toml"
 hash = "721b7e5b204e5bf28c2a4c45e5e2da8e0767071fb0600e9834a218bdd3d66f12"
+
+[[files]]
+file = "config/via_romana.json"
+hash = "fc39b6967cc7186802d50d832eaaa1a888bc8b3dc6497f1a81fe53ce5ebcbf46"
 
 [[files]]
 file = "kubejs/client_scripts/meadowmark_troughs.js"
@@ -499,6 +563,11 @@ hash = "f90ec6622af5b4549f08935e6f19c9ad8aa19c36ca7b4ff073034c14eb268f32"
 metafile = true
 
 [[files]]
+file = "mods/inventory-profiles-next.pw.toml"
+hash = "ab503e89461dff879ee793253e173625b6ab868f570a371323ef725e567cf5ea"
+metafile = true
+
+[[files]]
 file = "mods/jade-addons-forge.pw.toml"
 hash = "24d27cb3caf022e154386e473bcca80e15d6ce18fa8e1367b6f9b4dc1594b446"
 metafile = true
@@ -579,6 +648,11 @@ hash = "9ea5eb69af8278115237331a30c9692f338c614d4f09479581fc4eaf28312150"
 metafile = true
 
 [[files]]
+file = "mods/libipn.pw.toml"
+hash = "0d2a00252d64ed7d2d9b19994f7accb780304be61f3903d36e810714b414c6cb"
+metafile = true
+
+[[files]]
 file = "mods/library-ferret.pw.toml"
 hash = "599c8c37e60b9f1fbfb29d10eb9ede3d174b72287b9fbe407e90b6417a27a441"
 metafile = true
@@ -604,8 +678,8 @@ hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
 metafile = true
 
 [[files]]
-file = "mods/meadowmark_core-0.1.0.jar"
-hash = "346c7795cc126dadd71b744032510d02278cbbe5efd36535b076f81d6a271005"
+file = "mods/meadowmark_core-0.2.0.jar"
+hash = "00c0059f810e420b6ab282e824b9172993d7b0eafc56cbb0df7a7045cfa91ca5"
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"

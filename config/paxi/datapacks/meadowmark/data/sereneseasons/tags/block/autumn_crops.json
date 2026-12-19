@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "vinery:grapevine_stem",
+      "required": false
+    },
+    {
+      "id": "vinery:grapevine_pot",
+      "required": false
+    },
+    {
+      "id": "vinery:apple_leaves",
+      "required": false
+    }
+  ]
+}
