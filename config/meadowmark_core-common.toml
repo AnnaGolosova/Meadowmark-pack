@@ -11,7 +11,7 @@
 	#On the server: turn away players whose pack version differs from packVersion below.
 	checkVersion = true
 	#Version of the Meadowmark pack, the same as `version` in pack/pack.toml (CI checks it).
-	packVersion = "0.7.0"
+	packVersion = "0.8.0"
 
 [crops]
 	#С9: crops grow only inside their temperature range, frost can kill them (see CropClimate).
@@ -90,3 +90,15 @@
 	coinTraders = ["vinery:wandering_winemaker"]
 	#The coin one emerald becomes.
 	emeraldCoin = "lightmanscurrency:coin_emerald"
+
+[villages]
+	#MCA village taxes go to the bank accounts of the players with enough hearts in the village, in
+	#proportion to their hearts, instead of the storage chests (see VillageTaxes).
+	shareTaxes = true
+	#Only the village head (the player with the most hearts there) and operators may change the tax.
+	headSetsTaxes = true
+	#Hearts in a village a player needs for a share of its taxes and to become its head (MCA asks 400 for
+	#the rank «Торговец», which may set the tax).
+	# Default: 400
+	# Range: 1 ~ 1000000
+	shareHearts = 400
