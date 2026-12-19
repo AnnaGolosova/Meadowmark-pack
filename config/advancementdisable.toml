@@ -21,6 +21,7 @@ disabledMods = [
     "furniture",
     "guardvillagers",
     "herbalbrews",
+    "ironchest",
     "lightmanscurrency",
     "lootr",
     "mca",

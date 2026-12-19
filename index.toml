@@ -2,11 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/advancementdisable.toml"
-hash = "bc4e46abb3ad48c5d9543450e7866c123af5500ceb98cd86c77e47598e146429"
+hash = "0edbdf3e5d9ccff08bb243363e68d3f72b4968258c9d9dfaf89f55c7ef8b7cc4"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "f95b6c4913580aba343a4adc764e7bbe34c4535d5676414cee45fb42a9f734eb"
+hash = "79090a214ecc555024bdf2bf4ce500c0ed5883658d578348da23c9c63232c4cf"
 
 [[files]]
 file = "config/coldsweat/client.toml"
@@ -98,7 +98,7 @@ hash = "3d56cfb892593814611f4e6695a0cbda63b3d46580f4f736aabe608cf9ab6994"
 
 [[files]]
 file = "config/meadowmark_core-common.toml"
-hash = "964d77d824d17a2e4bf7b82dc33d1fb7b27bf3bd024867a6559658dd8d5849dc"
+hash = "dbfde3c98a83ba9766d41f68066277185d65dcaa08a7f7b5dc6a8e4f3493c652"
 
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/meadowmark/function/rules.mcfunction"
@@ -222,8 +222,16 @@ file = "config/via_romana.json"
 hash = "fc39b6967cc7186802d50d832eaaa1a888bc8b3dc6497f1a81fe53ce5ebcbf46"
 
 [[files]]
+file = "kubejs/client_scripts/meadowmark_iron_chests.js"
+hash = "aaebd4f01276e8d57510283fe5bf78875d2f06bbf5547124a364b93d943a8afa"
+
+[[files]]
 file = "kubejs/client_scripts/meadowmark_troughs.js"
 hash = "46fd57fef19d7a4c119d39373b9cadacb03a80ee13f9e7cc057d4b027512d20b"
+
+[[files]]
+file = "kubejs/server_scripts/meadowmark_iron_chests.js"
+hash = "dc52bb0fa88d9ffc768216d97176f5dc44a6e08dff01fb1571535d3af2f293dd"
 
 [[files]]
 file = "kubejs/server_scripts/meadowmark_item_cleanup.js"
@@ -568,6 +576,11 @@ hash = "ab503e89461dff879ee793253e173625b6ab868f570a371323ef725e567cf5ea"
 metafile = true
 
 [[files]]
+file = "mods/iron-chests.pw.toml"
+hash = "dece537517d18acee6cb2d7078200f0476b5d7e2424676d1b290994fd40b2b48"
+metafile = true
+
+[[files]]
 file = "mods/jade-addons-forge.pw.toml"
 hash = "24d27cb3caf022e154386e473bcca80e15d6ce18fa8e1367b6f9b4dc1594b446"
 metafile = true
@@ -678,8 +691,8 @@ hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
 metafile = true
 
 [[files]]
-file = "mods/meadowmark_core-0.3.0.jar"
-hash = "c404798588d517af0481a8406a9065823130de27ffb6abaa961935db0adbf378"
+file = "mods/meadowmark_core-0.5.0.jar"
+hash = "72802bb0d272e64d987f2da19905f53925afd187f4a6a08af4db4d6c9415efac"
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
