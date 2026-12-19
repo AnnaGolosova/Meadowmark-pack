@@ -11,7 +11,7 @@
 	#On the server: turn away players whose pack version differs from packVersion below.
 	checkVersion = true
 	#Version of the Meadowmark pack, the same as `version` in pack/pack.toml (CI checks it).
-	packVersion = "0.6.0"
+	packVersion = "0.7.0"
 
 [crops]
 	#С9: crops grow only inside their temperature range, frost can kill them (see CropClimate).
@@ -83,3 +83,10 @@
 	#"<command>;<copper>": home, warp, back, tpa (also tpahere and tpaccept), rtp, spawn, playerspawn.
 	#Not listed or 0 = free. 10 copper = 1 iron coin, 100 = 1 gold coin.
 	prices = ["home;20", "warp;30", "back;30", "tpa;50", "rtp;100", "spawn;0", "playerspawn;0"]
+
+[trade]
+	#Merchants whose emeralds become emerald coins when a player opens their trades (see MerchantCoins):
+	#mods' own traders that Lightman's Currency does not convert by itself.
+	coinTraders = ["vinery:wandering_winemaker"]
+	#The coin one emerald becomes.
+	emeraldCoin = "lightmanscurrency:coin_emerald"

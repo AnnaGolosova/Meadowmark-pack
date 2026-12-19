@@ -288,7 +288,8 @@
     "cpm": "all"
   },
   "taxesMap": {
-    "minecraft:emerald": 1.0
+    "lightmanscurrency:coin_emerald": 1.0,
+    "lightmanscurrency:coin_gold": 0.1
   },
   "scaleEyeHeightWithPlayerHeight": true,
   "configDefaultsVersion": 1,

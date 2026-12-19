@@ -6,7 +6,7 @@ hash = "0edbdf3e5d9ccff08bb243363e68d3f72b4968258c9d9dfaf89f55c7ef8b7cc4"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "79090a214ecc555024bdf2bf4ce500c0ed5883658d578348da23c9c63232c4cf"
+hash = "5a81a32daf85e4aeed661b828ad6550f6c3595e5aa90ca18be2bebb01299b01e"
 
 [[files]]
 file = "config/coldsweat/client.toml"
@@ -29,6 +29,10 @@ file = "config/customwindowtitle/icon.png"
 hash = "3d9b24e054064a34a0ecc93e47c9122d0baeb852b5a3de835384a34fce07fb9b"
 
 [[files]]
+file = "config/emi.css"
+hash = "4a54fd029f3a075b3ffedb3c7a5c960850b40ed24db234e86d2e1b6b2239e42b"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/animals.snbt"
 hash = "330fd265ca3867c4c4c57c66340d5c027cb2ee9efcef0eb4312fcf22831e4ef1"
 
@@ -38,11 +42,11 @@ hash = "2b242fb0015fc2b95c1da378da3cfcbe41d46572a078d68edcf1f2cf20f24fcf"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/colonies.snbt"
-hash = "6d629b4c22d9fe1531f47b99fb74ac7d2d992e857d3cd4ba63d404e69e7042b0"
+hash = "37aa65dcfa2f727627923fadd34fa9b8d3037f3e2287468a41b87f2c08e58f04"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
-hash = "cbb76fc7cc753615c3812dc90a0f99b719b549aa49e951c919e2b79fc65c3904"
+hash = "803bbabbb71baea362a66d7eef7fd42db7c30b6b0c2580fff2fc06439ad25e67"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/farming.snbt"
@@ -54,7 +58,11 @@ hash = "72fa2ee20d6fcf93089b5a9fcb7b2f5c1d069ccddfd209e247346248d430a972"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/travel.snbt"
-hash = "326e0931a22484545d35b1c4e90a84f659392d2e2c8661510df8dcacd62a9489"
+hash = "29695e2dff2168bb62d2388320bbfc88b8722af89a3b40c855237417b1a49e34"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/villages.snbt"
+hash = "af82df9ed0f7002b883de1850139fc5df9cb8d5df4c9175e14b65ebdccab3865"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/welcome.snbt"
@@ -70,11 +78,11 @@ hash = "baa45686808fad90448052aee88020a366cfa92eb3e0dcf3e2996d5ffa032650"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "78976da83811f2aa699551b9dd50a205c751fc174c263652b70bc020401ac95e"
+hash = "b8c804ed9b47e4bfef68e6d08ce4b8598b3adf7230bb3111187eb6edaecf9e7a"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "78976da83811f2aa699551b9dd50a205c751fc174c263652b70bc020401ac95e"
+hash = "b8c804ed9b47e4bfef68e6d08ce4b8598b3adf7230bb3111187eb6edaecf9e7a"
 
 [[files]]
 file = "config/guardvillagers-common.toml"
@@ -82,7 +90,7 @@ hash = "b52ee7a55c2dacd06db31948102e8ffd3081b217fe7c9f57683e68cb31939c44"
 
 [[files]]
 file = "config/jeresources-common.toml"
-hash = "8f60f130070888ec0381be7438fbd152a6fabd0d16e062efcc08be40493ced16"
+hash = "064ced4e355bb34ae08c7fe38d30b62a8458aefb351316740675d7c97550b771"
 
 [[files]]
 file = "config/lc_ftb_hook-server.toml"
@@ -94,11 +102,11 @@ hash = "62709485b77999e2523cc5375ba523cacdaaa9c88e5a3e65a97fca7a5b6bc886"
 
 [[files]]
 file = "config/mca.json"
-hash = "3d56cfb892593814611f4e6695a0cbda63b3d46580f4f736aabe608cf9ab6994"
+hash = "39c9f1d4e912bec52126513b1b1fc070b10a4c081eb716fa6e71cd8b82935a39"
 
 [[files]]
 file = "config/meadowmark_core-common.toml"
-hash = "dbfde3c98a83ba9766d41f68066277185d65dcaa08a7f7b5dc6a8e4f3493c652"
+hash = "e4db1469b6a1b49f3337bcff77bf00eb3083f29f652bef864d1ed5ee26aecafa"
 
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/meadowmark/function/rules.mcfunction"
@@ -481,6 +489,11 @@ hash = "9e2b351f3cabb1252259f5383e6f2fec3e3d90534dbecddef4ed183eba42f35a"
 metafile = true
 
 [[files]]
+file = "mods/emi.pw.toml"
+hash = "67bb77eae0b644960be3b1074178ceb5d54facbb42f326981b9d94625238a54a"
+metafile = true
+
+[[files]]
 file = "mods/enchantment-descriptions.pw.toml"
 hash = "88b9e727611f06350c407aeb4ccb41207b5058fef127abe0ff24c13505618aaf"
 metafile = true
@@ -691,8 +704,8 @@ hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
 metafile = true
 
 [[files]]
-file = "mods/meadowmark_core-0.5.0.jar"
-hash = "72802bb0d272e64d987f2da19905f53925afd187f4a6a08af4db4d6c9415efac"
+file = "mods/meadowmark_core-0.5.1.jar"
+hash = "bd14f6a2d7b8f2cbafca918228beca83f2b373867469c423fc62da9a609076cd"
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"

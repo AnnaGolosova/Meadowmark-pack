@@ -1,0 +1,358 @@
+{
+	default_quest_shape: "circle"
+	filename: "villages"
+	group: ""
+	icon: {
+		id: "mca:blueprint"
+	}
+	id: "422B54E9F8460C83"
+	order_index: 6
+	quests: [
+		{
+			id: "296D1DB821E20BC7"
+			rewards: [
+				{
+					count: 5
+					id: "5927BDCEA2C17C3A"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6AA6088617D00891"
+					type: "checkmark"
+				}
+			]
+			x: 0.00d
+			y: 0.00d
+			shape: "gear"
+			size: 1.5d
+		}
+		{
+			id: "7B9291D97690D947"
+			rewards: [
+				{
+					count: 1
+					id: "54AE85A10F076686"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4C328DC3DAB41F86"
+					item: {
+						count: 1
+						id: "mca:bouquet"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: -0.90d
+			dependencies: [
+				"296D1DB821E20BC7"
+			]
+		}
+		{
+			id: "63B51AA8963B6B0C"
+			rewards: [
+				{
+					count: 1
+					id: "53A4D960D3D6E433"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1E5D96245BF5F8A0"
+					item: {
+						count: 1
+						id: "mca:blueprint"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: 0.90d
+			dependencies: [
+				"296D1DB821E20BC7"
+			]
+		}
+		{
+			id: "5E1F5132CA99F8BA"
+			rewards: [
+				{
+					count: 1
+					id: "59DB5E6814761DD8"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "566B1AE1EDC13EEC"
+					type: "checkmark"
+				}
+			]
+			x: 3.60d
+			y: 0.90d
+			dependencies: [
+				"63B51AA8963B6B0C"
+			]
+		}
+		{
+			id: "75988DC4F1661FA7"
+			rewards: [
+				{
+					count: 2
+					id: "2330B9E30BAC1933"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "004B3498C078F749"
+					item: {
+						count: 1
+						id: "minecraft:bell"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: 0.90d
+			dependencies: [
+				"5E1F5132CA99F8BA"
+			]
+		}
+		{
+			id: "797ACBD7E901B191"
+			rewards: [
+				{
+					count: 1
+					id: "22C3F2AFE1ED4D86"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "209F4C363C8251C2"
+					type: "checkmark"
+				}
+			]
+			x: 3.60d
+			y: -0.90d
+			dependencies: [
+				"7B9291D97690D947"
+				"63B51AA8963B6B0C"
+			]
+		}
+		{
+			id: "69D6A336386949C8"
+			rewards: [
+				{
+					count: 2
+					id: "3249369250C91CE0"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "11503A289A059C03"
+					item: {
+						count: 1
+						id: "minecraft:lectern"
+					}
+					type: "item"
+				}
+				{
+					id: "7013B956D8467A49"
+					item: {
+						count: 1
+						id: "minecraft:chest"
+					}
+					type: "item"
+					count: 4L
+				}
+			]
+			x: 5.40d
+			y: -0.90d
+			dependencies: [
+				"797ACBD7E901B191"
+				"75988DC4F1661FA7"
+			]
+		}
+		{
+			id: "4C09D88A9FE4FF64"
+			rewards: [
+				{
+					count: 1
+					id: "463DDEB8B9BE8E78"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4FE1AC2043489A6E"
+					type: "checkmark"
+				}
+			]
+			x: 7.20d
+			y: 0.00d
+			dependencies: [
+				"69D6A336386949C8"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "1974990FCB3C829F"
+			rewards: [
+				{
+					count: 1
+					id: "08977CDC57462F1F"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0FA075B39BC00276"
+					type: "checkmark"
+				}
+			]
+			x: 9.00d
+			y: -0.90d
+			dependencies: [
+				"4C09D88A9FE4FF64"
+			]
+		}
+		{
+			id: "320D7C3609A2070E"
+			rewards: [
+				{
+					count: 2
+					id: "30E929832F1D39E0"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "442E41A1DB6F6388"
+					type: "checkmark"
+				}
+			]
+			x: 9.00d
+			y: 0.90d
+			dependencies: [
+				"4C09D88A9FE4FF64"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "10078F7DE7FF403B"
+			rewards: [
+				{
+					count: 1
+					id: "753A73C280C2A67B"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "199D76C1868BB6A7"
+					item: {
+						count: 1
+						id: "mca:comb"
+					}
+					type: "item"
+				}
+				{
+					id: "39B8CD06AD81044C"
+					item: {
+						count: 1
+						id: "mca:needle_and_thread"
+					}
+					type: "item"
+				}
+			]
+			x: 0.00d
+			y: 1.80d
+			dependencies: [
+				"296D1DB821E20BC7"
+			]
+		}
+		{
+			id: "68141B72E3C5B4ED"
+			rewards: [
+				{
+					count: 1
+					id: "7906BC991E1A5C57"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3F227C8C49820212"
+					item: {
+						count: 1
+						id: "mca:family_tree"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: 2.70d
+			dependencies: [
+				"10078F7DE7FF403B"
+			]
+		}
+	]
+}
