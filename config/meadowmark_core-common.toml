@@ -11,7 +11,7 @@
 	#On the server: turn away players whose pack version differs from packVersion below.
 	checkVersion = true
 	#Version of the Meadowmark pack, the same as `version` in pack/pack.toml (CI checks it).
-	packVersion = "0.4.0"
+	packVersion = "0.5.0"
 
 [crops]
 	#С9: crops grow only inside their temperature range, frost can kill them (see CropClimate).
@@ -57,16 +57,21 @@
 	breedingSeasons = ["*;spring,summer,autumn"]
 
 [work]
-	#С2: players earn copper coins for felled logs, mined ores and ripe harvests (see WorkPay).
+	#С2: players earn copper coins for the work of their job, chosen in the inventory's "Работа" tab (see WorkPay, Jobs).
 	#Blocks placed by players or machines pay nothing; creative players and fake players are not paid.
 	enabled = true
-	#"<block or #tag>;<copper>" or "<block or #tag>;<copper>;ripe" (paid only for a fully grown crop).
-	#The first matching line wins. In the main chain 10 copper = 1 iron, 100 = 1 gold, 1000 = 1 emerald coin;
-	#villagers pay about 1 emerald coin for 20 wheat.
-	rates = ["#minecraft:logs;5", "#c:ores/coal;8", "#c:ores/copper;6", "#c:ores/iron;20", "#c:ores/gold;40", "#c:ores/redstone;10", "#c:ores/lapis;15", "#c:ores/quartz;10", "#c:ores/diamond;150", "#c:ores/emerald;150", "#c:ores/netherite_scrap;300", "#c:ores;10", "minecraft:melon;3", "minecraft:pumpkin;3", "#minecraft:crops;3;ripe"]
+	#"<job>;<block or #tag>;<copper>", "<job>;<block or #tag>;<copper>;ripe" (only a fully grown crop),
+	#"<job>;fish;<copper>" (each catch) or "<job>;monster;<copper>" (each hostile mob killed).
+	#Jobs: lumberjack, miner, farmer, fisher, hunter. Per job the first matching line wins. In the main chain
+	#10 copper = 1 iron, 100 = 1 gold, 1000 = 1 emerald coin; villagers pay about 1 emerald coin for 20 wheat.
+	rates = ["lumberjack;#minecraft:logs;5", "miner;#c:ores/coal;8", "miner;#c:ores/copper;6", "miner;#c:ores/iron;20", "miner;#c:ores/gold;40", "miner;#c:ores/redstone;10", "miner;#c:ores/lapis;15", "miner;#c:ores/quartz;10", "miner;#c:ores/diamond;150", "miner;#c:ores/emerald;150", "miner;#c:ores/netherite_scrap;300", "miner;#c:ores;10", "farmer;minecraft:melon;3", "farmer;minecraft:pumpkin;3", "farmer;#minecraft:crops;3;ripe", "fisher;fish;6", "hunter;monster;8"]
 	#Most copper one player can earn this way in one game day; 0 = no limit.
 	# Default: 2000
 	# Range: 0 ~ 1000000
 	dailyLimit = 2000
 	#Lightman's Currency coin chain to pay in.
 	coinChain = "main"
+	#Game days a player must wait after taking (or quitting) a job before changing it again; the first job is free.
+	# Default: 1
+	# Range: 0 ~ 100
+	changeCooldownDays = 1
