@@ -6,7 +6,7 @@
 		id: "animalhusbandry:brush"
 	}
 	id: "19647DB2FBFA1430"
-	order_index: 4
+	order_index: 5
 	quests: [
 		{
 			id: "0F35A657E5F4D784"
@@ -33,32 +33,30 @@
 			]
 			x: 0.00d
 			y: 0.00d
+			shape: "gear"
+			size: 1.5d
 		}
 		{
-			id: "265A94C2A6CAAE00"
+			id: "2B90F35BAD4DF870"
 			rewards: [
 				{
-					count: 1
-					id: "2AB858A41748A2E8"
+					count: 5
+					id: "3D6F0C934FD50F14"
 					item: {
 						count: 1
-						id: "lightmanscurrency:coin_iron"
+						id: "lightmanscurrency:coin_copper"
 					}
 					type: "item"
 				}
 			]
 			tasks: [
 				{
-					id: "323208E42DF882C8"
-					item: {
-						count: 1
-						id: "animalhusbandry:brush"
-					}
-					type: "item"
+					id: "5C9D6740359B446C"
+					type: "checkmark"
 				}
 			]
 			x: 1.80d
-			y: -0.90d
+			y: 0.00d
 			dependencies: [
 				"0F35A657E5F4D784"
 			]
@@ -86,10 +84,123 @@
 					type: "item"
 				}
 			]
-			x: 1.80d
+			x: 3.60d
+			y: -0.90d
+			dependencies: [
+				"2B90F35BAD4DF870"
+			]
+		}
+		{
+			id: "5D397678664507AC"
+			rewards: [
+				{
+					count: 5
+					id: "68E8B1C8BFABD012"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7085DFAC389B3240"
+					item: {
+						count: 1
+						id: "minecraft:water_bucket"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
 			y: 0.90d
 			dependencies: [
-				"0F35A657E5F4D784"
+				"2B90F35BAD4DF870"
+			]
+		}
+		{
+			id: "1E3955B41DF54F98"
+			rewards: [
+				{
+					count: 1
+					id: "1FBB5F1DBFADD23A"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2621C3E975054879"
+					type: "checkmark"
+				}
+			]
+			x: 5.40d
+			y: 0.00d
+			dependencies: [
+				"597532C126F1754F"
+				"5D397678664507AC"
+			]
+		}
+		{
+			id: "265A94C2A6CAAE00"
+			rewards: [
+				{
+					count: 1
+					id: "2AB858A41748A2E8"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "323208E42DF882C8"
+					item: {
+						count: 1
+						id: "animalhusbandry:brush"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: -1.80d
+			dependencies: [
+				"2B90F35BAD4DF870"
+			]
+		}
+		{
+			id: "153ABDA79FE5C3CD"
+			rewards: [
+				{
+					count: 1
+					id: "4F3E9B103126D423"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "07DA832952C61CB3"
+					item: {
+						count: 1
+						id: "animalhusbandry:brushing_post"
+					}
+					type: "item"
+				}
+			]
+			x: 0.00d
+			y: -1.80d
+			dependencies: [
+				"265A94C2A6CAAE00"
 			]
 		}
 		{
@@ -115,10 +226,10 @@
 					type: "item"
 				}
 			]
-			x: 3.60d
+			x: 7.20d
 			y: -0.90d
 			dependencies: [
-				"265A94C2A6CAAE00"
+				"1E3955B41DF54F98"
 			]
 		}
 		{
@@ -144,39 +255,96 @@
 					type: "item"
 				}
 			]
-			x: 3.60d
+			x: 7.20d
 			y: 0.90d
 			dependencies: [
-				"597532C126F1754F"
+				"1E3955B41DF54F98"
 			]
 		}
 		{
-			id: "6FAAB1F7AD4D6644"
+			id: "72A27A9544181143"
 			rewards: [
 				{
-					count: 1
-					id: "3609A5C1720E3169"
+					count: 2
+					id: "6F55CEE84E2AA471"
 					item: {
 						count: 1
-						id: "lightmanscurrency:coin_gold"
+						id: "lightmanscurrency:coin_iron"
 					}
 					type: "item"
 				}
 			]
 			tasks: [
 				{
-					id: "0E16AB47DE957829"
+					id: "743AD5E9BAF8AFD5"
+					type: "checkmark"
+				}
+			]
+			x: 9.00d
+			y: 0.00d
+			dependencies: [
+				"5E9B61B217BDC43C"
+				"7346888986E0E95D"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "53C4B91F1C7BC8B0"
+			rewards: [
+				{
+					count: 1
+					id: "7FBF55A79395FF10"
 					item: {
 						count: 1
-						id: "animalhusbandry:animal_medicine"
+						id: "lightmanscurrency:coin_iron"
 					}
 					type: "item"
 				}
 			]
-			x: 5.40d
+			tasks: [
+				{
+					id: "5F6EDAA547D3C6BB"
+					item: {
+						count: 1
+						id: "animalhusbandry:chicken_nest"
+					}
+					type: "item"
+				}
+			]
+			x: 9.00d
+			y: -1.80d
+			dependencies: [
+				"72A27A9544181143"
+			]
+		}
+		{
+			id: "5C39F1975EAF9DC0"
+			rewards: [
+				{
+					count: 1
+					id: "10E5BCB896096C68"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "13127E02B4BBD05A"
+					item: {
+						count: 1
+						id: "minecraft:milk_bucket"
+					}
+					type: "item"
+				}
+			]
+			x: 10.80d
 			y: -0.90d
 			dependencies: [
-				"5E9B61B217BDC43C"
+				"72A27A9544181143"
 			]
 		}
 		{
@@ -202,10 +370,180 @@
 					type: "item"
 				}
 			]
-			x: 5.40d
+			x: 10.80d
 			y: 0.90d
 			dependencies: [
-				"7346888986E0E95D"
+				"5C39F1975EAF9DC0"
+			]
+		}
+		{
+			id: "14FAA0FA1725F54B"
+			rewards: [
+				{
+					count: 1
+					id: "4D028D9B48978CCB"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5837DD13FF4C0003"
+					item: {
+						count: 1
+						id: "animalhusbandry:truffle"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: -1.80d
+			dependencies: [
+				"1E3955B41DF54F98"
+			]
+		}
+		{
+			id: "6FAAB1F7AD4D6644"
+			rewards: [
+				{
+					count: 1
+					id: "3609A5C1720E3169"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0E16AB47DE957829"
+					item: {
+						count: 1
+						id: "animalhusbandry:animal_medicine"
+					}
+					type: "item"
+				}
+			]
+			x: 7.20d
+			y: -1.80d
+			dependencies: [
+				"14FAA0FA1725F54B"
+			]
+		}
+		{
+			id: "674C23FA5056DC02"
+			rewards: [
+				{
+					count: 1
+					id: "63C52541DC16EADC"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0A180BC606CF92D0"
+					item: {
+						count: 1
+						id: "animalhusbandry:barn_bell"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: 1.80d
+			dependencies: [
+				"1E3955B41DF54F98"
+			]
+		}
+		{
+			id: "1CB112B122D43B7A"
+			rewards: [
+				{
+					count: 1
+					id: "1919FEDC976C9334"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "34820254ABEA8FD9"
+					item: {
+						count: 1
+						id: "animalhusbandry:angora_yarn"
+					}
+					type: "item"
+				}
+			]
+			x: 10.80d
+			y: 1.80d
+			dependencies: [
+				"72A27A9544181143"
+			]
+		}
+		{
+			id: "7490B2F2FB1A4F37"
+			rewards: [
+				{
+					count: 1
+					id: "7B04C4DC4D4DB06B"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "295340EE145A70AB"
+					item: {
+						count: 1
+						id: "minecraft:name_tag"
+					}
+					type: "item"
+				}
+			]
+			x: 9.00d
+			y: 1.80d
+			dependencies: [
+				"72A27A9544181143"
+			]
+		}
+		{
+			id: "28CAF84EA4B122D9"
+			rewards: [
+				{
+					count: 5
+					id: "3CD9927CD6F42B3A"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0A28BFE945CE196F"
+					type: "checkmark"
+				}
+			]
+			x: 5.40d
+			y: 1.80d
+			dependencies: [
+				"1E3955B41DF54F98"
 			]
 		}
 	]

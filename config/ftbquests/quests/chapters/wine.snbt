@@ -6,7 +6,7 @@
 		id: "vinery:red_wine"
 	}
 	id: "64FD69B08ACA1408"
-	order_index: 3
+	order_index: 4
 	quests: [
 		{
 			id: "61CFC9EF9F3D9652"
@@ -36,6 +36,36 @@
 			y: 0.00d
 		}
 		{
+			id: "74C8EE43546C7AB5"
+			rewards: [
+				{
+					count: 1
+					id: "31B23DBB92DEA4A2"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "421FE9EC77C24AE6"
+					item: {
+						count: 1
+						id: "vinery:grapevine_stem"
+					}
+					type: "item"
+					count: 4L
+				}
+			]
+			x: 1.80d
+			y: 0.00d
+			dependencies: [
+				"61CFC9EF9F3D9652"
+			]
+		}
+		{
 			id: "38745E92C5900AEF"
 			rewards: [
 				{
@@ -53,36 +83,7 @@
 					id: "1F1A899E80D76F14"
 					item: {
 						count: 1
-						id: "vinery:apple_press"
-					}
-					type: "item"
-				}
-			]
-			x: 1.80d
-			y: 0.00d
-			dependencies: [
-				"61CFC9EF9F3D9652"
-			]
-		}
-		{
-			id: "6A3B52DEB6E603C4"
-			rewards: [
-				{
-					count: 1
-					id: "0EA5860FED3983F8"
-					item: {
-						count: 1
-						id: "lightmanscurrency:coin_iron"
-					}
-					type: "item"
-				}
-			]
-			tasks: [
-				{
-					id: "31D76A872E80FA84"
-					item: {
-						count: 1
-						id: "vinery:red_grapejuice"
+						id: "vinery:grapevine_pot"
 					}
 					type: "item"
 				}
@@ -90,7 +91,7 @@
 			x: 3.60d
 			y: -0.90d
 			dependencies: [
-				"38745E92C5900AEF"
+				"74C8EE43546C7AB5"
 			]
 		}
 		{
@@ -120,7 +121,37 @@
 			x: 3.60d
 			y: 0.90d
 			dependencies: [
+				"74C8EE43546C7AB5"
+			]
+		}
+		{
+			id: "6A3B52DEB6E603C4"
+			rewards: [
+				{
+					count: 1
+					id: "0EA5860FED3983F8"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "31D76A872E80FA84"
+					item: {
+						count: 1
+						id: "vinery:red_grapejuice"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: 0.00d
+			dependencies: [
 				"38745E92C5900AEF"
+				"16003CD1A32693E9"
 			]
 		}
 		{
@@ -146,11 +177,10 @@
 					type: "item"
 				}
 			]
-			x: 5.40d
+			x: 7.20d
 			y: 0.00d
 			dependencies: [
 				"6A3B52DEB6E603C4"
-				"16003CD1A32693E9"
 			]
 		}
 		{
@@ -176,13 +206,101 @@
 					type: "item"
 				}
 			]
-			x: 7.20d
+			x: 9.00d
 			y: 0.00d
 			dependencies: [
 				"057A62FB9CE3ED02"
 			]
 			shape: "hexagon"
 			size: 1.5d
+		}
+		{
+			id: "4705903407E74E1A"
+			rewards: [
+				{
+					count: 1
+					id: "55237E872151EC39"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5FD75F34EBC31D4D"
+					item: {
+						count: 1
+						id: "vinery:apple_press"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: 1.80d
+			dependencies: [
+				"16003CD1A32693E9"
+			]
+		}
+		{
+			id: "1D13233C6B72F75B"
+			rewards: [
+				{
+					count: 1
+					id: "211811F1DC4A4E31"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "19393EFB7C5A296E"
+					item: {
+						count: 1
+						id: "vinery:apple_cider"
+					}
+					type: "item"
+				}
+			]
+			x: 7.20d
+			y: 1.80d
+			dependencies: [
+				"4705903407E74E1A"
+				"057A62FB9CE3ED02"
+			]
+		}
+		{
+			id: "477815D6A1172034"
+			rewards: [
+				{
+					count: 1
+					id: "61AB4E378B763F6B"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "469EA57E02CFC7A4"
+					item: {
+						count: 1
+						id: "vinery:oak_wine_rack_small"
+					}
+					type: "item"
+				}
+			]
+			x: 10.80d
+			y: 0.00d
+			dependencies: [
+				"6897D8C8A124C73A"
+			]
 		}
 	]
 }

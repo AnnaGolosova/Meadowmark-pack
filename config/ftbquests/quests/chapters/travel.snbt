@@ -6,7 +6,7 @@
 		id: "shippy_ships:ship_builder"
 	}
 	id: "77956B2763E6FF17"
-	order_index: 9
+	order_index: 11
 	quests: [
 		{
 			id: "752AA6386672873F"
@@ -93,6 +93,65 @@
 			]
 		}
 		{
+			id: "15A9CEF077CD0FD2"
+			rewards: [
+				{
+					count: 1
+					id: "5D9093706612B302"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "33E541841E1487B0"
+					item: {
+						count: 1
+						id: "countryroads:surveyors_stake"
+					}
+					type: "item"
+					count: 2L
+				}
+			]
+			x: 1.80d
+			y: 0.90d
+			dependencies: [
+				"752AA6386672873F"
+			]
+		}
+		{
+			id: "514958A854988944"
+			rewards: [
+				{
+					count: 1
+					id: "2144FE51A0B21CC9"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5B0090DA1C71F8CD"
+					item: {
+						count: 1
+						id: "via_romana:charting_map"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: 0.90d
+			dependencies: [
+				"15A9CEF077CD0FD2"
+			]
+		}
+		{
 			id: "3C535F1AFFAAF3F3"
 			rewards: [
 				{
@@ -115,8 +174,8 @@
 					type: "item"
 				}
 			]
-			x: 1.80d
-			y: 0.90d
+			x: 0.00d
+			y: 1.80d
 			dependencies: [
 				"752AA6386672873F"
 			]

@@ -9,6 +9,30 @@
 	order_index: 1
 	quests: [
 		{
+			id: "0AF7D0F02179EA56"
+			rewards: [
+				{
+					count: 5
+					id: "6708A562D7AB14EB"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "618FC0AAB5651278"
+					type: "checkmark"
+				}
+			]
+			x: 0.00d
+			y: 0.00d
+			shape: "gear"
+			size: 1.5d
+		}
+		{
 			id: "31F2BB1384AD5D7C"
 			rewards: [
 				{
@@ -31,37 +55,10 @@
 					type: "item"
 				}
 			]
-			x: 0.00d
-			y: 0.00d
-		}
-		{
-			id: "11A9BEBA2748E665"
-			rewards: [
-				{
-					count: 1
-					id: "61BC9ADD959F1327"
-					item: {
-						count: 1
-						id: "lightmanscurrency:coin_iron"
-					}
-					type: "item"
-				}
-			]
-			tasks: [
-				{
-					id: "72E44D275E1C72D9"
-					item: {
-						count: 1
-						id: "minecraft:wheat"
-					}
-					type: "item"
-					count: 16L
-				}
-			]
 			x: 1.80d
 			y: 0.00d
 			dependencies: [
-				"31F2BB1384AD5D7C"
+				"0AF7D0F02179EA56"
 			]
 		}
 		{
@@ -88,7 +85,121 @@
 				}
 			]
 			x: 1.80d
+			y: -1.80d
+			dependencies: [
+				"0AF7D0F02179EA56"
+			]
+		}
+		{
+			id: "11A9BEBA2748E665"
+			rewards: [
+				{
+					count: 1
+					id: "61BC9ADD959F1327"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "72E44D275E1C72D9"
+					item: {
+						count: 1
+						id: "minecraft:wheat"
+					}
+					type: "item"
+					count: 16L
+				}
+			]
+			x: 3.60d
+			y: 0.00d
+			dependencies: [
+				"31F2BB1384AD5D7C"
+			]
+		}
+		{
+			id: "7E6136CDC0CC1669"
+			rewards: [
+				{
+					count: 5
+					id: "2525C87D40C15888"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6AF278ADCF8C10F1"
+					type: "checkmark"
+				}
+			]
+			x: 3.60d
 			y: -1.50d
+			dependencies: [
+				"31F2BB1384AD5D7C"
+			]
+		}
+		{
+			id: "093D99CC52A3C328"
+			rewards: [
+				{
+					count: 1
+					id: "182FEA6F348780E2"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "428B4F18ADF2C4A6"
+					item: {
+						count: 1
+						id: "minecraft:glass"
+					}
+					type: "item"
+					count: 16L
+				}
+			]
+			x: 5.40d
+			y: -2.10d
+			dependencies: [
+				"7E6136CDC0CC1669"
+			]
+		}
+		{
+			id: "2A550F34956D9389"
+			rewards: [
+				{
+					count: 1
+					id: "5D61DCDB93CE6EA5"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "33E5C11CD3685C28"
+					item: {
+						count: 1
+						id: "farmersdelight:organic_compost"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: 1.50d
 			dependencies: [
 				"31F2BB1384AD5D7C"
 			]
@@ -135,8 +246,8 @@
 					count: 4L
 				}
 			]
-			x: 3.60d
-			y: -0.90d
+			x: 5.40d
+			y: -0.60d
 			dependencies: [
 				"11A9BEBA2748E665"
 			]
@@ -165,8 +276,8 @@
 					count: 8L
 				}
 			]
-			x: 3.60d
-			y: 0.90d
+			x: 5.40d
+			y: 0.60d
 			dependencies: [
 				"11A9BEBA2748E665"
 			]
@@ -213,10 +324,39 @@
 					count: 4L
 				}
 			]
-			x: 5.40d
-			y: -0.90d
+			x: 7.20d
+			y: -0.60d
 			dependencies: [
 				"7F19278ECCA5115A"
+			]
+		}
+		{
+			id: "08949FD01A31C166"
+			rewards: [
+				{
+					count: 1
+					id: "013975FD71516DD9"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7543EAF79C16A97B"
+					item: {
+						count: 1
+						id: "farm_and_charm:silo_wood"
+					}
+					type: "item"
+				}
+			]
+			x: 7.20d
+			y: 0.90d
+			dependencies: [
+				"66255EFA16557566"
 			]
 		}
 		{
@@ -243,18 +383,47 @@
 					count: 4L
 				}
 			]
-			x: 5.40d
+			x: 9.00d
 			y: 0.90d
 			dependencies: [
-				"66255EFA16557566"
+				"08949FD01A31C166"
 			]
 		}
 		{
-			id: "08949FD01A31C166"
+			id: "041C71D9BE0996B5"
 			rewards: [
 				{
 					count: 1
-					id: "013975FD71516DD9"
+					id: "47875E0666E25E9F"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "329FBA128976501F"
+					item: {
+						count: 1
+						id: "farm_and_charm:water_sprinkler"
+					}
+					type: "item"
+				}
+			]
+			x: 9.00d
+			y: 2.10d
+			dependencies: [
+				"08949FD01A31C166"
+			]
+		}
+		{
+			id: "42EFD95E60E85A6C"
+			rewards: [
+				{
+					count: 1
+					id: "1876D4293D233258"
 					item: {
 						count: 1
 						id: "lightmanscurrency:coin_gold"
@@ -264,7 +433,7 @@
 			]
 			tasks: [
 				{
-					id: "7543EAF79C16A97B"
+					id: "642C8DACC554B5EB"
 					item: {
 						count: 1
 						id: "farmersdelight:straw"
@@ -273,15 +442,16 @@
 					count: 16L
 				}
 				{
-					id: "5765466CBFF730B1"
+					id: "06F2853BE3F58DF2"
 					item: {
 						count: 1
-						id: "farm_and_charm:silo_wood"
+						id: "minecraft:hay_block"
 					}
 					type: "item"
+					count: 4L
 				}
 			]
-			x: 7.20d
+			x: 10.80d
 			y: 0.00d
 			dependencies: [
 				"52BB264609625CDB"

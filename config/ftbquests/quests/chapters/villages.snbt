@@ -6,7 +6,7 @@
 		id: "mca:blueprint"
 	}
 	id: "422B54E9F8460C83"
-	order_index: 6
+	order_index: 7
 	quests: [
 		{
 			id: "296D1DB821E20BC7"
@@ -287,6 +287,60 @@
 			]
 			shape: "hexagon"
 			size: 1.5d
+		}
+		{
+			id: "35E2372E0DC4A90C"
+			rewards: [
+				{
+					count: 2
+					id: "57F0A527099D7E6B"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "329AFD7095496F03"
+					item: {
+						count: 1
+						id: "meadowmark_core:market_stall"
+					}
+					type: "item"
+				}
+			]
+			x: 7.20d
+			y: 1.80d
+			dependencies: [
+				"75988DC4F1661FA7"
+			]
+		}
+		{
+			id: "1DFB17FC452CFBDF"
+			rewards: [
+				{
+					count: 1
+					id: "19BC3FBB324E40CC"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5CD9FB7B29A51435"
+					type: "checkmark"
+				}
+			]
+			x: 9.00d
+			y: 2.70d
+			dependencies: [
+				"35E2372E0DC4A90C"
+			]
 		}
 		{
 			id: "10078F7DE7FF403B"

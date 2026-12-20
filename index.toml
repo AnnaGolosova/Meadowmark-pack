@@ -6,7 +6,7 @@ hash = "0edbdf3e5d9ccff08bb243363e68d3f72b4968258c9d9dfaf89f55c7ef8b7cc4"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "847b9a2e33d50df22f9d4073a5edeed863ccdbfebd95d61107770eb8291f41b4"
+hash = "9b6f5c6d933c739b831c53202871c2c8ffe62fd0ed60168daeba50b50093604e"
 
 [[files]]
 file = "config/coldsweat/client.toml"
@@ -34,43 +34,51 @@ hash = "9cbc25861ce6c3ba2795ed792a0518f8af827620f69b02049e724056a956f6c0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/animals.snbt"
-hash = "330fd265ca3867c4c4c57c66340d5c027cb2ee9efcef0eb4312fcf22831e4ef1"
+hash = "422f7940b6f9979862d6db9cc7247e4a34f22d44e56c583912539b8b6e0a97ad"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/coins.snbt"
-hash = "2b242fb0015fc2b95c1da378da3cfcbe41d46572a078d68edcf1f2cf20f24fcf"
+hash = "7cbf00ffe8fc07bb82bee2800a8cc8e7bce38b59dc0c29c4a479c937f3ccc2ce"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/colonies.snbt"
-hash = "37aa65dcfa2f727627923fadd34fa9b8d3037f3e2287468a41b87f2c08e58f04"
+hash = "20aa30940edce6c0930b3bbad720d64729fa81f8ff2231cd15e302c6256683ea"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
-hash = "803bbabbb71baea362a66d7eef7fd42db7c30b6b0c2580fff2fc06439ad25e67"
+hash = "a331f13cdb252c757103c571d75a72615b82ef26e354d052fec4289d15819d90"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/farming.snbt"
-hash = "c117f0fd0c6ac52031f1323d9ea26fd7562ffca85a37961319eec4b4f1324e1e"
+hash = "a4ac2fb80a9b493d169b5029970946c208a444101e232bb61a3f0f7bb978d246"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kitchen.snbt"
-hash = "72fa2ee20d6fcf93089b5a9fcb7b2f5c1d069ccddfd209e247346248d430a972"
+hash = "1a556a140722142d1658c4d70f9005f659bf6dc564844eef0f55443c6170297e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/storage.snbt"
+hash = "6434510b7e3c1bd5762eca2316d21739b769f03cd10bb73c3071ee2ae5b74f3f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/travel.snbt"
-hash = "29695e2dff2168bb62d2388320bbfc88b8722af89a3b40c855237417b1a49e34"
+hash = "07ce97c52c387e3b6f4e2abeeb152b67280ea68a1c2cecc4f55893d9248528bb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/villages.snbt"
-hash = "af82df9ed0f7002b883de1850139fc5df9cb8d5df4c9175e14b65ebdccab3865"
+hash = "5cfa0dcd9d18a832bca9e33eaffb0edd8917166e848151c14a074dc75aff82f2"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/warmth.snbt"
+hash = "9fc4174b86fa94add0fc6f6663e91e47e2ad84da0041b77d6b24e279af496eb4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/welcome.snbt"
-hash = "bec81f505fa0d0e80bf728a96e27683f883a8bcbc1877340b8c893b209bc4bcd"
+hash = "ff224531a8e8a2171b98bcbfe11031b4a8d712ea8f653f65f4c01d5f0a0aede0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/wine.snbt"
-hash = "d3185d6caa774c364718ddac3a4c66310c3b0e0a6a0f551b4d0e710ad26fc5b9"
+hash = "d2a8dd1eaab0aa6fa1b211114fb9c019eeb0bb0d157b4e6486d76680dc9cc53d"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -78,11 +86,11 @@ hash = "baa45686808fad90448052aee88020a366cfa92eb3e0dcf3e2996d5ffa032650"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "88b16977c2ad56c3e85929ea5a66b56ad1804d908d371710d3970dc5b1b1c033"
+hash = "7474d6bbae1d4a0bdda5115c2ddc40eb6a2315356abd7a1c0d09d8a79ad42cd8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "88b16977c2ad56c3e85929ea5a66b56ad1804d908d371710d3970dc5b1b1c033"
+hash = "7474d6bbae1d4a0bdda5115c2ddc40eb6a2315356abd7a1c0d09d8a79ad42cd8"
 
 [[files]]
 file = "config/guardvillagers-common.toml"
@@ -106,7 +114,7 @@ hash = "39c9f1d4e912bec52126513b1b1fc070b10a4c081eb716fa6e71cd8b82935a39"
 
 [[files]]
 file = "config/meadowmark_core-common.toml"
-hash = "c13906c0af6709761b12c7c8af4cc8e4984e950caa6835ca4c9a0e364d471dce"
+hash = "5f34a0fb2d1169bf45852e5728232ef071ba209516ae6850d9704919e23cccbc"
 
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/meadowmark/function/rules.mcfunction"
@@ -712,8 +720,8 @@ hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
 metafile = true
 
 [[files]]
-file = "mods/meadowmark_core-0.8.0.jar"
-hash = "15a2ee3c58ae29accec7e7c31e9cef5e4b9d7f4c98283a00a6f2970ca0c51722"
+file = "mods/meadowmark_core-0.9.0.jar"
+hash = "8cc341414e38a4c3b4f0b3e11525093708e426ce79a46d6a153dfbf737eac5d5"
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"

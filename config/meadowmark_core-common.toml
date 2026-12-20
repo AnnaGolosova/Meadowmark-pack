@@ -11,7 +11,7 @@
 	#On the server: turn away players whose pack version differs from packVersion below.
 	checkVersion = true
 	#Version of the Meadowmark pack, the same as `version` in pack/pack.toml (CI checks it).
-	packVersion = "0.10.0"
+	packVersion = "0.11.0"
 
 [crops]
 	#С9: crops grow only inside their temperature range, frost can kill them (see CropClimate).
@@ -145,6 +145,12 @@
 	# Default: 1.0
 	# Range: 0.3 ~ 2.0
 	villageSellDiscount = 1.0
+	#Rent in copper each resident of an MCA village pays a day to the owner of the building they live in: the
+	#player whose Open Parties and Claims claim covers the building's centre (see market.VillageMarkets). It comes
+	#from the village's treasury, as far as the treasury reaches; 0 turns rent off.
+	# Default: 5
+	# Range: 0 ~ 100000
+	rentPerResident = 5
 	#Of each good a MineColonies colony keeps this many in its warehouse unless its office says otherwise
 	#(see market.Colonies); what is over it is surplus the colony trades.
 	# Default: 64

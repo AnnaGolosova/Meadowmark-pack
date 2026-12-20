@@ -6,7 +6,7 @@
 		id: "lightmanscurrency:coin_gold"
 	}
 	id: "42CC5F51E17766E0"
-	order_index: 5
+	order_index: 6
 	quests: [
 		{
 			id: "5E6D7548D33673BC"
@@ -148,6 +148,65 @@
 			]
 		}
 		{
+			id: "77C1FA4885C276D7"
+			rewards: [
+				{
+					count: 1
+					id: "02CA87A3E475A838"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "28F6261682CDF66F"
+					item: {
+						count: 1
+						id: "lightmanscurrency:shelf_oak"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: 0.90d
+			dependencies: [
+				"2751662608547D33"
+			]
+		}
+		{
+			id: "0082E00749045D84"
+			rewards: [
+				{
+					count: 1
+					id: "338E5C7B00790AC7"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5F94354428910487"
+					item: {
+						count: 1
+						id: "meadowmark_core:market_stall"
+					}
+					type: "item"
+				}
+			]
+			x: 7.20d
+			y: 0.00d
+			dependencies: [
+				"3236247CB5B15785"
+				"77C1FA4885C276D7"
+			]
+		}
+		{
 			id: "7875169D5DD6A59E"
 			rewards: [
 				{
@@ -166,10 +225,10 @@
 					type: "checkmark"
 				}
 			]
-			x: 5.40d
-			y: 0.90d
+			x: 9.00d
+			y: 0.00d
 			dependencies: [
-				"2751662608547D33"
+				"0082E00749045D84"
 			]
 			shape: "hexagon"
 			size: 1.5d

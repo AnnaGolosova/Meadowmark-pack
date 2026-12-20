@@ -1,0 +1,191 @@
+{
+	default_quest_shape: "circle"
+	filename: "warmth"
+	group: ""
+	icon: {
+		id: "cold_sweat:waterskin"
+	}
+	id: "4F345A5B6729CE58"
+	order_index: 2
+	quests: [
+		{
+			id: "7D452A8422723513"
+			rewards: [
+				{
+					count: 5
+					id: "1DB7DCCA4C1D7D67"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "400680A4F376B2A2"
+					type: "checkmark"
+				}
+			]
+			x: 0.00d
+			y: 0.00d
+			shape: "gear"
+			size: 1.5d
+		}
+		{
+			id: "39E9DCBBC7DB1CFE"
+			rewards: [
+				{
+					count: 5
+					id: "537CB49FD01FE72C"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "474CE72DE0A3E21C"
+					item: {
+						count: 1
+						id: "cold_sweat:filled_waterskin"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: -0.90d
+			dependencies: [
+				"7D452A8422723513"
+			]
+		}
+		{
+			id: "6CAC135B093FF34D"
+			rewards: [
+				{
+					count: 1
+					id: "2D87648CFDD1B066"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "10AC5C2AD390045B"
+					item: {
+						count: 1
+						id: "cold_sweat:sewing_table"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: 0.90d
+			dependencies: [
+				"7D452A8422723513"
+			]
+		}
+		{
+			id: "6E8736D1AD957B4E"
+			rewards: [
+				{
+					count: 1
+					id: "735F853FEC40DB7C"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "533D1C38E00D10D0"
+					item: {
+						count: 1
+						id: "cold_sweat:goat_fur_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: 0.90d
+			dependencies: [
+				"6CAC135B093FF34D"
+			]
+		}
+		{
+			id: "1DAC4FBE58BF2C8F"
+			rewards: [
+				{
+					count: 1
+					id: "0C06064648BB54B3"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "38FA01F57069AD13"
+					item: {
+						count: 1
+						id: "cold_sweat:boiler"
+					}
+					type: "item"
+				}
+				{
+					id: "125B36DE4D93CEB0"
+					item: {
+						count: 1
+						id: "cold_sweat:smokestack"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: -0.90d
+			dependencies: [
+				"39E9DCBBC7DB1CFE"
+			]
+		}
+		{
+			id: "3F8E397D9AE0F1EA"
+			rewards: [
+				{
+					count: 1
+					id: "37B252893A60781D"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "443D83490C303251"
+					item: {
+						count: 1
+						id: "cold_sweat:hearth"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: 0.00d
+			dependencies: [
+				"1DAC4FBE58BF2C8F"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}
