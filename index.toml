@@ -6,7 +6,7 @@ hash = "0edbdf3e5d9ccff08bb243363e68d3f72b4968258c9d9dfaf89f55c7ef8b7cc4"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "3a61df8a434839b61ce98a4bae6c5c7d250e6ce713abcfe594669ac620f5acf6"
+hash = "847b9a2e33d50df22f9d4073a5edeed863ccdbfebd95d61107770eb8291f41b4"
 
 [[files]]
 file = "config/coldsweat/client.toml"
@@ -98,7 +98,7 @@ hash = "aa20925498a12a858bcbbe7e887d8cabe85392a910a5c4567652a99de9da6c93"
 
 [[files]]
 file = "config/lightmanscurrency-common.txt"
-hash = "62709485b77999e2523cc5375ba523cacdaaa9c88e5a3e65a97fca7a5b6bc886"
+hash = "e9257dd97e22818878237f7487e49592928a86f547c9fa6d78dd3fcdac62567e"
 
 [[files]]
 file = "config/mca.json"
@@ -106,7 +106,7 @@ hash = "39c9f1d4e912bec52126513b1b1fc070b10a4c081eb716fa6e71cd8b82935a39"
 
 [[files]]
 file = "config/meadowmark_core-common.toml"
-hash = "ce6d030a63811c661dae4035642bd8eb1ac7b5c9b36741f757bec674913c57d2"
+hash = "c13906c0af6709761b12c7c8af4cc8e4984e950caa6835ca4c9a0e364d471dce"
 
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/meadowmark/function/rules.mcfunction"
@@ -712,8 +712,8 @@ hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
 metafile = true
 
 [[files]]
-file = "mods/meadowmark_core-0.7.0.jar"
-hash = "6441b1782c878060d8f84fd47ed352e26fbc54d089c0395b008580b2f31a7dc9"
+file = "mods/meadowmark_core-0.8.0.jar"
+hash = "15a2ee3c58ae29accec7e7c31e9cef5e4b9d7f4c98283a00a6f2970ca0c51722"
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"

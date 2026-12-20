@@ -11,7 +11,7 @@
 	#On the server: turn away players whose pack version differs from packVersion below.
 	checkVersion = true
 	#Version of the Meadowmark pack, the same as `version` in pack/pack.toml (CI checks it).
-	packVersion = "0.9.0"
+	packVersion = "0.10.0"
 
 [crops]
 	#С9: crops grow only inside their temperature range, frost can kill them (see CropClimate).
@@ -90,6 +90,9 @@
 	coinTraders = ["vinery:wandering_winemaker"]
 	#The coin one emerald becomes.
 	emeraldCoin = "lightmanscurrency:coin_emerald"
+	#Chocolate coins of Lightman's Currency become ordinary coins of the same value: in the inventory, the ender
+	#chest and villagers' trades (see ChocolateCoins).
+	replaceChocolateCoins = true
 
 [villages]
 	#MCA village taxes go to the bank accounts of the players with enough hearts in the village, in
@@ -102,3 +105,73 @@
 	# Default: 400
 	# Range: 1 ~ 1000000
 	shareHearts = 400
+
+[market]
+	#The exchange of the market stall (see market.Exchange): "<item>;<category>;<base price in copper>;<normal stock>".
+	#Price = base x season x sqrt(normal stock / stock), from a quarter to four times the base.
+	goods = ["minecraft:wheat;crop;1;2000", "minecraft:carrot;crop;1;1500", "minecraft:potato;crop;1;1500", "minecraft:beetroot;crop;1;1000", "minecraft:sugar_cane;crop;1;800", "minecraft:melon_slice;crop;1;800", "minecraft:pumpkin;crop;4;300", "minecraft:apple;crop;3;500", "farmersdelight:tomato;crop;2;800", "farmersdelight:cabbage;crop;2;800", "farmersdelight:onion;crop;2;800", "farmersdelight:rice;crop;2;800", "farm_and_charm:barley;crop;1;1000", "farm_and_charm:oat;crop;1;1000", "farm_and_charm:corn;crop;2;800", "farm_and_charm:lettuce;crop;2;600", "farm_and_charm:strawberry;crop;3;500", "vinery:red_grape;crop;3;600", "vinery:white_grape;crop;3;600", "minecraft:bread;food;5;400", "minecraft:baked_potato;food;2;400", "minecraft:egg;food;1;600", "minecraft:cooked_beef;food;8;300", "minecraft:cooked_porkchop;food;8;300", "minecraft:cooked_chicken;food;6;300", "minecraft:cooked_mutton;food;6;300", "minecraft:cooked_cod;food;5;300", "minecraft:cooked_salmon;food;6;300", "farmersdelight:cooked_rice;food;4;200", "minecraft:cake;food;40;30", "vinery:red_wine;drink;60;60", "vinery:cherry_wine;drink;70;40", "vinery:apple_wine;drink;50;60", "brewery:beer_wheat;drink;30;80", "brewery:beer_barley;drink;30;80", "brewery:beer_hops;drink;35;60", "minecraft:white_wool;material;3;500", "minecraft:leather;material;6;300", "minecraft:oak_log;material;3;1000", "minecraft:spruce_log;material;3;1000", "minecraft:birch_log;material;3;800", "minecraft:coal;fuel;4;800", "minecraft:charcoal;fuel;3;500", "minecraft:copper_ingot;metal;6;500", "minecraft:iron_ingot;metal;25;400", "minecraft:gold_ingot;metal;50;200", "minecraft:diamond;metal;200;50"]
+	#Price multipliers by category: "<category>;<spring>;<summer>;<autumn>;<winter>".
+	seasons = ["crop;1.1;0.9;0.8;1.4", "food;1.0;1.0;1.0;1.2", "drink;1.0;0.9;1.0;1.3", "fuel;0.9;0.8;1.1;1.5", "material;1.0;1.0;1.0;1.0", "metal;1.0;1.0;1.0;1.0"]
+	#What the exchange pays for goods, as a share of what it asks for them.
+	# Default: 0.8
+	# Range: 0.1 ~ 1.0
+	buyBack = 0.8
+	#Share of the gap to the normal stock that settlements eat or bring back each game day.
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	recovery = 0.15
+	#Most of one good one player can sell to the exchange in a game day, as a share of its normal stock (at least 16).
+	# Default: 0.25
+	# Range: 0.01 ~ 10.0
+	dailySellShare = 0.25
+	#Players' Lightman's Currency traders move the exchange: selling a good well under its price saturates the
+	#market, buying it well over the price drains it; Shoppers' buyers take the exchange price as the fair one.
+	shopsMoveMarket = true
+	#What an MCA village makes a day (see market.VillageMarkets): "<building type>;<good>;<per building>";
+	#the type "resident" counts each resident. Crops grow less in spring, more in autumn, none in winter.
+	villageProduction = ["resident;minecraft:wheat;2", "resident;minecraft:carrot;1", "resident;minecraft:potato;1", "resident;minecraft:egg;0.5", "bakery;minecraft:bread;6", "butcher;minecraft:cooked_porkchop;3", "butcher;minecraft:cooked_beef;2", "fishermans_hut;minecraft:cooked_cod;5", "weaving_mill;minecraft:white_wool;6", "leatherworker;minecraft:leather;3", "blacksmith;minecraft:iron_ingot;1", "inn;brewery:beer_wheat;2"]
+	#What each resident of a village uses a day: "<good>;<amount>[;<seasons>]", e.g. coal only in winter.
+	villageNeeds = ["minecraft:bread;0.6", "minecraft:cooked_porkchop;0.2", "minecraft:cooked_beef;0.2", "minecraft:cooked_cod;0.2", "minecraft:carrot;0.3", "minecraft:potato;0.3", "farmersdelight:tomato;0.1", "farmersdelight:cabbage;0.1", "minecraft:coal;0.3;winter", "minecraft:oak_log;0.2", "minecraft:white_wool;0.05", "minecraft:iron_ingot;0.03", "vinery:red_wine;0.03", "brewery:beer_wheat;0.05", "minecraft:cake;0.01"]
+	#Days of its needs a village keeps; it sells what is over, buys what is under.
+	# Default: 3
+	# Range: 1 ~ 30
+	villageKeepDays = 3
+	#A village pays players this times what the exchange pays (its buy-back price) for what it lacks; keep it
+	#under 1 / buyBack, or players could buy at the exchange and sell to villages at a profit.
+	# Default: 1.2
+	# Range: 0.5 ~ 3.0
+	villageBuyMarkup = 1.2
+	#A village sells its surplus to players for this times the exchange price.
+	# Default: 1.0
+	# Range: 0.3 ~ 2.0
+	villageSellDiscount = 1.0
+	#Of each good a MineColonies colony keeps this many in its warehouse unless its office says otherwise
+	#(see market.Colonies); what is over it is surplus the colony trades.
+	# Default: 64
+	# Range: 0 ~ 100000
+	colonyReserve = 64
+	#Food a colony wants in its warehouse; under it the colony buys food from its treasury.
+	# Default: 64
+	# Range: 0 ~ 100000
+	colonyFoodReserve = 64
+	#A colony trades with MCA villages whose centre is within this many blocks of its own.
+	# Default: 1000
+	# Range: 0 ~ 100000
+	colonyTradeRadius = 1000
+	#Carriage fee of a delivery between a colony and a village at the edge of the radius, as a share of its
+	#price (a quarter of it at no distance). The fee leaves the economy.
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	carriageFee = 0.15
+	#Usual price of an inn bed for a night in copper: at it about half of the beds are rented, cheaper fills them.
+	# Default: 40
+	# Range: 1 ~ 100000
+	innBasePrice = 40
+
+[comfort]
+	#A player cannot hurt their own tamed animals or those of players in their Open Parties and Claims party
+	#(see PetProtection).
+	protectPets = true
+	#Using an item frame with an item on a chest, barrel or other storage opens the storage; sneak to turn
+	#the frame (see FrameClickThrough).
+	frameClickThrough = true
