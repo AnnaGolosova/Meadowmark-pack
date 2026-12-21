@@ -10,7 +10,7 @@ hash = "0edbdf3e5d9ccff08bb243363e68d3f72b4968258c9d9dfaf89f55c7ef8b7cc4"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "f1f121dfcec3813fdc377db5f4f105eb16598e6767d41077478a901118da35ee"
+hash = "ff5951e526bd3dee08326ec0942d176d77c0eb230ac869402d5afbe5faf37916"
 
 [[files]]
 file = "config/coldsweat/client.toml"
@@ -118,7 +118,7 @@ hash = "39c9f1d4e912bec52126513b1b1fc070b10a4c081eb716fa6e71cd8b82935a39"
 
 [[files]]
 file = "config/meadowmark_core-common.toml"
-hash = "afed024c7b699992bad148ada4ccab081c5bec4210e19450f1aa99b67ddf584e"
+hash = "758506bc97f7c9067bfa9e3cfe75f2e0a106e6bedbe12301cf06515ab6741f35"
 
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/meadowmark/function/rules.mcfunction"
@@ -213,6 +213,10 @@ file = "config/paxi/datapacks/meadowmark/pack.mcmeta"
 hash = "e4c50e4f1462a8de626bd6d2c609b08b93479d98be2148f2d9b96b75913522ce"
 
 [[files]]
+file = "config/paxi/resourcepack_load_order.json"
+hash = "7447d09cf9db6de2cf13da4ae35a8a5f5db5e0a4c85158a9ba5b805eb6f8ee67"
+
+[[files]]
 file = "config/paxi/resourcepacks/animated-glowing-ores.pw.toml"
 hash = "69da9bd5d93194f30fb5bbfd58227ca0860c9f92ddf11b19cf4b95de74e4d686"
 metafile = true
@@ -221,6 +225,14 @@ metafile = true
 file = "config/paxi/resourcepacks/crop-foliage-variations.pw.toml"
 hash = "6033f028b84104c67a9922174b8e76d5b757b846b3f6242fae65818ea57de847"
 metafile = true
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/LICENSE-GPL-3.0.txt"
+hash = "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/NOTICE.txt"
+hash = "f1309eabe0d85f5478055810f46ea8f30fcdf11f7310dda258ab34bf5eb83445"
 
 [[files]]
 file = "config/paxi/resourcepacks/meadowmark/assets/animalhusbandry/lang/ru_ru.json"
@@ -237,6 +249,14 @@ hash = "160a1091eef3895fa0af9472b1e4c9bc0d2f8794a3c98da73c685ae3b301de4b"
 [[files]]
 file = "config/paxi/resourcepacks/meadowmark/assets/countryroads/lang/ru_ru.json"
 hash = "54b7cd88fccf1aed8d44e74dd7b1f48b2f13b61f9d33915a9e7f6b1c254a81d2"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/create/textures/block/deepslate_zinc_ore_mer.png"
+hash = "944bf5230cf5401fe363852ba3bbc51fadcd8ff2a09a7bfb8431819060eb7cd0"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/create/textures/block/zinc_ore_mer.png"
+hash = "944bf5230cf5401fe363852ba3bbc51fadcd8ff2a09a7bfb8431819060eb7cd0"
 
 [[files]]
 file = "config/paxi/resourcepacks/meadowmark/assets/domum_ornamentum/lang/ru_ru.json"
@@ -277,6 +297,142 @@ hash = "76f7052f3755f5ad30f67fb578727268d3c3a67ee4a966ffdaf508a218855bd5"
 [[files]]
 file = "config/paxi/resourcepacks/meadowmark/assets/mca_dialogue_relaxed/lang/ru_ru.json"
 hash = "262286feff7068a423aea2d1a6ee55108b6b2dac09de68bb62cb49a27a83e27f"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/minecraft/textures/block/coal_ore.png.mcmeta"
+hash = "4f6ba776819299b77f4a3c5b3204ecf39b07628e727b855c0e322ee71a4da021"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/minecraft/textures/block/coal_ore_mer.png.mcmeta"
+hash = "4f6ba776819299b77f4a3c5b3204ecf39b07628e727b855c0e322ee71a4da021"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/minecraft/textures/block/copper_ore.png.mcmeta"
+hash = "4f6ba776819299b77f4a3c5b3204ecf39b07628e727b855c0e322ee71a4da021"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/minecraft/textures/block/copper_ore_mer.png.mcmeta"
+hash = "4f6ba776819299b77f4a3c5b3204ecf39b07628e727b855c0e322ee71a4da021"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/minecraft/textures/block/deepslate_coal_ore.png.mcmeta"
+hash = "4f6ba776819299b77f4a3c5b3204ecf39b07628e727b855c0e322ee71a4da021"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/minecraft/textures/block/deepslate_coal_ore_mer.png.mcmeta"
+hash = "4f6ba776819299b77f4a3c5b3204ecf39b07628e727b855c0e322ee71a4da021"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/minecraft/textures/block/deepslate_copper_ore.png.mcmeta"
+hash = "4f6ba776819299b77f4a3c5b3204ecf39b07628e727b855c0e322ee71a4da021"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/minecraft/textures/block/deepslate_copper_ore_mer.png.mcmeta"
+hash = "4f6ba776819299b77f4a3c5b3204ecf39b07628e727b855c0e322ee71a4da021"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/minecraft/textures/block/deepslate_diamond_ore.png.mcmeta"
+hash = "4f6ba776819299b77f4a3c5b3204ecf39b07628e727b855c0e322ee71a4da021"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/minecraft/textures/block/deepslate_diamond_ore_mer.png.mcmeta"
+hash = "4f6ba776819299b77f4a3c5b3204ecf39b07628e727b855c0e322ee71a4da021"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/minecraft/textures/block/deepslate_emerald_ore.png.mcmeta"
+hash = "4f6ba776819299b77f4a3c5b3204ecf39b07628e727b855c0e322ee71a4da021"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/minecraft/textures/block/deepslate_emerald_ore_mer.png.mcmeta"
+hash = "4f6ba776819299b77f4a3c5b3204ecf39b07628e727b855c0e322ee71a4da021"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/minecraft/textures/block/deepslate_gold_ore.png.mcmeta"
+hash = "4f6ba776819299b77f4a3c5b3204ecf39b07628e727b855c0e322ee71a4da021"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/minecraft/textures/block/deepslate_gold_ore_mer.png.mcmeta"
+hash = "4f6ba776819299b77f4a3c5b3204ecf39b07628e727b855c0e322ee71a4da021"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/minecraft/textures/block/deepslate_iron_ore.png.mcmeta"
+hash = "4f6ba776819299b77f4a3c5b3204ecf39b07628e727b855c0e322ee71a4da021"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/minecraft/textures/block/deepslate_iron_ore_mer.png.mcmeta"
+hash = "4f6ba776819299b77f4a3c5b3204ecf39b07628e727b855c0e322ee71a4da021"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/minecraft/textures/block/deepslate_lapis_ore.png.mcmeta"
+hash = "4f6ba776819299b77f4a3c5b3204ecf39b07628e727b855c0e322ee71a4da021"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/minecraft/textures/block/deepslate_lapis_ore_mer.png.mcmeta"
+hash = "4f6ba776819299b77f4a3c5b3204ecf39b07628e727b855c0e322ee71a4da021"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/minecraft/textures/block/deepslate_redstone_ore.png.mcmeta"
+hash = "4f6ba776819299b77f4a3c5b3204ecf39b07628e727b855c0e322ee71a4da021"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/minecraft/textures/block/deepslate_redstone_ore_mer.png.mcmeta"
+hash = "4f6ba776819299b77f4a3c5b3204ecf39b07628e727b855c0e322ee71a4da021"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/minecraft/textures/block/diamond_ore.png.mcmeta"
+hash = "4f6ba776819299b77f4a3c5b3204ecf39b07628e727b855c0e322ee71a4da021"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/minecraft/textures/block/diamond_ore_mer.png.mcmeta"
+hash = "4f6ba776819299b77f4a3c5b3204ecf39b07628e727b855c0e322ee71a4da021"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/minecraft/textures/block/emerald_ore.png.mcmeta"
+hash = "4f6ba776819299b77f4a3c5b3204ecf39b07628e727b855c0e322ee71a4da021"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/minecraft/textures/block/emerald_ore_mer.png.mcmeta"
+hash = "4f6ba776819299b77f4a3c5b3204ecf39b07628e727b855c0e322ee71a4da021"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/minecraft/textures/block/gold_ore.png.mcmeta"
+hash = "4f6ba776819299b77f4a3c5b3204ecf39b07628e727b855c0e322ee71a4da021"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/minecraft/textures/block/gold_ore_mer.png.mcmeta"
+hash = "4f6ba776819299b77f4a3c5b3204ecf39b07628e727b855c0e322ee71a4da021"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/minecraft/textures/block/iron_ore.png.mcmeta"
+hash = "4f6ba776819299b77f4a3c5b3204ecf39b07628e727b855c0e322ee71a4da021"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/minecraft/textures/block/iron_ore_mer.png.mcmeta"
+hash = "4f6ba776819299b77f4a3c5b3204ecf39b07628e727b855c0e322ee71a4da021"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/minecraft/textures/block/lapis_ore.png.mcmeta"
+hash = "4f6ba776819299b77f4a3c5b3204ecf39b07628e727b855c0e322ee71a4da021"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/minecraft/textures/block/lapis_ore_mer.png.mcmeta"
+hash = "4f6ba776819299b77f4a3c5b3204ecf39b07628e727b855c0e322ee71a4da021"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/minecraft/textures/block/nether_gold_ore.png.mcmeta"
+hash = "4f6ba776819299b77f4a3c5b3204ecf39b07628e727b855c0e322ee71a4da021"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/minecraft/textures/block/nether_gold_ore_mer.png.mcmeta"
+hash = "4f6ba776819299b77f4a3c5b3204ecf39b07628e727b855c0e322ee71a4da021"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/minecraft/textures/block/redstone_ore.png.mcmeta"
+hash = "4f6ba776819299b77f4a3c5b3204ecf39b07628e727b855c0e322ee71a4da021"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/minecraft/textures/block/redstone_ore_mer.png.mcmeta"
+hash = "4f6ba776819299b77f4a3c5b3204ecf39b07628e727b855c0e322ee71a4da021"
 
 [[files]]
 file = "config/paxi/resourcepacks/meadowmark/assets/openpartiesandclaims/lang/ru_ru.json"

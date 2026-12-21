@@ -1,0 +1,7 @@
+assets/create/textures/block/zinc_ore_mer.png
+assets/create/textures/block/deepslate_zinc_ore_mer.png
+
+These two glow masks come from "Glowing Ores" (Glowing Modded Ores, version V7) by garwinium,
+https://modrinth.com/resourcepack/modded-glowing-ores, licensed under the GNU General Public License v3.0
+or later (see LICENSE-GPL-3.0.txt). Changes: renamed from *_e.png to *_mer.png so that they use the
+emissive suffix of the Animated Glowing Ores pack. The rest of this pack is Meadowmark's own.
