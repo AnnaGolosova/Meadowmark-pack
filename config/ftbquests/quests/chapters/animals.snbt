@@ -522,6 +522,58 @@
 			]
 		}
 		{
+			id: "207BC45D18A50A8D"
+			rewards: [
+				{
+					count: 1
+					id: "7D770C9BDDC48CB7"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5957E0F8B5ACC7AF"
+					type: "checkmark"
+				}
+			]
+			x: 7.20d
+			y: 2.70d
+			dependencies: [
+				"1E3955B41DF54F98"
+			]
+		}
+		{
+			id: "28D62B36F2A9E122"
+			rewards: [
+				{
+					count: 2
+					id: "1BEEA2483B2F9564"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "315898DA4CD16C29"
+					type: "checkmark"
+				}
+			]
+			x: 9.00d
+			y: 3.60d
+			dependencies: [
+				"207BC45D18A50A8D"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
 			id: "28CAF84EA4B122D9"
 			rewards: [
 				{

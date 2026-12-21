@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:apple",
+    "minecraft:melon_slice",
+    "minecraft:sweet_berries",
+    "minecraft:glow_berries",
+    "minecraft:hay_block",
+    "minecraft:potato",
+    "minecraft:beetroot",
+    {"id": "#c:foods/raw_fish", "required": false}
+  ]
+}

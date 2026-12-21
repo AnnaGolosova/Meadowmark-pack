@@ -11,7 +11,7 @@
 	#On the server: turn away players whose pack version differs from packVersion below.
 	checkVersion = true
 	#Version of the Meadowmark pack, the same as `version` in pack/pack.toml (CI checks it).
-	packVersion = "0.13.0"
+	packVersion = "0.14.0"
 
 [crops]
 	#С9: crops grow only inside their temperature range, frost can kill them (see CropClimate).
@@ -39,7 +39,7 @@
 	daysPerYear = 96
 	#"<entity>;<days>": after this many game days an animal is old: it no longer mates and may die each day.
 	#Animals not listed do not age.
-	lifespans = ["minecraft:cow;480", "minecraft:sheep;384", "minecraft:goat;384", "minecraft:pig;384", "minecraft:chicken;192", "minecraft:rabbit;192"]
+	lifespans = ["minecraft:cow;480", "minecraft:sheep;384", "minecraft:goat;384", "minecraft:pig;384", "minecraft:chicken;192", "minecraft:rabbit;192", "naturalist:duck;192", "naturalist:turkey;288", "naturalist:boar;384", "naturalist:ostrich;480", "naturalist:deer;480", "naturalist:capybara;384", "naturalist:giraffe;768", "naturalist:hedgehog;192"]
 	#Chance per game day that an old animal dies (0..1).
 	# Default: 0.05
 	# Range: 0.0 ~ 1.0
@@ -55,6 +55,17 @@
 	#"<entity or *>;<seasons>": seasons (spring, summer, autumn, winter, comma-separated) in which
 	#the animal mates; the first matching line wins. Needs Serene Seasons, otherwise any season.
 	breedingSeasons = ["*;spring,summer,autumn"]
+	#Species Animal Husbandry manages besides its own cow, sheep, goat, pig, chicken and rabbit: care, needs,
+	#happiness, pens and breeding by its rules (see HusbandrySpecies). Their own looks and products stay.
+	husbandrySpecies = ["naturalist:duck", "naturalist:turkey", "naturalist:boar", "naturalist:ostrich", "naturalist:deer", "naturalist:capybara", "naturalist:giraffe", "naturalist:hedgehog"]
+	#Hard keeping (see HardKeeping): entity;temp=MIN..MAX (°C);herd=MIN..MAX@R (others of its kind within R);
+	#crowd=N@R (at most N other animals within R);sky (open sky);water=R (water within R);natural (on earth).
+	#Each condition unmet most of a game day costs hardKeepingPenalty happiness; while any is unmet it does not mate.
+	hardKeeping = ["naturalist:deer;temp=-15..18;herd=2..6@16;crowd=6@8;sky;natural", "naturalist:capybara;temp=20..40;herd=2..10@12;water=3;natural", "naturalist:giraffe;temp=22..45;herd=1..4@24;crowd=3@10;sky;natural", "naturalist:hedgehog;temp=4..26;herd=0..0@10;crowd=4@6;natural"]
+	#Happiness an animal loses a game day for each hard-keeping condition unmet most of that day.
+	# Default: 10
+	# Range: 0 ~ 100
+	hardKeepingPenalty = 10
 
 [work]
 	#С2: players earn copper coins for the work of their job, chosen in the inventory's "Работа" tab (see WorkPay, Jobs).

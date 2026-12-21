@@ -6,7 +6,7 @@ hash = "0edbdf3e5d9ccff08bb243363e68d3f72b4968258c9d9dfaf89f55c7ef8b7cc4"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "30ca5b342e037bf411be6d36ec9cabc8f8280ce8a903beb17e0f5882a3ddbd98"
+hash = "28e03f609639479141ea43ff40722edc4fe137e70253e0d69c658ab9074047d1"
 
 [[files]]
 file = "config/coldsweat/client.toml"
@@ -34,7 +34,7 @@ hash = "9cbc25861ce6c3ba2795ed792a0518f8af827620f69b02049e724056a956f6c0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/animals.snbt"
-hash = "422f7940b6f9979862d6db9cc7247e4a34f22d44e56c583912539b8b6e0a97ad"
+hash = "6b54f5d1dddba04da32814ba29f6bd33cd200ed6defc5b7eed480401cb03e84e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/coins.snbt"
@@ -86,11 +86,11 @@ hash = "baa45686808fad90448052aee88020a366cfa92eb3e0dcf3e2996d5ffa032650"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "6c8af4aa3767d905265d8692ddecb107995672442986d58e3505dc9305216061"
+hash = "3a0b99e2064d24d5b21ece53798fbe36ce307e58dbec4cf196c3dc2c218e4a3f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "6c8af4aa3767d905265d8692ddecb107995672442986d58e3505dc9305216061"
+hash = "3a0b99e2064d24d5b21ece53798fbe36ce307e58dbec4cf196c3dc2c218e4a3f"
 
 [[files]]
 file = "config/guardvillagers-common.toml"
@@ -114,15 +114,23 @@ hash = "39c9f1d4e912bec52126513b1b1fc070b10a4c081eb716fa6e71cd8b82935a39"
 
 [[files]]
 file = "config/meadowmark_core-common.toml"
-hash = "288ecc4d5219f1876f570707ac13533936bc4b8bf4e2aa60afacb6e1cb3e9a99"
+hash = "8d66fc3f8a163dcbaecbbda40d11a025255dd7dfd7dd0a416a8a4a1b1c2d66c7"
 
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/meadowmark/function/rules.mcfunction"
 hash = "2f6733b16ef6e7aa61f9a1c0c25cbabea81036386826754d417ab024e9d62a13"
 
 [[files]]
+file = "config/paxi/datapacks/meadowmark/data/meadowmark_core/tags/item/trough_food.json"
+hash = "280a379544e131f7f1ff9db20f3e7592235c1bcd9d44f2caf63f28800568cc1f"
+
+[[files]]
 file = "config/paxi/datapacks/meadowmark/data/minecraft/tags/function/load.json"
 hash = "1eef98b4a57913b941c3db4cd414b6a57d1af8f25f5dc567c4c53b4729c01a09"
+
+[[files]]
+file = "config/paxi/datapacks/meadowmark/data/naturalist/tags/item/duck_food_items.json"
+hash = "08db415312f781c1ea70c87d6801e73a28930049d637c9aa58bc4b7b35b22058"
 
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/sereneseasons/tags/block/autumn_crops.json"
@@ -720,8 +728,8 @@ hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
 metafile = true
 
 [[files]]
-file = "mods/meadowmark_core-0.10.0.jar"
-hash = "a7f50e7c2d3cb7338fbbd3e737c8865b4b887d555377eb5b997a68dc1b2123e5"
+file = "mods/meadowmark_core-0.11.0.jar"
+hash = "0badd1058009382471c6d9d3a3898b64b955e3487c8a1eb6bb8a2aa67d360038"
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
