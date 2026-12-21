@@ -6,7 +6,7 @@ hash = "0edbdf3e5d9ccff08bb243363e68d3f72b4968258c9d9dfaf89f55c7ef8b7cc4"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "5f8b835902b3514f6d73db8bc64fb55b0395674054a48102540ed76ea738f7fd"
+hash = "30ca5b342e037bf411be6d36ec9cabc8f8280ce8a903beb17e0f5882a3ddbd98"
 
 [[files]]
 file = "config/coldsweat/client.toml"
@@ -114,7 +114,7 @@ hash = "39c9f1d4e912bec52126513b1b1fc070b10a4c081eb716fa6e71cd8b82935a39"
 
 [[files]]
 file = "config/meadowmark_core-common.toml"
-hash = "2b4e6940a39baa6ab6bc22ab24488936ac8c30024c232696574ceb55f50f792d"
+hash = "288ecc4d5219f1876f570707ac13533936bc4b8bf4e2aa60afacb6e1cb3e9a99"
 
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/meadowmark/function/rules.mcfunction"
