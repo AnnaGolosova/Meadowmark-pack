@@ -11,7 +11,7 @@
 	#On the server: turn away players whose pack version differs from packVersion below.
 	checkVersion = true
 	#Version of the Meadowmark pack, the same as `version` in pack/pack.toml (CI checks it).
-	packVersion = "0.11.0"
+	packVersion = "0.12.0"
 
 [crops]
 	#С9: crops grow only inside their temperature range, frost can kill them (see CropClimate).
@@ -181,3 +181,48 @@
 	#Using an item frame with an item on a chest, barrel or other storage opens the storage; sneak to turn
 	#the frame (see FrameClickThrough).
 	frameClickThrough = true
+
+[director]
+	#С7: the director founds MineColonies colonies of its own and keeps them going (see market/Director).
+	enabled = true
+	#How many colonies the director keeps.
+	# Default: 3
+	# Range: 0 ~ 32
+	colonies = 3
+	#Nearest distance of a director colony from the world spawn, in blocks.
+	# Default: 800
+	# Range: 0 ~ 100000
+	minDistance = 800
+	#Farthest distance of a director colony from the world spawn, in blocks.
+	# Default: 2000
+	# Range: 16 ~ 100000
+	maxDistance = 2000
+	#Least distance from other colonies, MCA villages and players' claims, in blocks.
+	# Default: 600
+	# Range: 0 ~ 100000
+	spacing = 600
+	#MineColonies style packs the director chooses from, in turn (a pack must have fundamentals/townhall1).
+	styles = ["Medieval Oak", "Medieval Spruce", "Nordic Spruce", "Medieval Birch", "Colonial", "Shire"]
+	#Names of the director's colonies, in turn.
+	names = ["Ольховка", "Медовый Брод", "Ясенец", "Тихая Заводь", "Липовый Лог", "Серебряный Ручей"]
+	#ColonyBucks a new director colony gets once at its founding, like a supply camp: without them it cannot
+	#build anything and so never earns coins (0 = none).
+	# Default: 16
+	# Range: 0 ~ 10000
+	foundingBucks = 16
+	#Р-27: a director colony buys ColonyBucks with coins of its own treasury when its Colony Autopilot treasury
+	#holds fewer than this many bucks. Price of a buck: two diamonds at the exchange.
+	# Default: 8
+	# Range: 0 ~ 10000
+	bucksTarget = 8
+	#Most ColonyBucks a director colony buys in one game day.
+	# Default: 8
+	# Range: 0 ~ 10000
+	bucksPerDay = 8
+	#Copper a director colony keeps in its treasury for food and needs; only coins above it buy bucks.
+	# Default: 200
+	# Range: 0 ~ 100000000
+	keepCoins = 200
+	#Every player becomes an officer of the director's colonies (Colony Autopilot builds only while an owner or
+	#officer is online). Officers cannot take money out of a director colony.
+	officers = true

@@ -352,5 +352,30 @@
 			shape: "hexagon"
 			size: 1.5d
 		}
+		{
+			id: "5882AFCF9D41F665"
+			rewards: [
+				{
+					count: 1
+					id: "73E6DD405655E877"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "154901A88C6EE4AC"
+					type: "checkmark"
+				}
+			]
+			x: 9.00d
+			y: 2.70d
+			dependencies: [
+				"15284B1A3F28A65C"
+			]
+		}
 	]
 }

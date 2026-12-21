@@ -6,7 +6,7 @@ hash = "0edbdf3e5d9ccff08bb243363e68d3f72b4968258c9d9dfaf89f55c7ef8b7cc4"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "9b6f5c6d933c739b831c53202871c2c8ffe62fd0ed60168daeba50b50093604e"
+hash = "5f8b835902b3514f6d73db8bc64fb55b0395674054a48102540ed76ea738f7fd"
 
 [[files]]
 file = "config/coldsweat/client.toml"
@@ -42,7 +42,7 @@ hash = "7cbf00ffe8fc07bb82bee2800a8cc8e7bce38b59dc0c29c4a479c937f3ccc2ce"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/colonies.snbt"
-hash = "20aa30940edce6c0930b3bbad720d64729fa81f8ff2231cd15e302c6256683ea"
+hash = "263c110c4869762b775f297261e971bc2a42cc140336e0e0eb416bb862027ef3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
@@ -86,11 +86,11 @@ hash = "baa45686808fad90448052aee88020a366cfa92eb3e0dcf3e2996d5ffa032650"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "7474d6bbae1d4a0bdda5115c2ddc40eb6a2315356abd7a1c0d09d8a79ad42cd8"
+hash = "6c8af4aa3767d905265d8692ddecb107995672442986d58e3505dc9305216061"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "7474d6bbae1d4a0bdda5115c2ddc40eb6a2315356abd7a1c0d09d8a79ad42cd8"
+hash = "6c8af4aa3767d905265d8692ddecb107995672442986d58e3505dc9305216061"
 
 [[files]]
 file = "config/guardvillagers-common.toml"
@@ -114,7 +114,7 @@ hash = "39c9f1d4e912bec52126513b1b1fc070b10a4c081eb716fa6e71cd8b82935a39"
 
 [[files]]
 file = "config/meadowmark_core-common.toml"
-hash = "5f34a0fb2d1169bf45852e5728232ef071ba209516ae6850d9704919e23cccbc"
+hash = "2b4e6940a39baa6ab6bc22ab24488936ac8c30024c232696574ceb55f50f792d"
 
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/meadowmark/function/rules.mcfunction"
@@ -720,8 +720,8 @@ hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
 metafile = true
 
 [[files]]
-file = "mods/meadowmark_core-0.9.0.jar"
-hash = "8cc341414e38a4c3b4f0b3e11525093708e426ce79a46d6a153dfbf737eac5d5"
+file = "mods/meadowmark_core-0.10.0.jar"
+hash = "a7f50e7c2d3cb7338fbbd3e737c8865b4b887d555377eb5b997a68dc1b2123e5"
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
