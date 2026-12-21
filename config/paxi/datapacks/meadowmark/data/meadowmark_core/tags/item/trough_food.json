@@ -8,6 +8,7 @@
     "minecraft:hay_block",
     "minecraft:potato",
     "minecraft:beetroot",
+    "minecraft:cactus",
     {"id": "#c:foods/raw_fish", "required": false}
   ]
 }

@@ -1,0 +1,12 @@
+# Meadowmark: Distant Horizons starts light (the author: it must not load the players' computers); everyone may raise
+# quality and CPU load in the mod's own menu. The auto-updater stays off: the pack decides the mod's version.
+
+[client]
+	qualityPresetSetting = "MINIMUM"
+	threadPresetSetting = "MINIMAL_IMPACT"
+
+	[client.advanced]
+
+		[client.advanced.autoUpdater]
+			enableAutoUpdater = false
+			enableSilentUpdates = false

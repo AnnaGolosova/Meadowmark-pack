@@ -1,12 +1,16 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/DistantHorizons.toml"
+hash = "f1215fb152d3428f665ba524c2cdffcc8581029a9c6516919d9e82b5271ad531"
+
+[[files]]
 file = "config/advancementdisable.toml"
 hash = "0edbdf3e5d9ccff08bb243363e68d3f72b4968258c9d9dfaf89f55c7ef8b7cc4"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "28e03f609639479141ea43ff40722edc4fe137e70253e0d69c658ab9074047d1"
+hash = "fee5648a49f045e1326e54d71543607bb317ccc691f1ddd08f725d59e7d2c124"
 
 [[files]]
 file = "config/coldsweat/client.toml"
@@ -86,11 +90,11 @@ hash = "baa45686808fad90448052aee88020a366cfa92eb3e0dcf3e2996d5ffa032650"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "3a0b99e2064d24d5b21ece53798fbe36ce307e58dbec4cf196c3dc2c218e4a3f"
+hash = "68c85ce2e87b6d0a9398fd8b3a3502bfe8f3cad4563766cbd462c10111cf55cc"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "3a0b99e2064d24d5b21ece53798fbe36ce307e58dbec4cf196c3dc2c218e4a3f"
+hash = "68c85ce2e87b6d0a9398fd8b3a3502bfe8f3cad4563766cbd462c10111cf55cc"
 
 [[files]]
 file = "config/guardvillagers-common.toml"
@@ -114,7 +118,7 @@ hash = "39c9f1d4e912bec52126513b1b1fc070b10a4c081eb716fa6e71cd8b82935a39"
 
 [[files]]
 file = "config/meadowmark_core-common.toml"
-hash = "8d66fc3f8a163dcbaecbbda40d11a025255dd7dfd7dd0a416a8a4a1b1c2d66c7"
+hash = "e5adcaa4231ca302d1fa06e8b7f9206646200ffbe1d13b59f937bb13cc2a87ee"
 
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/meadowmark/function/rules.mcfunction"
@@ -122,7 +126,7 @@ hash = "2f6733b16ef6e7aa61f9a1c0c25cbabea81036386826754d417ab024e9d62a13"
 
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/meadowmark_core/tags/item/trough_food.json"
-hash = "280a379544e131f7f1ff9db20f3e7592235c1bcd9d44f2caf63f28800568cc1f"
+hash = "91285fbcf8d957946325ec2443d11516ba1914c3020e1ec8381fc6b3ffbca9f5"
 
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/minecraft/tags/function/load.json"
@@ -493,6 +497,11 @@ hash = "7742e11cb645009623ed92caa4fe7fa98254a7e29acf611002a758b9d979465e"
 metafile = true
 
 [[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "f5c62ff80aebea0dc1431153d32e5270e7c7522b7b03c62385fc3f965bb7ce38"
+metafile = true
+
+[[files]]
 file = "mods/domum-ornamentum.pw.toml"
 hash = "142c3b1d9fe3c576471db026920e76ee20c2663dea5d56775ae7697cd8bc300f"
 metafile = true
@@ -728,8 +737,8 @@ hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
 metafile = true
 
 [[files]]
-file = "mods/meadowmark_core-0.11.0.jar"
-hash = "0badd1058009382471c6d9d3a3898b64b955e3487c8a1eb6bb8a2aa67d360038"
+file = "mods/meadowmark_core-0.12.0.jar"
+hash = "b2041bdd1d2bdd011ebb5602650f7fe010802c9f0ae8b7d0922a363c64da849e"
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
