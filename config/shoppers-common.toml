@@ -1,7 +1,3 @@
-# Meadowmark (2026-12-20, economy plan step 1): Shoppers' buyers bring money from nowhere, so fewer and poorer
-# than the mod's defaults: a buyer every 2 minutes, at most 4 per shop, no tycoons (1-5 netherite coins), merchants
-# 1-4 emerald coins, citizens 3-15 gold coins; no more than twice the fair price. Starting values: adjust them by
-# /meadowmark economy.
 #How often (in ticks) the spawning handler attempts to spawn shoppers near active shops/ATMs.
 # Default: 400
 # Range: > 20

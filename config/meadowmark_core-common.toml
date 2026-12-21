@@ -11,7 +11,7 @@
 	#On the server: turn away players whose pack version differs from packVersion below.
 	checkVersion = true
 	#Version of the Meadowmark pack, the same as `version` in pack/pack.toml (CI checks it).
-	packVersion = "0.17.0"
+	packVersion = "0.17.1"
 
 [crops]
 	#С9: crops grow only inside their temperature range, frost can kill them (see CropClimate).
@@ -47,11 +47,12 @@
 	#Animals with a name tag never die of old age.
 	spareNamed = true
 	#Highest Animal Husbandry happiness for an animal first met as an adult in the wild (its young
-	#raised on the farm can reach the full maximum). Below naturalBreedingMinHappiness (70) such
-	#animals do not mate on their own, only when fed. -1 turns the cap off.
-	# Default: 60
+	#raised on the farm can reach the full maximum). Keep it at least naturalBreedingMinHappiness
+	#(70): Animal Husbandry animals mate only on their own, feeding by hand does not make them mate.
+	#-1 turns the cap off.
+	# Default: 75
 	# Range: -1 ~ 1000
-	wildHappinessCap = 60
+	wildHappinessCap = 75
 	#"<entity or *>;<seasons>": seasons (spring, summer, autumn, winter, comma-separated) in which
 	#the animal mates; the first matching line wins. Needs Serene Seasons, otherwise any season.
 	breedingSeasons = ["*;spring,summer,autumn"]
@@ -157,7 +158,8 @@
 	# Default: 1.2
 	# Range: 0.5 ~ 3.0
 	villageBuyMarkup = 1.2
-	#A village sells its surplus to players for this times the exchange price.
+	#A village sells its surplus to players for this times the exchange price; keep it at least villageBuyMarkup
+	#x buyBack, or carrying goods from one village to another becomes a sure profit.
 	# Default: 1.0
 	# Range: 0.3 ~ 2.0
 	villageSellDiscount = 1.0
