@@ -10,7 +10,7 @@ hash = "0edbdf3e5d9ccff08bb243363e68d3f72b4968258c9d9dfaf89f55c7ef8b7cc4"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "53c3cc17ed0210288c6a485d299ebc2cd124daf5409e4b272d225c6345b2cd5f"
+hash = "f349d994ff4cf09445c1e9fa70da9ed0242503b8e9b49df591e988ad9c73de7f"
 
 [[files]]
 file = "config/coldsweat/client.toml"
@@ -118,7 +118,7 @@ hash = "39c9f1d4e912bec52126513b1b1fc070b10a4c081eb716fa6e71cd8b82935a39"
 
 [[files]]
 file = "config/meadowmark_core-common.toml"
-hash = "990baf21771cba10f097c72c665200d1ef3ebd7468e5f25430a781f0c5f963f9"
+hash = "9b16799e43c111a32a6b2e6caacab0cab518b3307eae159e49453cb923ed4333"
 
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/meadowmark/function/rules.mcfunction"
@@ -737,8 +737,8 @@ hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
 metafile = true
 
 [[files]]
-file = "mods/meadowmark_core-0.13.0.jar"
-hash = "92c5fcc3d4e99374a285504ed1a08c34ac58b77f158bb3b7f1aee5017d278b4c"
+file = "mods/meadowmark_core-0.14.0.jar"
+hash = "76eede201e2f09500dc2b6adea543b2ea3f60888f1368651128d1f69482a0712"
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
