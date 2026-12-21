@@ -10,7 +10,7 @@ hash = "0edbdf3e5d9ccff08bb243363e68d3f72b4968258c9d9dfaf89f55c7ef8b7cc4"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "fee5648a49f045e1326e54d71543607bb317ccc691f1ddd08f725d59e7d2c124"
+hash = "53c3cc17ed0210288c6a485d299ebc2cd124daf5409e4b272d225c6345b2cd5f"
 
 [[files]]
 file = "config/coldsweat/client.toml"
@@ -90,11 +90,11 @@ hash = "baa45686808fad90448052aee88020a366cfa92eb3e0dcf3e2996d5ffa032650"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "68c85ce2e87b6d0a9398fd8b3a3502bfe8f3cad4563766cbd462c10111cf55cc"
+hash = "79b02e4c810615fbdbac7af3ce24828f02f8148a3640ace0d712952249b0089c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "68c85ce2e87b6d0a9398fd8b3a3502bfe8f3cad4563766cbd462c10111cf55cc"
+hash = "79b02e4c810615fbdbac7af3ce24828f02f8148a3640ace0d712952249b0089c"
 
 [[files]]
 file = "config/guardvillagers-common.toml"
@@ -118,7 +118,7 @@ hash = "39c9f1d4e912bec52126513b1b1fc070b10a4c081eb716fa6e71cd8b82935a39"
 
 [[files]]
 file = "config/meadowmark_core-common.toml"
-hash = "e5adcaa4231ca302d1fa06e8b7f9206646200ffbe1d13b59f937bb13cc2a87ee"
+hash = "990baf21771cba10f097c72c665200d1ef3ebd7468e5f25430a781f0c5f963f9"
 
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/meadowmark/function/rules.mcfunction"
@@ -737,8 +737,8 @@ hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
 metafile = true
 
 [[files]]
-file = "mods/meadowmark_core-0.12.0.jar"
-hash = "b2041bdd1d2bdd011ebb5602650f7fe010802c9f0ae8b7d0922a363c64da849e"
+file = "mods/meadowmark_core-0.13.0.jar"
+hash = "92c5fcc3d4e99374a285504ed1a08c34ac58b77f158bb3b7f1aee5017d278b4c"
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"

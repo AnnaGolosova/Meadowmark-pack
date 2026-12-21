@@ -11,7 +11,7 @@
 	#On the server: turn away players whose pack version differs from packVersion below.
 	checkVersion = true
 	#Version of the Meadowmark pack, the same as `version` in pack/pack.toml (CI checks it).
-	packVersion = "0.15.0"
+	packVersion = "0.16.0"
 
 [crops]
 	#С9: crops grow only inside their temperature range, frost can kill them (see CropClimate).
@@ -66,6 +66,11 @@
 	# Default: 10
 	# Range: 0 ~ 100
 	hardKeepingPenalty = 10
+	#Players of the owner's Open Parties and Claims party count as co-owners of its farm animals: they may tend
+	#them and keep a pregnancy going while online, as if added with the farm ledger (see AnimalCarePartyMixin).
+	partyCoOwners = true
+	#A sick domesticated animal sneezes green particles every 3 seconds (see AnimalLife).
+	sickParticles = true
 
 [work]
 	#С2: players earn copper coins for the work of their job, chosen in the inventory's "Работа" tab (see WorkPay, Jobs).
@@ -192,6 +197,9 @@
 	#Using an item frame with an item on a chest, barrel or other storage opens the storage; sneak to turn
 	#the frame (see FrameClickThrough).
 	frameClickThrough = true
+	#Sneak and use an empty hand on a trunk: the fruit of every fruit leaf around falls, as if picked by hand
+	#(see TreeShake).
+	treeShake = true
 
 [director]
 	#С7: the director founds MineColonies colonies of its own and keeps them going (see market/Director).
