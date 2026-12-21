@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {"type": "neoforge:mod_loaded", "modid": "animalhusbandry"},
+    {"type": "neoforge:mod_loaded", "modid": "farm_and_charm"}
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {"item": "minecraft:bowl"},
+    [{"item": "farm_and_charm:wild_ribwort"}, {"item": "farm_and_charm:wild_nettle"}],
+    {"item": "minecraft:brown_mushroom"},
+    {"item": "minecraft:dandelion"}
+  ],
+  "result": {"id": "animalhusbandry:animal_medicine", "count": 1}
+}

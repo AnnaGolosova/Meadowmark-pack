@@ -10,7 +10,7 @@ hash = "0edbdf3e5d9ccff08bb243363e68d3f72b4968258c9d9dfaf89f55c7ef8b7cc4"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "ff5951e526bd3dee08326ec0942d176d77c0eb230ac869402d5afbe5faf37916"
+hash = "a538bff09e5b3c4f3193bc7aee3b07f443c21adb41a0304a7c97a8625aa9b6b7"
 
 [[files]]
 file = "config/coldsweat/client.toml"
@@ -90,11 +90,11 @@ hash = "baa45686808fad90448052aee88020a366cfa92eb3e0dcf3e2996d5ffa032650"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "a304501dcbf7b2dc58638e08ad88be8d60e56c1fcf8e6c01d72f0d234497b6b0"
+hash = "09ad2ae52d4d347d28ed5027d0a5eb3806663ba31f74617bcad67da24d3fd2d4"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "a304501dcbf7b2dc58638e08ad88be8d60e56c1fcf8e6c01d72f0d234497b6b0"
+hash = "09ad2ae52d4d347d28ed5027d0a5eb3806663ba31f74617bcad67da24d3fd2d4"
 
 [[files]]
 file = "config/guardvillagers-common.toml"
@@ -118,11 +118,15 @@ hash = "39c9f1d4e912bec52126513b1b1fc070b10a4c081eb716fa6e71cd8b82935a39"
 
 [[files]]
 file = "config/meadowmark_core-common.toml"
-hash = "758506bc97f7c9067bfa9e3cfe75f2e0a106e6bedbe12301cf06515ab6741f35"
+hash = "a889e2dc04ff158e3fb00e400bf4f4c8a0378548676b3f6b0b9e579fe8f1c784"
 
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/meadowmark/function/rules.mcfunction"
 hash = "2f6733b16ef6e7aa61f9a1c0c25cbabea81036386826754d417ab024e9d62a13"
+
+[[files]]
+file = "config/paxi/datapacks/meadowmark/data/meadowmark_core/recipe/animal_medicine_herbs.json"
+hash = "b4aa460a6fe18af6c7166b7ce6529a84fdb5cf59dd315f013cbddbadcb36bcf0"
 
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/meadowmark_core/tags/item/trough_food.json"
