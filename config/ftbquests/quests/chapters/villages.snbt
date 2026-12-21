@@ -33,6 +33,31 @@
 			size: 1.5d
 		}
 		{
+			id: "25AB2A168303D8A1"
+			rewards: [
+				{
+					count: 1
+					id: "5B60F656787BA992"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "63E417EB34B1E77A"
+					type: "checkmark"
+				}
+			]
+			x: 0.00d
+			y: -1.80d
+			dependencies: [
+				"296D1DB821E20BC7"
+			]
+		}
+		{
 			id: "7B9291D97690D947"
 			rewards: [
 				{

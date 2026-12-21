@@ -11,7 +11,7 @@
 	#On the server: turn away players whose pack version differs from packVersion below.
 	checkVersion = true
 	#Version of the Meadowmark pack, the same as `version` in pack/pack.toml (CI checks it).
-	packVersion = "0.18.2"
+	packVersion = "0.19.0"
 
 [crops]
 	#С9: crops grow only inside their temperature range, frost can kill them (see CropClimate).
@@ -108,6 +108,32 @@
 	cropShare = 0.4
 	#MCA villagers on the hunting chore leave alone animals with an owner, a name or a colony herd.
 	mcaHuntersSpareFarmAnimals = true
+
+[residents]
+	#Residents (С5, see residents.Residents and docs/06-ai-residents.md): people placed with /meadowmark resident
+	#spawn <id> who talk with players. Their minds are the minds service on the author's computer (tools/minds).
+	enabled = true
+	#Address of the minds service (the map sync service's ngrok address + /minds). Empty: scripted lines only.
+	mindsUrl = "https://nonpermitted-garrett-nonrudimentary.ngrok-free.dev/minds"
+	#File in the config folder with the minds service key (put on the server by tools/deploy.py, never in the pack).
+	keyFile = "meadowmark-minds.key"
+	#A player's chat line reaches a resident within this many blocks (when talking with it or naming it).
+	# Default: 8.0
+	# Range: 2.0 ~ 32.0
+	talkRadius = 8.0
+	#Players within this many blocks of a resident read what it says.
+	# Default: 24.0
+	# Range: 4.0 ~ 96.0
+	hearRadius = 24.0
+	#Seconds a talk lasts after a right-click or a line: the player's chat near the resident goes to it.
+	# Default: 90
+	# Range: 10 ~ 600
+	sessionSeconds = 90
+	#Residents now and then say something of their own when players are near (at most once in 5 minutes each).
+	ownLines = true
+	#Once per world, when the first player joins and no resident is placed: put every described resident near
+	#the world spawn. Moved or removed residents are never put back.
+	autoPlace = true
 
 [work]
 	#С2: players earn copper coins for the work of their job, chosen in the inventory's "Работа" tab (see WorkPay, Jobs).
