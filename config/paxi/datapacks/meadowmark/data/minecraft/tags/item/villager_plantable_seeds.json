@@ -1,0 +1,37 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "farmersdelight:cabbage_seeds",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:onion",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:oat_seeds",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:barley_seeds",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:lettuce_seeds",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:strawberry_seeds",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:kernels",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:onion",
+      "required": false
+    }
+  ]
+}

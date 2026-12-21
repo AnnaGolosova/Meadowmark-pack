@@ -10,7 +10,7 @@ hash = "0edbdf3e5d9ccff08bb243363e68d3f72b4968258c9d9dfaf89f55c7ef8b7cc4"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "d03c5a36fcb3155f5871ba9eec8a9610230344b0281a32f3f29912d212aef8a3"
+hash = "f1f121dfcec3813fdc377db5f4f105eb16598e6767d41077478a901118da35ee"
 
 [[files]]
 file = "config/coldsweat/client.toml"
@@ -90,11 +90,11 @@ hash = "baa45686808fad90448052aee88020a366cfa92eb3e0dcf3e2996d5ffa032650"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "64f2d2aeb79742b34d529e22c947d22adb7fbcaa36bbd49364bc586d58253d9f"
+hash = "a304501dcbf7b2dc58638e08ad88be8d60e56c1fcf8e6c01d72f0d234497b6b0"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "64f2d2aeb79742b34d529e22c947d22adb7fbcaa36bbd49364bc586d58253d9f"
+hash = "a304501dcbf7b2dc58638e08ad88be8d60e56c1fcf8e6c01d72f0d234497b6b0"
 
 [[files]]
 file = "config/guardvillagers-common.toml"
@@ -118,7 +118,7 @@ hash = "39c9f1d4e912bec52126513b1b1fc070b10a4c081eb716fa6e71cd8b82935a39"
 
 [[files]]
 file = "config/meadowmark_core-common.toml"
-hash = "5d142e379fd20b32d3207e0535cff8354c44fc8c00267a6dfb812b9c2652e7f5"
+hash = "afed024c7b699992bad148ada4ccab081c5bec4210e19450f1aa99b67ddf584e"
 
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/meadowmark/function/rules.mcfunction"
@@ -126,15 +126,71 @@ hash = "2f6733b16ef6e7aa61f9a1c0c25cbabea81036386826754d417ab024e9d62a13"
 
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/meadowmark_core/tags/item/trough_food.json"
-hash = "91285fbcf8d957946325ec2443d11516ba1914c3020e1ec8381fc6b3ffbca9f5"
+hash = "ff1cdb2976ef85195eefc9e5a0a6b3b4716c020d82bdb7dde101182e858715a3"
 
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/minecraft/tags/function/load.json"
 hash = "1eef98b4a57913b941c3db4cd414b6a57d1af8f25f5dc567c4c53b4729c01a09"
 
 [[files]]
+file = "config/paxi/datapacks/meadowmark/data/minecraft/tags/item/chicken_food.json"
+hash = "f4a14f7aa853f9627ce4d476ebc27b11a5918a2705faaf6f8fe7c1bed229e67e"
+
+[[files]]
+file = "config/paxi/datapacks/meadowmark/data/minecraft/tags/item/cow_food.json"
+hash = "0e80a5593b3359a9ca7fa40c13c941e14c29922d9469968f3013e48287857fb9"
+
+[[files]]
+file = "config/paxi/datapacks/meadowmark/data/minecraft/tags/item/goat_food.json"
+hash = "0bec40038eaab34c64e7e0a99a7ead7332b2c9c48f83b5dbd6b243d63785ecd3"
+
+[[files]]
+file = "config/paxi/datapacks/meadowmark/data/minecraft/tags/item/horse_food.json"
+hash = "6cc2d5d81eb3eedc7e71251f0dd93b3df7fbb49a38945fa98a19919d5bf35f03"
+
+[[files]]
+file = "config/paxi/datapacks/meadowmark/data/minecraft/tags/item/llama_food.json"
+hash = "6cc2d5d81eb3eedc7e71251f0dd93b3df7fbb49a38945fa98a19919d5bf35f03"
+
+[[files]]
+file = "config/paxi/datapacks/meadowmark/data/minecraft/tags/item/pig_food.json"
+hash = "14405b2cc2ad1f2c5b765e47f191566431ab19c4c06a56a1f609892f757b77ae"
+
+[[files]]
+file = "config/paxi/datapacks/meadowmark/data/minecraft/tags/item/rabbit_food.json"
+hash = "9e40a8f672ee31a14bdf29d213f7ef56f2aef9751c63c5326b95215dee381880"
+
+[[files]]
+file = "config/paxi/datapacks/meadowmark/data/minecraft/tags/item/sheep_food.json"
+hash = "0bec40038eaab34c64e7e0a99a7ead7332b2c9c48f83b5dbd6b243d63785ecd3"
+
+[[files]]
+file = "config/paxi/datapacks/meadowmark/data/minecraft/tags/item/villager_plantable_seeds.json"
+hash = "d91ccd254aac07bdf6e5d2ba7fc0fd5e645e61ea1fe2db18c69e1994ce27cc4e"
+
+[[files]]
+file = "config/paxi/datapacks/meadowmark/data/naturalist/tags/item/boar_food_items.json"
+hash = "14405b2cc2ad1f2c5b765e47f191566431ab19c4c06a56a1f609892f757b77ae"
+
+[[files]]
+file = "config/paxi/datapacks/meadowmark/data/naturalist/tags/item/capybara_food_items.json"
+hash = "68f8132981bc9823ddd97752b76e0811fcb9a7801e856917292717326f87610b"
+
+[[files]]
 file = "config/paxi/datapacks/meadowmark/data/naturalist/tags/item/duck_food_items.json"
-hash = "08db415312f781c1ea70c87d6801e73a28930049d637c9aa58bc4b7b35b22058"
+hash = "1dc8c661bc132cd3b73a00b860866324185164bff8053cf24e66a1ad20eb5c6d"
+
+[[files]]
+file = "config/paxi/datapacks/meadowmark/data/naturalist/tags/item/hedgehog_food_items.json"
+hash = "ffd10c8e53be3a74e93d115668f71ff15a8a9846e0934d0036b577f526d35189"
+
+[[files]]
+file = "config/paxi/datapacks/meadowmark/data/naturalist/tags/item/ostrich_food_items.json"
+hash = "f4a14f7aa853f9627ce4d476ebc27b11a5918a2705faaf6f8fe7c1bed229e67e"
+
+[[files]]
+file = "config/paxi/datapacks/meadowmark/data/naturalist/tags/item/turkey_food_items.json"
+hash = "f4a14f7aa853f9627ce4d476ebc27b11a5918a2705faaf6f8fe7c1bed229e67e"
 
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/sereneseasons/tags/block/autumn_crops.json"
@@ -155,6 +211,11 @@ hash = "135d2627fa156163dd1601ab766b195af50d7d149b0ca643552153cd3de1dfd6"
 [[files]]
 file = "config/paxi/datapacks/meadowmark/pack.mcmeta"
 hash = "e4c50e4f1462a8de626bd6d2c609b08b93479d98be2148f2d9b96b75913522ce"
+
+[[files]]
+file = "config/paxi/resourcepacks/animated-glowing-ores.pw.toml"
+hash = "69da9bd5d93194f30fb5bbfd58227ca0860c9f92ddf11b19cf4b95de74e4d686"
+metafile = true
 
 [[files]]
 file = "config/paxi/resourcepacks/crop-foliage-variations.pw.toml"
@@ -419,6 +480,11 @@ metafile = true
 [[files]]
 file = "mods/comforts.pw.toml"
 hash = "36f2f6e74b7dbeccb504572d47006582207544fa234a095093b97adfc7ecd5ac"
+metafile = true
+
+[[files]]
+file = "mods/continuity-neoforged.pw.toml"
+hash = "ef1fb3783dcaed0e9abfd7452554fc62eeceadc5917fe6961cbffdd8f4ed8fde"
 metafile = true
 
 [[files]]
@@ -737,8 +803,8 @@ hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
 metafile = true
 
 [[files]]
-file = "mods/meadowmark_core-0.14.1.jar"
-hash = "92738ae11d614396773b40c082761295c3f9feb6e2e0f4a008caa2675e6bfdea"
+file = "mods/meadowmark_core-0.15.0.jar"
+hash = "151c38f70f1d8d5931386ec0720cecf0e7de460a5677383ea95cd2b6cc232ffa"
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"

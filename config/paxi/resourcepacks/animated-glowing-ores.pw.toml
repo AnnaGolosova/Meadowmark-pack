@@ -1,0 +1,14 @@
+name = "Animated Glowing Ores"
+filename = "animated glowing ores v1.1.zip"
+side = "client"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/aWhv3Wgf/versions/feny0cyt/animated%20glowing%20ores%20v1.1.zip"
+hash-format = "sha512"
+hash = "0df8f9dbcf08f7a2b30744bf8331ffb635c6dbf07e7bca078162b35511c071a853d4c501969d113afca6fb3746f3f7d9b2153908d68f5e9a311fa9a01776a2dc"
+
+[update]
+[update.modrinth]
+mod-id = "aWhv3Wgf"
+version = "feny0cyt"
