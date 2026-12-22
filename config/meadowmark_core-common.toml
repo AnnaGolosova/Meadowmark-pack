@@ -11,7 +11,7 @@
 	#On the server: turn away players whose pack version differs from packVersion below.
 	checkVersion = true
 	#Version of the Meadowmark pack, the same as `version` in pack/pack.toml (CI checks it).
-	packVersion = "0.20.2"
+	packVersion = "0.21.0"
 
 [crops]
 	#С9: crops grow only inside their temperature range, frost can kill them (see CropClimate).
@@ -125,6 +125,20 @@
 	# Default: 64
 	# Range: 8 ~ 160
 	radius = 64
+
+[site]
+	#Т-61 (see site.SiteBridge, docs/07-site.md): address of the Meadowmark site. Empty: no link to the site.
+	url = "https://nonpermitted-garrett-nonrudimentary.ngrok-free.dev"
+	#File in the config folder with the site's game key (put on the server by tools/deploy.py, never in the pack).
+	keyFile = "meadowmark-site.key"
+	#Minutes between two reports of the exchange and the bank accounts of the players online.
+	# Default: 5
+	# Range: 1 ~ 120
+	snapshotMinutes = 5
+	#Seconds between two looks for skins chosen on the site.
+	# Default: 30
+	# Range: 10 ~ 600
+	skinSeconds = 30
 
 [residents]
 	#Residents (С5, see residents.Residents and docs/06-ai-residents.md): people placed with /meadowmark resident
