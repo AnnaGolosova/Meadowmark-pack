@@ -10,7 +10,7 @@ hash = "0edbdf3e5d9ccff08bb243363e68d3f72b4968258c9d9dfaf89f55c7ef8b7cc4"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "b726236ff64c5e10432e3ef1618a1a234b98e720feb811c7b2037ebbb8affca7"
+hash = "5e38d6ac977968e6766149b0e936199ef76d6d19afd67f2fafcb2ef55e0567db"
 
 [[files]]
 file = "config/coldsweat/client.toml"
@@ -90,11 +90,11 @@ hash = "baa45686808fad90448052aee88020a366cfa92eb3e0dcf3e2996d5ffa032650"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "09ad2ae52d4d347d28ed5027d0a5eb3806663ba31f74617bcad67da24d3fd2d4"
+hash = "a2c994ba879e07e884e59f02aeffcd6e7242ab0f285fda1dbbb625939da05c14"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "09ad2ae52d4d347d28ed5027d0a5eb3806663ba31f74617bcad67da24d3fd2d4"
+hash = "a2c994ba879e07e884e59f02aeffcd6e7242ab0f285fda1dbbb625939da05c14"
 
 [[files]]
 file = "config/guardvillagers-common.toml"
@@ -118,7 +118,7 @@ hash = "39c9f1d4e912bec52126513b1b1fc070b10a4c081eb716fa6e71cd8b82935a39"
 
 [[files]]
 file = "config/meadowmark_core-common.toml"
-hash = "ebb25a36bd2d4e713923c6b047ccc83ee87afed4cdf384f167d7c27575574dc8"
+hash = "fb2df7335bccf65cb8401db39c08d197cfbd81a868b8c4d0fd07945b91760949"
 
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/meadowmark/function/rules.mcfunction"
@@ -130,7 +130,7 @@ hash = "b4aa460a6fe18af6c7166b7ce6529a84fdb5cf59dd315f013cbddbadcb36bcf0"
 
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/meadowmark_core/tags/item/trough_food.json"
-hash = "ff1cdb2976ef85195eefc9e5a0a6b3b4716c020d82bdb7dde101182e858715a3"
+hash = "109837441aba5e045fac6ca0d5b665b9bc7896ef0dcba2c726cf1458f541a1a2"
 
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/minecraft/tags/function/load.json"
@@ -158,11 +158,11 @@ hash = "6cc2d5d81eb3eedc7e71251f0dd93b3df7fbb49a38945fa98a19919d5bf35f03"
 
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/minecraft/tags/item/pig_food.json"
-hash = "14405b2cc2ad1f2c5b765e47f191566431ab19c4c06a56a1f609892f757b77ae"
+hash = "60322b49203387d81002489c45454f0eb35bde34b30b5b2c470336508b4cb9cd"
 
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/minecraft/tags/item/rabbit_food.json"
-hash = "9e40a8f672ee31a14bdf29d213f7ef56f2aef9751c63c5326b95215dee381880"
+hash = "0ec0421d5ae52a7cbc22594c9a076c7a53dbbaa5f1e59411c9d30a1b429fa45b"
 
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/minecraft/tags/item/sheep_food.json"
@@ -174,7 +174,7 @@ hash = "d91ccd254aac07bdf6e5d2ba7fc0fd5e645e61ea1fe2db18c69e1994ce27cc4e"
 
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/naturalist/tags/item/boar_food_items.json"
-hash = "14405b2cc2ad1f2c5b765e47f191566431ab19c4c06a56a1f609892f757b77ae"
+hash = "60322b49203387d81002489c45454f0eb35bde34b30b5b2c470336508b4cb9cd"
 
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/naturalist/tags/item/capybara_food_items.json"
@@ -906,8 +906,8 @@ hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
 metafile = true
 
 [[files]]
-file = "mods/meadowmark_core-0.17.0.jar"
-hash = "1574aa553bf626f3a0841a2507edd303f2d4afe6e6c9d36bc6f36c4cb692779b"
+file = "mods/meadowmark_core-0.17.1.jar"
+hash = "376d8cc724ec854e4a094fe95b6e952f81f8e4a54afe0edb77a83e5e69a57602"
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
