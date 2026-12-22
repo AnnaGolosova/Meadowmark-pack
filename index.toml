@@ -10,7 +10,7 @@ hash = "0edbdf3e5d9ccff08bb243363e68d3f72b4968258c9d9dfaf89f55c7ef8b7cc4"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "fcfa23dd45b9168904b3d7132ec7b51f88e7302e4c655ecea899bc41a82a74a2"
+hash = "57e9c5c589325336ef684b30348ddafdcbaab45983a45870031fe55f72807c16"
 
 [[files]]
 file = "config/coldsweat/client.toml"
@@ -70,7 +70,7 @@ hash = "07ce97c52c387e3b6f4e2abeeb152b67280ea68a1c2cecc4f55893d9248528bb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/villages.snbt"
-hash = "807404ca11deada940e342cf74aaa84072b6b3701524ab50c030848c2cdc0f80"
+hash = "5cfa0dcd9d18a832bca9e33eaffb0edd8917166e848151c14a074dc75aff82f2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/warmth.snbt"
@@ -90,11 +90,11 @@ hash = "baa45686808fad90448052aee88020a366cfa92eb3e0dcf3e2996d5ffa032650"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "2c3f7cab6b064bc209f8d58dacb533441d415e9e6f4abb0452b6a334801dd998"
+hash = "09ad2ae52d4d347d28ed5027d0a5eb3806663ba31f74617bcad67da24d3fd2d4"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "2c3f7cab6b064bc209f8d58dacb533441d415e9e6f4abb0452b6a334801dd998"
+hash = "09ad2ae52d4d347d28ed5027d0a5eb3806663ba31f74617bcad67da24d3fd2d4"
 
 [[files]]
 file = "config/guardvillagers-common.toml"
@@ -118,7 +118,7 @@ hash = "39c9f1d4e912bec52126513b1b1fc070b10a4c081eb716fa6e71cd8b82935a39"
 
 [[files]]
 file = "config/meadowmark_core-common.toml"
-hash = "2da05cc1a50a4bc54f7657fcaffdcfa323d074db51c8bf631d7e755567a81296"
+hash = "0da901d7f90a4bbe97b8dd296f491d7270f077d8df4c8f84503f2d3952e1eed7"
 
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/meadowmark/function/rules.mcfunction"

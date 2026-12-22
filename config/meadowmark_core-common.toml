@@ -11,7 +11,7 @@
 	#On the server: turn away players whose pack version differs from packVersion below.
 	checkVersion = true
 	#Version of the Meadowmark pack, the same as `version` in pack/pack.toml (CI checks it).
-	packVersion = "0.19.0"
+	packVersion = "0.19.1"
 
 [crops]
 	#С9: crops grow only inside their temperature range, frost can kill them (see CropClimate).
@@ -112,9 +112,9 @@
 [residents]
 	#Residents (С5, see residents.Residents and docs/06-ai-residents.md): people placed with /meadowmark resident
 	#spawn <id> who talk with players. Their minds are the minds service on the author's computer (tools/minds).
-	enabled = true
+	enabled = false
 	#Address of the minds service (the map sync service's ngrok address + /minds). Empty: scripted lines only.
-	mindsUrl = "https://nonpermitted-garrett-nonrudimentary.ngrok-free.dev/minds"
+	mindsUrl = ""
 	#File in the config folder with the minds service key (put on the server by tools/deploy.py, never in the pack).
 	keyFile = "meadowmark-minds.key"
 	#A player's chat line reaches a resident within this many blocks (when talking with it or naming it).
@@ -133,7 +133,7 @@
 	ownLines = true
 	#Once per world, when the first player joins and no resident is placed: put every described resident near
 	#the world spawn. Moved or removed residents are never put back.
-	autoPlace = true
+	autoPlace = false
 
 [work]
 	#С2: players earn copper coins for the work of their job, chosen in the inventory's "Работа" tab (see WorkPay, Jobs).
