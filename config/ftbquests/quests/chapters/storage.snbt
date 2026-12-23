@@ -1,12 +1,12 @@
 {
 	default_quest_shape: "circle"
 	filename: "storage"
-	group: ""
+	group: "334F313D1F70DFF4"
 	icon: {
 		id: "ironchest:iron_chest"
 	}
 	id: "3D48292E4D2714F1"
-	order_index: 9
+	order_index: 20
 	quests: [
 		{
 			id: "14C6A585FBE4B464"

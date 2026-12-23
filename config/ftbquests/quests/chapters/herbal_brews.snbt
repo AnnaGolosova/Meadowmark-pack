@@ -1,0 +1,501 @@
+{
+	default_quest_shape: "circle"
+	filename: "herbal_brews"
+	group: "035811E4007D6AC3"
+	icon: {
+		id: "herbalbrews:tea_kettle"
+	}
+	id: "61159E403D6BF1F5"
+	order_index: 8
+	quests: [
+		{
+			id: "6B3C647F1297E54D"
+			rewards: [
+				{
+					count: 5
+					id: "7D1C39DECB471CC7"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "245EAACFCE66AA5D"
+					type: "checkmark"
+				}
+			]
+			x: 0.00d
+			y: 0.00d
+			dependencies: [
+				"3D60DB3BC34CB5B8"
+			]
+			shape: "gear"
+			size: 1.5d
+		}
+		{
+			id: "01CE883559E155A6"
+			rewards: [
+				{
+					count: 1
+					id: "068EC2F0252ABEDC"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5CDFBF91537A3D62"
+					item: {
+						count: 1
+						id: "herbalbrews:green_tea_leaf"
+					}
+					type: "item"
+					count: 9L
+				}
+			]
+			x: 1.80d
+			y: -1.80d
+			dependencies: [
+				"6B3C647F1297E54D"
+				"31F2BB1384AD5D7C"
+			]
+		}
+		{
+			id: "136C7F7528DB6DAF"
+			rewards: [
+				{
+					count: 10
+					id: "6C2C3A7F9FF58972"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1D4808821A9F580C"
+					item: {
+						count: 1
+						id: "herbalbrews:tea_leaf_crate"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: -2.70d
+			dependencies: [
+				"01CE883559E155A6"
+			]
+		}
+		{
+			id: "6DBC7E7C455F26EF"
+			rewards: [
+				{
+					count: 2
+					id: "63BC2571CD548D50"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1F3C020C41A77D46"
+					item: {
+						count: 1
+						id: "herbalbrews:dried_black_tea"
+					}
+					type: "item"
+				}
+				{
+					id: "697655E0340FFCE4"
+					item: {
+						count: 1
+						id: "herbalbrews:dried_oolong_tea"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: -0.90d
+			dependencies: [
+				"01CE883559E155A6"
+			]
+		}
+		{
+			id: "528C69541A6BCA57"
+			rewards: [
+				{
+					count: 1
+					id: "34E51996A822C412"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "249341C2945FDDD6"
+					item: {
+						count: 1
+						id: "herbalbrews:stove"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: 1.80d
+			dependencies: [
+				"6B3C647F1297E54D"
+			]
+		}
+		{
+			id: "21EFBD87C749023C"
+			rewards: [
+				{
+					count: 2
+					id: "6DF62B1E03024D9A"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "25C2E1F516D3C4BE"
+					type: "checkmark"
+				}
+			]
+			x: 5.40d
+			y: -0.90d
+			dependencies: [
+				"6DBC7E7C455F26EF"
+				"528C69541A6BCA57"
+			]
+		}
+		{
+			id: "7540F7EAA2BB1129"
+			rewards: [
+				{
+					count: 2
+					id: "60DBA016BB54AF16"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "771AFC1CCF5D11B4"
+					item: {
+						count: 1
+						id: "herbalbrews:wild_coffee_plant"
+					}
+					type: "item"
+				}
+				{
+					id: "25021B82B47A584B"
+					type: "checkmark"
+				}
+			]
+			x: 5.40d
+			y: 0.90d
+			dependencies: [
+				"528C69541A6BCA57"
+			]
+		}
+		{
+			id: "3A334CE06F35CBFB"
+			rewards: [
+				{
+					count: 2
+					id: "4AF0B17984CE9430"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4393621A70D8B334"
+					item: {
+						count: 1
+						id: "herbalbrews:wild_rooibos_plant"
+					}
+					type: "item"
+				}
+				{
+					id: "5359A0AEDD03028E"
+					type: "checkmark"
+				}
+			]
+			x: 5.40d
+			y: 2.70d
+			dependencies: [
+				"528C69541A6BCA57"
+			]
+		}
+		{
+			id: "0B87C4D5CD8D571F"
+			rewards: [
+				{
+					count: 2
+					id: "3A63FE44777FB11B"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3F5C45646716257D"
+					item: {
+						count: 1
+						id: "herbalbrews:wild_yerba_mate_plant"
+					}
+					type: "item"
+				}
+				{
+					id: "5934A28EF784CE17"
+					type: "checkmark"
+				}
+			]
+			x: 5.40d
+			y: 4.50d
+			dependencies: [
+				"528C69541A6BCA57"
+			]
+		}
+		{
+			id: "0ED1E7E7D7DCE9CE"
+			rewards: [
+				{
+					count: 1
+					id: "0D77D5DC4BB435D9"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "604D8BE2F4E6AA87"
+					item: {
+						count: 1
+						id: "herbalbrews:hibiscus"
+					}
+					type: "item"
+				}
+				{
+					id: "740077685BCA77F3"
+					item: {
+						count: 1
+						id: "herbalbrews:lavender_blossom"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: 4.50d
+			dependencies: [
+				"528C69541A6BCA57"
+			]
+		}
+		{
+			id: "5271446DDDFAD3FF"
+			rewards: [
+				{
+					count: 2
+					id: "2DBC3360E727858C"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0AEDA75496CDFD00"
+					item: {
+						count: 1
+						id: "farm_and_charm:nettle_tea"
+					}
+					type: "item"
+				}
+				{
+					id: "547D462345E1BCC4"
+					item: {
+						count: 1
+						id: "farm_and_charm:ribwort_tea"
+					}
+					type: "item"
+				}
+				{
+					id: "05C30AE414267AF5"
+					item: {
+						count: 1
+						id: "farm_and_charm:strawberry_tea"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: 3.60d
+			dependencies: [
+				"6B3C647F1297E54D"
+				"574202A5535A37CC"
+			]
+		}
+		{
+			id: "412D01FF043A8CED"
+			rewards: [
+				{
+					count: 1
+					id: "3B74F3C0BACA8452"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2971FF97BA4330EB"
+					item: {
+						count: 1
+						id: "herbalbrews:jug"
+					}
+					type: "item"
+				}
+			]
+			x: 7.20d
+			y: -0.90d
+			dependencies: [
+				"21EFBD87C749023C"
+			]
+		}
+		{
+			id: "7EA2D3C17874846E"
+			rewards: [
+				{
+					count: 1
+					id: "07AF50A26047F0EB"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "173A6E60C3F73F6F"
+					item: {
+						count: 1
+						id: "herbalbrews:herbal_infusion"
+					}
+					type: "item"
+				}
+				{
+					id: "0D30765A5C3E82D8"
+					item: {
+						count: 1
+						id: "herbalbrews:flask"
+					}
+					type: "item"
+				}
+			]
+			x: 7.20d
+			y: 1.80d
+			dependencies: [
+				"6DBC7E7C455F26EF"
+				"528C69541A6BCA57"
+			]
+		}
+		{
+			id: "603C0BF7EA6C9A7C"
+			rewards: [
+				{
+					count: 1
+					id: "515E49C871FA3F4E"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "45481CB5CB9D2872"
+					item: {
+						count: 1
+						id: "herbalbrews:witch_hat"
+					}
+					type: "item"
+				}
+			]
+			x: 9.00d
+			y: 1.80d
+			dependencies: [
+				"7EA2D3C17874846E"
+			]
+		}
+		{
+			id: "40405F18852D212D"
+			rewards: [
+				{
+					count: 3
+					id: "2CF44AB41D444290"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "130F9E001212BE50"
+					type: "checkmark"
+				}
+			]
+			x: 9.00d
+			y: -0.90d
+			dependencies: [
+				"412D01FF043A8CED"
+				"7540F7EAA2BB1129"
+				"3A334CE06F35CBFB"
+				"0B87C4D5CD8D571F"
+				"0ED1E7E7D7DCE9CE"
+				"5271446DDDFAD3FF"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}

@@ -1,0 +1,1077 @@
+{
+	default_quest_shape: "circle"
+	filename: "bakery"
+	group: "035811E4007D6AC3"
+	icon: {
+		id: "bakery:baker_station"
+	}
+	id: "3849545DBEED4C31"
+	order_index: 7
+	quests: [
+		{
+			id: "53FCEE326F2F7962"
+			rewards: [
+				{
+					count: 5
+					id: "611EF57683CC7010"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "325D0330EE8A9FC1"
+					type: "checkmark"
+				}
+			]
+			x: 0.00d
+			y: 0.00d
+			dependencies: [
+				"3F9F8E25A53095BB"
+			]
+			shape: "gear"
+			size: 1.5d
+		}
+		{
+			id: "2CE512196C550908"
+			rewards: [
+				{
+					count: 1
+					id: "3C9B825682F8DA68"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "10DA087060C88F91"
+					item: {
+						count: 1
+						id: "bakery:baker_station"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: -1.80d
+			dependencies: [
+				"53FCEE326F2F7962"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "4F93A345B2DBE115"
+			rewards: [
+				{
+					count: 10
+					id: "6623C503C3C0AA2A"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6C6FC1F271BD81D7"
+					item: {
+						count: 1
+						id: "bakery:kitchen_sink"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: -3.60d
+			dependencies: [
+				"2CE512196C550908"
+			]
+		}
+		{
+			id: "6AA9C3C3A2DF7B0E"
+			rewards: [
+				{
+					count: 1
+					id: "655A3B65E85BFE99"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "18C7D83792C645F6"
+					item: {
+						count: 1
+						id: "bakery:rolling_pin"
+					}
+					type: "item"
+				}
+				{
+					id: "223245E3E5EF1159"
+					item: {
+						count: 1
+						id: "bakery:bread_knife"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: -2.70d
+			dependencies: [
+				"2CE512196C550908"
+			]
+		}
+		{
+			id: "64463DE44C452629"
+			rewards: [
+				{
+					count: 10
+					id: "22DBE323839F7933"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "053310957299A76C"
+					item: {
+						count: 1
+						id: "bakery:sweet_dough"
+					}
+					type: "item"
+					count: 8L
+				}
+			]
+			x: 3.60d
+			y: -0.90d
+			dependencies: [
+				"2CE512196C550908"
+			]
+		}
+		{
+			id: "42E3BF0DB70184C7"
+			rewards: [
+				{
+					count: 2
+					id: "678CD3C2893DB512"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0376756F4301DF93"
+					item: {
+						count: 1
+						id: "bakery:strawberry_cupcake"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: -4.50d
+			dependencies: [
+				"6AA9C3C3A2DF7B0E"
+				"64463DE44C452629"
+			]
+		}
+		{
+			id: "04BE22EC99D8BEDE"
+			rewards: [
+				{
+					count: 2
+					id: "329C0A4835C48D67"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "34B6FC8C3B63E630"
+					item: {
+						count: 1
+						id: "bakery:strawberry_glazed_cookie"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: -2.70d
+			dependencies: [
+				"6AA9C3C3A2DF7B0E"
+				"64463DE44C452629"
+			]
+		}
+		{
+			id: "66F3F363CABB48E2"
+			rewards: [
+				{
+					count: 2
+					id: "366110DD35EDB12F"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "380119CCC48A5F9F"
+					item: {
+						count: 1
+						id: "bakery:cornet"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: -0.90d
+			dependencies: [
+				"64463DE44C452629"
+			]
+		}
+		{
+			id: "3756BCF2F04629AF"
+			rewards: [
+				{
+					count: 2
+					id: "2C20CAC1D6CA32A5"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "671D1B3D96055B0B"
+					item: {
+						count: 1
+						id: "bakery:jam_roll"
+					}
+					type: "item"
+				}
+			]
+			x: 7.20d
+			y: -5.40d
+			dependencies: [
+				"6AA9C3C3A2DF7B0E"
+			]
+		}
+		{
+			id: "0AF0DC3F19CA70A1"
+			rewards: [
+				{
+					count: 2
+					id: "6FCD22FA79272366"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "411A8F0AD9CBA21F"
+					item: {
+						count: 1
+						id: "bakery:chocolate_truffle"
+					}
+					type: "item"
+					count: 4L
+				}
+				{
+					id: "4FFCB4D688BE41DF"
+					item: {
+						count: 1
+						id: "bakery:chocolate_jam"
+					}
+					type: "item"
+				}
+			]
+			x: 7.20d
+			y: -3.60d
+			dependencies: [
+				"2CE512196C550908"
+				"52237F59E4CA6993"
+			]
+		}
+		{
+			id: "03AEAB3FD78B3A81"
+			rewards: [
+				{
+					count: 3
+					id: "788DE0EF7B426F30"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2197DCF4985AA7F5"
+					item: {
+						count: 1
+						id: "bakery:apple_pie"
+					}
+					type: "item"
+				}
+				{
+					id: "23414D04A4D996CC"
+					item: {
+						count: 1
+						id: "bakery:linzer_tart"
+					}
+					type: "item"
+				}
+				{
+					id: "04D1AFD73C2044C2"
+					item: {
+						count: 1
+						id: "bakery:glowberry_tart"
+					}
+					type: "item"
+				}
+				{
+					id: "73C114CF8FFB8871"
+					item: {
+						count: 1
+						id: "bakery:chocolate_tart"
+					}
+					type: "item"
+				}
+				{
+					id: "78CCF49113D53841"
+					item: {
+						count: 1
+						id: "bakery:bundt_cake"
+					}
+					type: "item"
+				}
+			]
+			x: 7.20d
+			y: -1.80d
+			dependencies: [
+				"64463DE44C452629"
+			]
+		}
+		{
+			id: "39206BA3BCA87DA3"
+			rewards: [
+				{
+					count: 1
+					id: "113F41E041EF6578"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "51695D705D63FE59"
+					item: {
+						count: 1
+						id: "bakery:chocolate_gateau"
+					}
+					type: "item"
+				}
+			]
+			x: 9.00d
+			y: -4.50d
+			dependencies: [
+				"0AF0DC3F19CA70A1"
+				"77224676164BFD07"
+			]
+		}
+		{
+			id: "348CA6EF687C8199"
+			rewards: [
+				{
+					count: 2
+					id: "56ED84350D79B815"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5417C933077D7666"
+					item: {
+						count: 1
+						id: "bakery:pudding"
+					}
+					type: "item"
+				}
+			]
+			x: 9.00d
+			y: -2.70d
+			dependencies: [
+				"0AF0DC3F19CA70A1"
+			]
+		}
+		{
+			id: "7BF596C442DF5973"
+			rewards: [
+				{
+					count: 2
+					id: "37A14C2EF41ADA69"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5362A5A35C00D268"
+					item: {
+						count: 1
+						id: "bakery:bundt_cake"
+					}
+					type: "item"
+				}
+				{
+					id: "6457351E344A37B3"
+					item: {
+						count: 1
+						id: "bakery:strawberry_cake"
+					}
+					type: "item"
+				}
+				{
+					id: "7DCAF3288B0840C7"
+					item: {
+						count: 1
+						id: "bakery:sweetberry_cake"
+					}
+					type: "item"
+				}
+				{
+					id: "28F6B43AA1A4F133"
+					item: {
+						count: 1
+						id: "bakery:chocolate_cake"
+					}
+					type: "item"
+				}
+				{
+					id: "15C0F0B8BCDC46B8"
+					item: {
+						count: 1
+						id: "bakery:chocolate_gateau"
+					}
+					type: "item"
+				}
+			]
+			x: 10.80d
+			y: -3.60d
+			dependencies: [
+				"39206BA3BCA87DA3"
+				"03AEAB3FD78B3A81"
+				"348CA6EF687C8199"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "04921D698A933C25"
+			rewards: [
+				{
+					count: 1
+					id: "0C57268BB4EF6089"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4659C3BA22EFD3EF"
+					item: {
+						count: 1
+						id: "bakery:cake_stand"
+					}
+					type: "item"
+				}
+				{
+					id: "3602685AC87C3B88"
+					item: {
+						count: 1
+						id: "bakery:cake_display"
+					}
+					type: "item"
+				}
+				{
+					id: "521D9CD0C82850BF"
+					item: {
+						count: 1
+						id: "bakery:cupcake_display"
+					}
+					type: "item"
+				}
+				{
+					id: "1B74082E06886A78"
+					item: {
+						count: 1
+						id: "bakery:wall_display"
+					}
+					type: "item"
+				}
+				{
+					id: "2A4EB8B70874E52C"
+					item: {
+						count: 1
+						id: "bakery:tray"
+					}
+					type: "item"
+				}
+				{
+					id: "327C78EF83400D74"
+					item: {
+						count: 1
+						id: "bakery:breadbox"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: 0.90d
+			dependencies: [
+				"2CE512196C550908"
+			]
+		}
+		{
+			id: "461EF20B914D145E"
+			rewards: [
+				{
+					count: 1
+					id: "1A7B16F90426056E"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "222786A2D534E1A4"
+					item: {
+						count: 1
+						id: "bakery:bread_crate"
+					}
+					type: "item"
+				}
+			]
+			x: 7.20d
+			y: 0.90d
+			dependencies: [
+				"04921D698A933C25"
+				"64463DE44C452629"
+			]
+		}
+		{
+			id: "5D1ECEC34E74E851"
+			rewards: [
+				{
+					count: 2
+					id: "01DEBB6BA2A6FEB1"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1F5FB330F6ECD9AA"
+					item: {
+						count: 1
+						id: "bakery:sandwich"
+					}
+					type: "item"
+				}
+				{
+					id: "4B2952DF637D1B8E"
+					item: {
+						count: 1
+						id: "bakery:vegetable_sandwich"
+					}
+					type: "item"
+				}
+				{
+					id: "2A0A3B1A351BFA6A"
+					item: {
+						count: 1
+						id: "bakery:bread_with_jam"
+					}
+					type: "item"
+				}
+				{
+					id: "165B49A6C37A7CE0"
+					item: {
+						count: 1
+						id: "bakery:grilled_bacon_sandwich"
+					}
+					type: "item"
+				}
+			]
+			x: 9.00d
+			y: 0.90d
+			dependencies: [
+				"461EF20B914D145E"
+				"387E1E87D750E56E"
+			]
+		}
+		{
+			id: "387E1E87D750E56E"
+			rewards: [
+				{
+					count: 10
+					id: "1663C735BEB34F52"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "05A4DF77829E8B71"
+					item: {
+						count: 1
+						id: "farm_and_charm:cutting_board"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: 2.70d
+			dependencies: [
+				"53FCEE326F2F7962"
+			]
+		}
+		{
+			id: "1F97D57B631DB6AD"
+			rewards: [
+				{
+					count: 1
+					id: "30097046427FF60B"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3D3C023C413484AC"
+					item: {
+						count: 1
+						id: "farm_and_charm:iron_cleaver"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: 1.80d
+			dependencies: [
+				"387E1E87D750E56E"
+			]
+		}
+		{
+			id: "70722E171B48BD2D"
+			rewards: [
+				{
+					count: 1
+					id: "6EDFB73F0B47D9B9"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0C3432CE355C5DE2"
+					item: {
+						count: 1
+						id: "farm_and_charm:mincer"
+					}
+					type: "item"
+				}
+			]
+			x: 0.00d
+			y: 2.70d
+			dependencies: [
+				"53FCEE326F2F7962"
+			]
+		}
+		{
+			id: "0B1CC31CC28B8E07"
+			rewards: [
+				{
+					count: 10
+					id: "34C6C6443F43366F"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6C56DE67BBA71AE5"
+					item: {
+						count: 1
+						id: "farm_and_charm:butter"
+					}
+					type: "item"
+					count: 4L
+				}
+			]
+			x: 1.80d
+			y: 4.50d
+			dependencies: [
+				"574202A5535A37CC"
+			]
+		}
+		{
+			id: "213ECC23DE4E8158"
+			rewards: [
+				{
+					count: 2
+					id: "3FCF7B708D1C132D"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "30F0E087D0E19123"
+					item: {
+						count: 1
+						id: "farm_and_charm:roaster"
+					}
+					type: "item"
+				}
+				{
+					id: "435D4DF5BFD3E7AC"
+					item: {
+						count: 1
+						id: "farm_and_charm:bacon_with_eggs"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: 3.60d
+			dependencies: [
+				"387E1E87D750E56E"
+				"0B1CC31CC28B8E07"
+			]
+		}
+		{
+			id: "40F130F1D0FE792C"
+			rewards: [
+				{
+					count: 2
+					id: "429D0BFA7588C00F"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5F2D557A5E5B300A"
+					item: {
+						count: 1
+						id: "farm_and_charm:roasted_chicken"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: 2.70d
+			dependencies: [
+				"387E1E87D750E56E"
+			]
+		}
+		{
+			id: "3E0DECECC0E9F4B3"
+			rewards: [
+				{
+					count: 2
+					id: "6533F37A80153FC3"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "10E4F2586249DD7D"
+					item: {
+						count: 1
+						id: "farm_and_charm:goulash"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: 5.40d
+			dependencies: [
+				"574202A5535A37CC"
+			]
+		}
+		{
+			id: "443F7A327E37B98B"
+			rewards: [
+				{
+					count: 1
+					id: "472FFBCDDD502AFA"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1561BC6534280499"
+					item: {
+						count: 1
+						id: "farm_and_charm:farmer_salad"
+					}
+					type: "item"
+				}
+				{
+					id: "606BA3814A4E0524"
+					item: {
+						count: 1
+						id: "farm_and_charm:oatmeal_with_strawberries"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: 4.50d
+			dependencies: [
+				"0B1CC31CC28B8E07"
+			]
+		}
+		{
+			id: "5727A1F10C25BDFB"
+			rewards: [
+				{
+					count: 1
+					id: "3357D5B472D8E3C0"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7AC30F913102EA29"
+					type: "checkmark"
+				}
+			]
+			x: 7.20d
+			y: 3.60d
+			dependencies: [
+				"213ECC23DE4E8158"
+				"40F130F1D0FE792C"
+				"3E0DECECC0E9F4B3"
+				"443F7A327E37B98B"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "76B95290E56F69A0"
+			rewards: [
+				{
+					count: 1
+					id: "1C87ED91F05E68B6"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0E0C9B3154ABCE3C"
+					item: {
+						count: 1
+						id: "farm_and_charm:timber_well"
+					}
+					type: "item"
+				}
+			]
+			x: 9.00d
+			y: 3.60d
+			dependencies: [
+				"5727A1F10C25BDFB"
+			]
+		}
+		{
+			id: "6936B12AF2913175"
+			rewards: [
+				{
+					count: 1
+					id: "6F6B93C8982AA304"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7AD6ADB50D4FA948"
+					item: {
+						count: 1
+						id: "farm_and_charm:plow"
+					}
+					type: "item"
+				}
+				{
+					id: "30A7387F6FCB58A5"
+					item: {
+						count: 1
+						id: "farm_and_charm:seeder"
+					}
+					type: "item"
+				}
+			]
+			x: 10.80d
+			y: 2.70d
+			dependencies: [
+				"76B95290E56F69A0"
+			]
+		}
+		{
+			id: "27A8B7E2B2B57CDA"
+			rewards: [
+				{
+					count: 1
+					id: "1014089B22080170"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "01C5B206263137F9"
+					item: {
+						count: 1
+						id: "farm_and_charm:supply_cart"
+					}
+					type: "item"
+				}
+				{
+					id: "7D59E6519B8A3360"
+					item: {
+						count: 1
+						id: "farm_and_charm:flour_bag"
+					}
+					type: "item"
+				}
+			]
+			x: 10.80d
+			y: 4.50d
+			dependencies: [
+				"76B95290E56F69A0"
+			]
+		}
+		{
+			id: "11A70FD16751972E"
+			rewards: [
+				{
+					count: 5
+					id: "6F8AD478711D3470"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "67FF2C91E9412DD9"
+					item: {
+						count: 1
+						id: "bakery:chocolate_box"
+					}
+					type: "item"
+				}
+			]
+			x: 12.60d
+			y: 0.00d
+			dependencies: [
+				"7BF596C442DF5973"
+				"5D1ECEC34E74E851"
+				"5727A1F10C25BDFB"
+			]
+			shape: "hexagon"
+			size: 2.0d
+		}
+	]
+}

@@ -1,0 +1,860 @@
+{
+	default_quest_shape: "circle"
+	filename: "decor"
+	group: "334F313D1F70DFF4"
+	icon: {
+		id: "another_furniture:oak_chair"
+	}
+	id: "345AEB16557F275C"
+	order_index: 24
+	quests: [
+		{
+			id: "65C57E725E264375"
+			rewards: [
+				{
+					count: 1
+					id: "368491B74C133E1D"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3841B52B08DA1042"
+					item: {
+						count: 1
+						id: "another_furniture:oak_chair"
+					}
+					type: "item"
+				}
+				{
+					id: "0442F88859F491D2"
+					item: {
+						count: 1
+						id: "another_furniture:oak_table"
+					}
+					type: "item"
+				}
+			]
+			x: 0.00d
+			y: 0.00d
+			shape: "gear"
+			size: 1.5d
+		}
+		{
+			id: "017E50C79B20F29C"
+			rewards: [
+				{
+					count: 5
+					id: "534183BBE34A86BE"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "36DE7777392CC0B4"
+					item: {
+						count: 1
+						id: "another_furniture:furniture_hammer"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: -0.90d
+			dependencies: [
+				"65C57E725E264375"
+			]
+		}
+		{
+			id: "72CD74C19A1D5332"
+			rewards: [
+				{
+					count: 1
+					id: "076B10A0D9536213"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "506E34BF1B77F132"
+					item: {
+						count: 1
+						id: "another_furniture:white_sofa"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: 0.90d
+			dependencies: [
+				"65C57E725E264375"
+			]
+		}
+		{
+			id: "73F00BF0AB2634D5"
+			rewards: [
+				{
+					count: 1
+					id: "7E8A80FAC7DA37FF"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "05A6273D424DEC5A"
+					item: {
+						count: 1
+						id: "another_furniture:oak_shelf"
+					}
+					type: "item"
+				}
+				{
+					id: "1899BF1CF56AEA22"
+					item: {
+						count: 1
+						id: "another_furniture:oak_drawer"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: -0.90d
+			dependencies: [
+				"017E50C79B20F29C"
+			]
+		}
+		{
+			id: "154DBF26A9A4C1E1"
+			rewards: [
+				{
+					count: 1
+					id: "7657DA7E1D36039B"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "41F8E11702CEC552"
+					item: {
+						count: 1
+						id: "another_furniture:white_curtain"
+					}
+					type: "item"
+				}
+				{
+					id: "4F372C3E0F4462CC"
+					item: {
+						count: 1
+						id: "another_furniture:oak_shutter"
+					}
+					type: "item"
+				}
+				{
+					id: "58BF00226DD93D12"
+					item: {
+						count: 1
+						id: "another_furniture:white_lamp"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: 0.90d
+			dependencies: [
+				"72CD74C19A1D5332"
+			]
+		}
+		{
+			id: "2075ADCB6D7E31D9"
+			rewards: [
+				{
+					count: 1
+					id: "4C56744622668883"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4009AB04D41250C0"
+					item: {
+						count: 1
+						id: "another_furniture:oak_flower_box"
+					}
+					type: "item"
+				}
+				{
+					id: "27D98518EAA34310"
+					item: {
+						count: 1
+						id: "another_furniture:service_bell"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: 0.00d
+			dependencies: [
+				"73F00BF0AB2634D5"
+				"154DBF26A9A4C1E1"
+			]
+		}
+		{
+			id: "6F7DBB7FD8963DDD"
+			rewards: [
+				{
+					count: 1
+					id: "6589030D92570808"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "360EAB54C1624BFC"
+					item: {
+						count: 1
+						id: "furniture:oak_cabinet"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: -2.70d
+			dependencies: [
+				"65C57E725E264375"
+			]
+		}
+		{
+			id: "1D30D4DF63546DC3"
+			rewards: [
+				{
+					count: 1
+					id: "068F188A246699C9"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "601FF182333E755F"
+					item: {
+						count: 1
+						id: "furniture:oak_wardrobe"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: -2.70d
+			dependencies: [
+				"6F7DBB7FD8963DDD"
+			]
+		}
+		{
+			id: "2BAE74C36A9C5234"
+			rewards: [
+				{
+					count: 1
+					id: "6F248419DEB1DEEA"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5B35629B45BF67AE"
+					item: {
+						count: 1
+						id: "furniture:oak_grandfather_clock"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: -2.70d
+			dependencies: [
+				"1D30D4DF63546DC3"
+			]
+		}
+		{
+			id: "01BB97F4D897AF5B"
+			rewards: [
+				{
+					count: 2
+					id: "0A79905ABB5FF449"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1E90456D32F948C1"
+					item: {
+						count: 1
+						id: "furniture:gramophone"
+					}
+					type: "item"
+				}
+			]
+			x: 7.20d
+			y: -2.70d
+			dependencies: [
+				"2BAE74C36A9C5234"
+			]
+		}
+		{
+			id: "782196F997BD1CB6"
+			rewards: [
+				{
+					count: 2
+					id: "407527F773F62727"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "417A10CC1C7F16D4"
+					item: {
+						count: 1
+						id: "furniture:telescope"
+					}
+					type: "item"
+				}
+			]
+			x: 9.00d
+			y: -2.70d
+			dependencies: [
+				"01BB97F4D897AF5B"
+			]
+		}
+		{
+			id: "1B21846AA374287D"
+			rewards: [
+				{
+					count: 1
+					id: "35773E49A27DF3CE"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "02868168FF08E19A"
+					item: {
+						count: 1
+						id: "furniture:cash_register"
+					}
+					type: "item"
+				}
+			]
+			x: 10.80d
+			y: -2.70d
+			dependencies: [
+				"782196F997BD1CB6"
+			]
+		}
+		{
+			id: "69354AE1731EFD38"
+			rewards: [
+				{
+					count: 1
+					id: "6AE47EF41D19F839"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "36D54D66099A3369"
+					item: {
+						count: 1
+						id: "furniture:explorers_box"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: -4.20d
+			dependencies: [
+				"6F7DBB7FD8963DDD"
+			]
+		}
+		{
+			id: "12AFC3BD2A5BD7AC"
+			rewards: [
+				{
+					count: 1
+					id: "2240B302BC4C8103"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "116798905FE2BF22"
+					item: {
+						count: 1
+						id: "furniture:iron_fish_tank"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: -4.20d
+			dependencies: [
+				"69354AE1731EFD38"
+			]
+		}
+		{
+			id: "2D97339547F2E1BC"
+			rewards: [
+				{
+					count: 5
+					id: "762092F41A7DEDD1"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "79FDF099648C7073"
+					item: {
+						count: 1
+						id: "furniture:bin"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: -4.20d
+			dependencies: [
+				"12AFC3BD2A5BD7AC"
+			]
+		}
+		{
+			id: "39C739E1290D7072"
+			rewards: [
+				{
+					count: 1
+					id: "108A2B22037F6CAA"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "65E9BF7A97327765"
+					item: {
+						count: 1
+						id: "furniture:pells"
+					}
+					type: "item"
+				}
+			]
+			x: 7.20d
+			y: -4.20d
+			dependencies: [
+				"2D97339547F2E1BC"
+			]
+		}
+		{
+			id: "32C143C6CD8A87FB"
+			rewards: [
+				{
+					count: 5
+					id: "62AE0FD2540F5731"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "234A1B285198026B"
+					item: {
+						count: 1
+						id: "furniture:boat_in_a_jar"
+					}
+					type: "item"
+				}
+			]
+			x: 9.00d
+			y: -4.20d
+			dependencies: [
+				"39C739E1290D7072"
+			]
+		}
+		{
+			id: "6A5ECED2CC091139"
+			rewards: [
+				{
+					count: 1
+					id: "28084821EF02311C"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2EB014FF2311EF4E"
+					item: {
+						count: 1
+						id: "furniture:steam_vent"
+					}
+					type: "item"
+				}
+				{
+					id: "542D493CC1A16BC3"
+					item: {
+						count: 1
+						id: "furniture:brick_chimney"
+					}
+					type: "item"
+				}
+			]
+			x: 10.80d
+			y: -4.20d
+			dependencies: [
+				"32C143C6CD8A87FB"
+			]
+		}
+		{
+			id: "7C43672BDEF23E9F"
+			rewards: [
+				{
+					count: 1
+					id: "3A51D4AC65CA8701"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "50661FA59F47C58C"
+					item: {
+						count: 1
+						id: "furniture:display"
+					}
+					type: "item"
+				}
+				{
+					id: "7F2767D554909E04"
+					item: {
+						count: 1
+						id: "furniture:terrarium"
+					}
+					type: "item"
+				}
+			]
+			x: 12.60d
+			y: -3.60d
+			dependencies: [
+				"1B21846AA374287D"
+				"6A5ECED2CC091139"
+			]
+		}
+		{
+			id: "656CAACD6DA5023D"
+			rewards: [
+				{
+					count: 1
+					id: "1C55C0E3A31F5709"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1DAA9523F6D2B4C9"
+					item: {
+						count: 1
+						id: "decorative_blocks:oak_beam"
+					}
+					type: "item"
+					count: 4L
+				}
+				{
+					id: "05572381CB5629F1"
+					item: {
+						count: 1
+						id: "decorative_blocks:oak_support"
+					}
+					type: "item"
+					count: 4L
+				}
+			]
+			x: 1.80d
+			y: 2.40d
+			dependencies: [
+				"65C57E725E264375"
+			]
+		}
+		{
+			id: "27F69B72B9D5DF76"
+			rewards: [
+				{
+					count: 1
+					id: "1526FFDC3B34AEFE"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4F06F83CE5D1469A"
+					item: {
+						count: 1
+						id: "decorative_blocks:oak_palisade"
+					}
+					type: "item"
+					count: 6L
+				}
+				{
+					id: "2460129F8AD0B381"
+					item: {
+						count: 1
+						id: "decorative_blocks:lattice"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: 2.40d
+			dependencies: [
+				"656CAACD6DA5023D"
+			]
+		}
+		{
+			id: "7D4E2033970B6F73"
+			rewards: [
+				{
+					count: 5
+					id: "409F870540F35A3C"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "17031DA5FBB953E3"
+					item: {
+						count: 1
+						id: "decorative_blocks:oak_seat"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: 2.40d
+			dependencies: [
+				"27F69B72B9D5DF76"
+			]
+		}
+		{
+			id: "33C7B2E32B1D41EF"
+			rewards: [
+				{
+					count: 1
+					id: "7DB76035FC70E0AE"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "35D2A53D91DA6183"
+					item: {
+						count: 1
+						id: "decorative_blocks:chandelier"
+					}
+					type: "item"
+				}
+				{
+					id: "7E7069402F50458B"
+					item: {
+						count: 1
+						id: "decorative_blocks:brazier"
+					}
+					type: "item"
+				}
+			]
+			x: 7.20d
+			y: 2.40d
+			dependencies: [
+				"7D4E2033970B6F73"
+			]
+		}
+		{
+			id: "44EC2ABBC4941AB7"
+			rewards: [
+				{
+					count: 1
+					id: "621970C6E7104615"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0ACDF8CEE43892E2"
+					item: {
+						count: 1
+						id: "comforts:sleeping_bag_white"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: 4.20d
+			dependencies: [
+				"656CAACD6DA5023D"
+			]
+		}
+		{
+			id: "348884690EB9424E"
+			rewards: [
+				{
+					count: 1
+					id: "2FDC54DDC3B9FD64"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1FC3FC9525CD1589"
+					item: {
+						count: 1
+						id: "comforts:hammock_white"
+					}
+					type: "item"
+				}
+				{
+					id: "1E88C8BA434613E4"
+					item: {
+						count: 1
+						id: "comforts:rope_and_nail"
+					}
+					type: "item"
+					count: 2L
+				}
+			]
+			x: 3.60d
+			y: 4.20d
+			dependencies: [
+				"44EC2ABBC4941AB7"
+			]
+		}
+		{
+			id: "7966CF548BACEE30"
+			rewards: [
+				{
+					count: 3
+					id: "1A253E3EA61AAC45"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "160270829ADDC332"
+					type: "checkmark"
+				}
+			]
+			x: 14.40d
+			y: 0.00d
+			dependencies: [
+				"2075ADCB6D7E31D9"
+				"7C43672BDEF23E9F"
+				"33C7B2E32B1D41EF"
+				"348884690EB9424E"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}

@@ -1,7 +1,7 @@
 {
 	default_quest_shape: "circle"
 	filename: "create"
-	group: ""
+	group: "2EAA9718BAF5A32A"
 	icon: {
 		id: "create:cogwheel"
 	}

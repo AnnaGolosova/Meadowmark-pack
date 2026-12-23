@@ -1,7 +1,7 @@
 {
 	default_quest_shape: "circle"
 	filename: "welcome"
-	group: ""
+	group: "520042A0F9159BC8"
 	icon: {
 		id: "minecraft:oak_sapling"
 	}
@@ -355,6 +355,31 @@
 			y: -0.90d
 			dependencies: [
 				"7DDC6FFC54AC4698"
+			]
+		}
+		{
+			id: "16277F8578736769"
+			rewards: [
+				{
+					count: 5
+					id: "5C63A87FC3D93A9E"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1DAD33DBEC22935B"
+					type: "checkmark"
+				}
+			]
+			x: 0.00d
+			y: -1.80d
+			dependencies: [
+				"1D5AB9A762B32352"
 			]
 		}
 	]

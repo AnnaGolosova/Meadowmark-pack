@@ -1,12 +1,12 @@
 {
 	default_quest_shape: "circle"
 	filename: "coins"
-	group: ""
+	group: "520042A0F9159BC8"
 	icon: {
 		id: "lightmanscurrency:coin_gold"
 	}
 	id: "42CC5F51E17766E0"
-	order_index: 6
+	order_index: 1
 	quests: [
 		{
 			id: "5E6D7548D33673BC"

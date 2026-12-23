@@ -1,0 +1,360 @@
+{
+	default_quest_shape: "circle"
+	filename: "chests"
+	group: "334F313D1F70DFF4"
+	icon: {
+		id: "ironchest:diamond_chest"
+	}
+	id: "571392E7F90AF5F1"
+	order_index: 22
+	quests: [
+		{
+			id: "03E7AE76E1801A2F"
+			rewards: [
+				{
+					count: 5
+					id: "7EB93DBB5A00CF86"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3BC46A6A9C0930A8"
+					type: "checkmark"
+				}
+			]
+			x: 0.00d
+			y: 0.00d
+			dependencies: [
+				"14C6A585FBE4B464"
+			]
+			shape: "gear"
+			size: 1.5d
+		}
+		{
+			id: "55A02A1F636799D4"
+			rewards: [
+				{
+					count: 5
+					id: "4A61C51627322EBD"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1AE97856026E4C06"
+					type: "checkmark"
+				}
+			]
+			x: 0.00d
+			y: 1.80d
+			dependencies: [
+				"03E7AE76E1801A2F"
+				"2733409D6C343C44"
+			]
+		}
+		{
+			id: "3A7FF77249C34912"
+			rewards: [
+				{
+					count: 5
+					id: "1CDD107722F1AB83"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "26D33B363FBB844D"
+					item: {
+						count: 1
+						id: "ironchest:dirt_chest"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: -2.40d
+			dependencies: [
+				"03E7AE76E1801A2F"
+			]
+		}
+		{
+			id: "347A2D2419245174"
+			rewards: [
+				{
+					count: 1
+					id: "36AB87C2F0C2185C"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5FFE4DF138D6C7A6"
+					item: {
+						count: 1
+						id: "ironchest:copper_chest"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: -0.90d
+			dependencies: [
+				"03E7AE76E1801A2F"
+			]
+		}
+		{
+			id: "12ABCF046C4A83A5"
+			rewards: [
+				{
+					count: 5
+					id: "037FC7DBEAE1A1AF"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3C117FEE83FB6C54"
+					item: {
+						count: 1
+						id: "ironchest:trapped_iron_chest"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: 0.90d
+			dependencies: [
+				"03E7AE76E1801A2F"
+			]
+		}
+		{
+			id: "3A2536BA758A054D"
+			rewards: [
+				{
+					count: 1
+					id: "3B0A3D2855C58569"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "412F120753FD1D2C"
+					item: {
+						count: 1
+						id: "supplementaries:jar"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: 2.70d
+			dependencies: [
+				"03E7AE76E1801A2F"
+			]
+		}
+		{
+			id: "4741C8F60E7B4C8A"
+			rewards: [
+				{
+					count: 1
+					id: "7CFB183E660B5CAD"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1C2F95E6839E8674"
+					item: {
+						count: 1
+						id: "ironchest:diamond_chest"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: 0.00d
+			dependencies: [
+				"03E7AE76E1801A2F"
+				"7733B411E8C9EC46"
+			]
+		}
+		{
+			id: "41D23558107CCA2E"
+			rewards: [
+				{
+					count: 1
+					id: "786DD76BAC6DAD31"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "00142295500A7947"
+					item: {
+						count: 1
+						id: "minecraft:ender_chest"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: 1.80d
+			dependencies: [
+				"03E7AE76E1801A2F"
+			]
+		}
+		{
+			id: "6131A373856EAD8A"
+			rewards: [
+				{
+					count: 1
+					id: "4DE86D4272792B39"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "01782C52115A5AEA"
+					item: {
+						count: 1
+						id: "ironchest:crystal_chest"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: -0.90d
+			dependencies: [
+				"4741C8F60E7B4C8A"
+			]
+		}
+		{
+			id: "66BE2EF29F179392"
+			rewards: [
+				{
+					count: 1
+					id: "148D8C90CE4082D1"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "33EC53CD808FAE8E"
+					item: {
+						count: 1
+						id: "ironchest:obsidian_chest"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: 0.90d
+			dependencies: [
+				"4741C8F60E7B4C8A"
+			]
+		}
+		{
+			id: "3FFB91B4ECC8FD8B"
+			rewards: [
+				{
+					count: 1
+					id: "7CD4EFD6090BC42E"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5A78CC95146AA8D5"
+					item: {
+						count: 1
+						id: "minecraft:shulker_box"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: 2.70d
+			dependencies: [
+				"41D23558107CCA2E"
+			]
+		}
+		{
+			id: "395784DE76B48CBE"
+			rewards: [
+				{
+					count: 3
+					id: "7C4E669864EF2DA2"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "200C0D5AC2C1EFBE"
+					item: {
+						count: 1
+						id: "ironchest:diamond_chest"
+					}
+					type: "item"
+					count: 4L
+				}
+			]
+			x: 7.20d
+			y: 0.00d
+			dependencies: [
+				"6131A373856EAD8A"
+				"66BE2EF29F179392"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}

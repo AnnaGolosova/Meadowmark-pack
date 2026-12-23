@@ -1,0 +1,577 @@
+{
+	default_quest_shape: "circle"
+	filename: "create_kitchen"
+	group: "2EAA9718BAF5A32A"
+	icon: {
+		id: "sliceanddice:slicer"
+	}
+	id: "1A04E102C6521D5A"
+	order_index: 14
+	quests: [
+		{
+			id: "57D4749F82BE8EF3"
+			rewards: [
+				{
+					count: 5
+					id: "442FA0C64AF89151"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7B5DD2CC6E480919"
+					type: "checkmark"
+				}
+			]
+			x: 0.00d
+			y: 0.00d
+			dependencies: [
+				"03FE9795096BB208"
+				"2AE88338026C521C"
+			]
+			shape: "gear"
+			size: 1.5d
+		}
+		{
+			id: "19F1731E413DE122"
+			rewards: [
+				{
+					count: 1
+					id: "1A10BC99F7E9FBD4"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "386601706F976693"
+					item: {
+						count: 1
+						id: "farmersdelight:cabbage_leaf"
+					}
+					type: "item"
+					count: 8L
+				}
+				{
+					id: "6C4C12A9C5F5819B"
+					item: {
+						count: 1
+						id: "farmersdelight:tomato_sauce"
+					}
+					type: "item"
+					count: 2L
+				}
+			]
+			x: 1.80d
+			y: -1.80d
+			dependencies: [
+				"57D4749F82BE8EF3"
+			]
+		}
+		{
+			id: "75B52E88D66F7A32"
+			rewards: [
+				{
+					count: 1
+					id: "49CE0340688D9C4F"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4B9B778B92C70651"
+					item: {
+						count: 1
+						id: "farmersdelight:rice"
+					}
+					type: "item"
+					count: 16L
+				}
+				{
+					id: "5918BFC0B833C1BC"
+					item: {
+						count: 1
+						id: "minecraft:sugar"
+					}
+					type: "item"
+					count: 16L
+				}
+			]
+			x: 1.80d
+			y: 0.00d
+			dependencies: [
+				"57D4749F82BE8EF3"
+				"6368F2E8D3884CDF"
+			]
+		}
+		{
+			id: "26AD6504E79127F5"
+			rewards: [
+				{
+					count: 1
+					id: "4C0C8661D2354EFC"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "796E466165988E1F"
+					item: {
+						count: 1
+						id: "farmersdelight:pie_crust"
+					}
+					type: "item"
+					count: 2L
+				}
+			]
+			x: 3.60d
+			y: -2.70d
+			dependencies: [
+				"19F1731E413DE122"
+				"75B52E88D66F7A32"
+			]
+		}
+		{
+			id: "67ADFA3811E564A0"
+			rewards: [
+				{
+					count: 2
+					id: "1CE530A0F50700CF"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "12DB362054E15E0D"
+					item: {
+						count: 1
+						id: "sliceanddice:slicer"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: 0.00d
+			dependencies: [
+				"57D4749F82BE8EF3"
+				"18784A97E03A433A"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "0C5A1B4F95BAE925"
+			rewards: [
+				{
+					count: 2
+					id: "1F05E2D56A0ADBFC"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4D83A10429932475"
+					item: {
+						count: 1
+						id: "farmersdelight:minced_beef"
+					}
+					type: "item"
+					count: 8L
+				}
+			]
+			x: 5.40d
+			y: -0.90d
+			dependencies: [
+				"67ADFA3811E564A0"
+				"084E2BE48BCB1BB0"
+			]
+		}
+		{
+			id: "29A145870D176735"
+			rewards: [
+				{
+					count: 1
+					id: "723EBF202FE06473"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2C3B39F60CB7B9A9"
+					type: "checkmark"
+				}
+			]
+			x: 1.80d
+			y: 1.80d
+			dependencies: [
+				"57D4749F82BE8EF3"
+				"439A434DA605EB28"
+			]
+		}
+		{
+			id: "78F550F8ABF8A956"
+			rewards: [
+				{
+					count: 2
+					id: "7B22A4A2B68F2277"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2A571F2A9705C2A3"
+					item: {
+						count: 1
+						id: "farmersdelight:beef_stew"
+					}
+					type: "item"
+					count: 4L
+				}
+			]
+			x: 3.60d
+			y: 1.80d
+			dependencies: [
+				"29A145870D176735"
+				"63DCC335431005F0"
+			]
+		}
+		{
+			id: "24E2FE171D13B9DA"
+			rewards: [
+				{
+					count: 1
+					id: "2BE6201DB6CC3B3F"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7161B3B3F563B8A0"
+					type: "checkmark"
+				}
+			]
+			x: 5.40d
+			y: 2.70d
+			dependencies: [
+				"78F550F8ABF8A956"
+				"3C7738579429F6B5"
+			]
+		}
+		{
+			id: "13AD0D62CC522389"
+			rewards: [
+				{
+					count: 1
+					id: "62C61C430DD8B154"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4E62D5A35E654B54"
+					type: "checkmark"
+				}
+			]
+			x: 5.40d
+			y: 0.90d
+			dependencies: [
+				"78F550F8ABF8A956"
+				"219F340F2E348FFE"
+			]
+		}
+		{
+			id: "5045ABC8D5A3FD05"
+			rewards: [
+				{
+					count: 1
+					id: "540A509938FDDA50"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "33BF5A0C4B8CECCF"
+					item: {
+						count: 1
+						id: "sliceanddice:sprinkler"
+					}
+					type: "item"
+				}
+			]
+			x: 0.00d
+			y: 2.40d
+			dependencies: [
+				"57D4749F82BE8EF3"
+				"240473BCDDBB0514"
+			]
+		}
+		{
+			id: "7C3E8B2A5DCC35D0"
+			rewards: [
+				{
+					count: 2
+					id: "7281DB5291DD847C"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "599C10F1A9562CF8"
+					item: {
+						count: 1
+						id: "sliceanddice:fertilizer_bucket"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: 3.90d
+			dependencies: [
+				"5045ABC8D5A3FD05"
+				"2A550F34956D9389"
+			]
+		}
+		{
+			id: "5485ED413672C4BB"
+			rewards: [
+				{
+					count: 1
+					id: "2DDBEDCDDD3A9A69"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6F8D4EB3B8F8D997"
+					item: {
+						count: 1
+						id: "create:bar_of_chocolate"
+					}
+					type: "item"
+					count: 4L
+				}
+				{
+					id: "24D8D08B433F2809"
+					item: {
+						count: 1
+						id: "create:chocolate_glazed_berries"
+					}
+					type: "item"
+					count: 4L
+				}
+			]
+			x: 0.00d
+			y: -2.40d
+			dependencies: [
+				"57D4749F82BE8EF3"
+				"439A434DA605EB28"
+			]
+		}
+		{
+			id: "4D05E0E4A57F3254"
+			rewards: [
+				{
+					count: 2
+					id: "4BA8D7799FC317CB"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4382B6FC98B556CC"
+					item: {
+						count: 1
+						id: "create:sweet_roll"
+					}
+					type: "item"
+					count: 2L
+				}
+				{
+					id: "5E7878CC93668DE2"
+					item: {
+						count: 1
+						id: "create:honeyed_apple"
+					}
+					type: "item"
+					count: 2L
+				}
+				{
+					id: "5CA34D7377B195C9"
+					item: {
+						count: 1
+						id: "farmersdelight:hot_cocoa"
+					}
+					type: "item"
+					count: 2L
+				}
+			]
+			x: 1.80d
+			y: -3.90d
+			dependencies: [
+				"5485ED413672C4BB"
+				"17D6D9F33B24C38D"
+			]
+		}
+		{
+			id: "04FA61CDAA960F2E"
+			rewards: [
+				{
+					count: 1
+					id: "7CCDFBAC31554934"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "04AE761DB059FAAA"
+					item: {
+						count: 1
+						id: "farmersdelight:chocolate_pie"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: -4.50d
+			dependencies: [
+				"26AD6504E79127F5"
+				"4D05E0E4A57F3254"
+			]
+		}
+		{
+			id: "47C27F177CBF7A96"
+			rewards: [
+				{
+					count: 1
+					id: "6B8D4367B652BB30"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5778E178F3F6C1F9"
+					item: {
+						count: 1
+						id: "create:builders_tea"
+					}
+					type: "item"
+					count: 2L
+				}
+			]
+			x: 0.00d
+			y: -4.50d
+			dependencies: [
+				"5485ED413672C4BB"
+			]
+		}
+		{
+			id: "52944961954FD3DA"
+			rewards: [
+				{
+					count: 3
+					id: "21CC75F7AC9DDEE3"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "43DF554792038656"
+					type: "checkmark"
+				}
+				{
+					id: "235A67F4D00440A3"
+					item: {
+						count: 1
+						id: "sliceanddice:slicer"
+					}
+					type: "item"
+				}
+				{
+					id: "532CC78A037434E5"
+					item: {
+						count: 1
+						id: "farmersdelight:cabbage_leaf"
+					}
+					type: "item"
+					count: 64L
+				}
+			]
+			x: 7.20d
+			y: 0.00d
+			dependencies: [
+				"0C5A1B4F95BAE925"
+				"78F550F8ABF8A956"
+				"5045ABC8D5A3FD05"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}

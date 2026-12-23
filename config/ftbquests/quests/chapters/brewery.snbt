@@ -1,0 +1,863 @@
+{
+	default_quest_shape: "circle"
+	filename: "brewery"
+	group: "035811E4007D6AC3"
+	icon: {
+		id: "brewery:beer_mug"
+	}
+	id: "7DFC895A992D6B20"
+	order_index: 9
+	quests: [
+		{
+			id: "6BBFE1AC27314D6D"
+			rewards: [
+				{
+					count: 5
+					id: "1843C48CFBD81E1E"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "077077C74253D5B4"
+					type: "checkmark"
+				}
+			]
+			x: 0.00d
+			y: 0.00d
+			dependencies: [
+				"3C0A22E756F36D68"
+			]
+			shape: "gear"
+			size: 1.5d
+		}
+		{
+			id: "6941169CB83135D9"
+			rewards: [
+				{
+					count: 10
+					id: "3D7E3CE36ED4D39B"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "310BC8CC6D9F73B1"
+					item: {
+						count: 1
+						id: "brewery:beer_mug"
+					}
+					type: "item"
+					count: 8L
+				}
+			]
+			x: 1.80d
+			y: -1.80d
+			dependencies: [
+				"6BBFE1AC27314D6D"
+			]
+		}
+		{
+			id: "7040F9E82CBE9F22"
+			rewards: [
+				{
+					count: 1
+					id: "73CD3EBEABC53914"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "281091613E63FC7B"
+					item: {
+						count: 1
+						id: "brewery:dried_barley"
+					}
+					type: "item"
+				}
+				{
+					id: "6963A9CDAB694F56"
+					item: {
+						count: 1
+						id: "brewery:dried_oat"
+					}
+					type: "item"
+				}
+				{
+					id: "0D643254324CA3BC"
+					item: {
+						count: 1
+						id: "brewery:dried_corn"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: -3.60d
+			dependencies: [
+				"276F931253BB3F77"
+			]
+		}
+		{
+			id: "19E151BED02A4ABF"
+			rewards: [
+				{
+					count: 2
+					id: "07FD942A0C24F26C"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0EBF52D1E67DF20D"
+					item: {
+						count: 1
+						id: "brewery:beer_barley"
+					}
+					type: "item"
+				}
+				{
+					id: "5B4C6923773B1F32"
+					item: {
+						count: 1
+						id: "brewery:beer_oat"
+					}
+					type: "item"
+				}
+				{
+					id: "467F1E747550BBC6"
+					item: {
+						count: 1
+						id: "brewery:beer_hops"
+					}
+					type: "item"
+				}
+				{
+					id: "18A0DC5C7531E9C0"
+					item: {
+						count: 1
+						id: "brewery:beer_nettle"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: -2.70d
+			dependencies: [
+				"7040F9E82CBE9F22"
+				"6941169CB83135D9"
+			]
+		}
+		{
+			id: "3736ABC3FEBC13A8"
+			rewards: [
+				{
+					count: 1
+					id: "109DDD67B31A095D"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2AC80A4EC1CB43F0"
+					item: {
+						count: 1
+						id: "brewery:beer_haley"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: -4.50d
+			dependencies: [
+				"19E151BED02A4ABF"
+			]
+		}
+		{
+			id: "55DC8F59AE164862"
+			rewards: [
+				{
+					count: 10
+					id: "45820E7441F1066C"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5BBF1FA8F446DAE3"
+					item: {
+						count: 1
+						id: "brewery:breathalyzer"
+					}
+					type: "item"
+				}
+			]
+			x: 0.00d
+			y: -2.70d
+			dependencies: [
+				"6BBFE1AC27314D6D"
+			]
+		}
+		{
+			id: "268F59A853704189"
+			rewards: [
+				{
+					count: 2
+					id: "35325299EBE0BE14"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4BA45EBFCE8A5529"
+					item: {
+						count: 1
+						id: "brewery:brewfest_hat"
+					}
+					type: "item"
+				}
+				{
+					id: "5A6F3B372B9612C9"
+					item: {
+						count: 1
+						id: "brewery:brewfest_regalia"
+					}
+					type: "item"
+				}
+				{
+					id: "5A6530B9CA5F563C"
+					item: {
+						count: 1
+						id: "brewery:brewfest_trousers"
+					}
+					type: "item"
+				}
+				{
+					id: "6FD3691A20977A9E"
+					item: {
+						count: 1
+						id: "brewery:brewfest_boots"
+					}
+					type: "item"
+				}
+			]
+			x: 0.00d
+			y: -4.50d
+			dependencies: [
+				"55DC8F59AE164862"
+			]
+		}
+		{
+			id: "58EE8E3D8B08CD57"
+			rewards: [
+				{
+					count: 2
+					id: "3CD7E7E9F22ADC1F"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "77BC13C5881427C4"
+					item: {
+						count: 1
+						id: "brewery:pretzel"
+					}
+					type: "item"
+				}
+				{
+					id: "11CB3221D8B2E7F9"
+					item: {
+						count: 1
+						id: "brewery:sausage"
+					}
+					type: "item"
+				}
+				{
+					id: "0484546536CC80A0"
+					item: {
+						count: 1
+						id: "brewery:pork_knuckle"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: -0.90d
+			dependencies: [
+				"6941169CB83135D9"
+			]
+		}
+		{
+			id: "1B612D5DE77FE0B0"
+			rewards: [
+				{
+					count: 1
+					id: "09E41D95FD777F6A"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "107D740D46E76B39"
+					item: {
+						count: 1
+						id: "brewery:bar_counter"
+					}
+					type: "item"
+				}
+				{
+					id: "3D633009864A5B9E"
+					item: {
+						count: 1
+						id: "brewery:bench"
+					}
+					type: "item"
+				}
+				{
+					id: "2D936C25EC000534"
+					item: {
+						count: 1
+						id: "brewery:table"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: 0.00d
+			dependencies: [
+				"58EE8E3D8B08CD57"
+			]
+		}
+		{
+			id: "748581642BCC6409"
+			rewards: [
+				{
+					count: 2
+					id: "15118B41E7B34777"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "57FB6A82CFD11D5D"
+					item: {
+						count: 1
+						id: "brewery:copper_brewingstation"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: -1.80d
+			dependencies: [
+				"19E151BED02A4ABF"
+			]
+		}
+		{
+			id: "211AAF212C876632"
+			rewards: [
+				{
+					count: 1
+					id: "7B2BB5EF720CEE10"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5A665405F2741933"
+					item: {
+						count: 1
+						id: "brewery:whiskey_maggoallan"
+					}
+					type: "item"
+				}
+			]
+			x: 7.20d
+			y: -2.70d
+			dependencies: [
+				"748581642BCC6409"
+				"7040F9E82CBE9F22"
+			]
+		}
+		{
+			id: "77A7DC2942BC195A"
+			rewards: [
+				{
+					count: 3
+					id: "628BB4954D83E769"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "549C144FF7847D28"
+					item: {
+						count: 1
+						id: "brewery:netherite_brewingstation"
+					}
+					type: "item"
+				}
+			]
+			x: 9.00d
+			y: -1.80d
+			dependencies: [
+				"211AAF212C876632"
+			]
+		}
+		{
+			id: "6962E31F561DE9BD"
+			rewards: [
+				{
+					count: 2
+					id: "0E8CA0820F052A8D"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "198C0458BBB66799"
+					item: {
+						count: 1
+						id: "brewery:dark_brew"
+					}
+					type: "item"
+				}
+			]
+			x: 10.80d
+			y: -2.70d
+			dependencies: [
+				"77A7DC2942BC195A"
+			]
+		}
+		{
+			id: "5FC1FF77EC4A04A7"
+			rewards: [
+				{
+					count: 5
+					id: "2B56BE1649118B38"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "01B45266E6BF9BEF"
+					type: "checkmark"
+				}
+			]
+			x: 0.00d
+			y: 2.70d
+			dependencies: [
+				"61CFC9EF9F3D9652"
+			]
+		}
+		{
+			id: "563D8AD215A54ED6"
+			rewards: [
+				{
+					count: 2
+					id: "2EE8464BCD6BCA59"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "52DC303FF0D7E113"
+					item: {
+						count: 1
+						id: "vinery:red_grape"
+					}
+					type: "item"
+				}
+				{
+					id: "0C10A7DFC85EE099"
+					item: {
+						count: 1
+						id: "vinery:white_grape"
+					}
+					type: "item"
+				}
+				{
+					id: "4134ED54C4414576"
+					item: {
+						count: 1
+						id: "vinery:taiga_grapes_red"
+					}
+					type: "item"
+				}
+				{
+					id: "6042CE566F6AE858"
+					item: {
+						count: 1
+						id: "vinery:taiga_grapes_white"
+					}
+					type: "item"
+				}
+				{
+					id: "6370BC00C2A76EF0"
+					item: {
+						count: 1
+						id: "vinery:savanna_grapes_red"
+					}
+					type: "item"
+				}
+				{
+					id: "36A58F0C920F127C"
+					item: {
+						count: 1
+						id: "vinery:savanna_grapes_white"
+					}
+					type: "item"
+				}
+				{
+					id: "773F0B80C50E9663"
+					item: {
+						count: 1
+						id: "vinery:jungle_grapes_red"
+					}
+					type: "item"
+				}
+				{
+					id: "7CD121D92C5E2A30"
+					item: {
+						count: 1
+						id: "vinery:jungle_grapes_white"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: 2.70d
+			dependencies: [
+				"61CFC9EF9F3D9652"
+			]
+		}
+		{
+			id: "7CF844F65C9A71AE"
+			rewards: [
+				{
+					count: 1
+					id: "05BB97DDC6786F70"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4BF9C2FBEF17818B"
+					item: {
+						count: 1
+						id: "vinery:cherry"
+					}
+					type: "item"
+					count: 8L
+				}
+			]
+			x: 1.80d
+			y: 4.50d
+			dependencies: [
+				"61CFC9EF9F3D9652"
+			]
+		}
+		{
+			id: "59C1B57CDBFFE5FE"
+			rewards: [
+				{
+					count: 2
+					id: "1D11D6CBD83B79FD"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "283176FAFF130956"
+					item: {
+						count: 1
+						id: "vinery:straw_hat"
+					}
+					type: "item"
+				}
+				{
+					id: "3923DE8FEB517150"
+					item: {
+						count: 1
+						id: "vinery:winemaker_apron"
+					}
+					type: "item"
+				}
+				{
+					id: "79D7688359FDD434"
+					item: {
+						count: 1
+						id: "vinery:winemaker_leggings"
+					}
+					type: "item"
+				}
+				{
+					id: "3CB07AE9BAE37331"
+					item: {
+						count: 1
+						id: "vinery:winemaker_boots"
+					}
+					type: "item"
+				}
+			]
+			x: 0.00d
+			y: 4.50d
+			dependencies: [
+				"61CFC9EF9F3D9652"
+			]
+		}
+		{
+			id: "5ECB19E7F8825D55"
+			rewards: [
+				{
+					count: 2
+					id: "69E81F28ADB17919"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "256F0E4838F9C995"
+					item: {
+						count: 1
+						id: "vinery:bolvar_wine"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: 1.80d
+			dependencies: [
+				"563D8AD215A54ED6"
+				"7CF844F65C9A71AE"
+				"057A62FB9CE3ED02"
+			]
+		}
+		{
+			id: "767E4B4CAC7BDF3B"
+			rewards: [
+				{
+					count: 2
+					id: "6A7E3639DEB80789"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "05DB8AB1B09E0925"
+					item: {
+						count: 1
+						id: "vinery:kelp_cider"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: 3.60d
+			dependencies: [
+				"563D8AD215A54ED6"
+				"057A62FB9CE3ED02"
+			]
+		}
+		{
+			id: "599A41864FBE5445"
+			rewards: [
+				{
+					count: 2
+					id: "26EEADEBE541688C"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "394AB4DC53FBA253"
+					item: {
+						count: 1
+						id: "vinery:chenet_wine"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: 5.40d
+			dependencies: [
+				"563D8AD215A54ED6"
+				"057A62FB9CE3ED02"
+			]
+		}
+		{
+			id: "79EBB8937273A5FF"
+			rewards: [
+				{
+					count: 2
+					id: "2788457DF8BB5513"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "183134FE4DF1836D"
+					item: {
+						count: 1
+						id: "vinery:strad_wine"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: 4.50d
+			dependencies: [
+				"7CF844F65C9A71AE"
+				"057A62FB9CE3ED02"
+			]
+		}
+		{
+			id: "2EB70FEFC0559770"
+			rewards: [
+				{
+					count: 3
+					id: "697EEDF41F87AA39"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7AD6E59EC1377DFE"
+					item: {
+						count: 1
+						id: "vinery:jellie_wine"
+					}
+					type: "item"
+				}
+			]
+			x: 7.20d
+			y: 3.60d
+			dependencies: [
+				"5ECB19E7F8825D55"
+				"599A41864FBE5445"
+				"4705903407E74E1A"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "1D1B58545C39FEF1"
+			rewards: [
+				{
+					count: 5
+					id: "7C0CB308B0EEFE4D"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "10F290A636B05C00"
+					type: "checkmark"
+				}
+			]
+			x: 12.60d
+			y: 0.00d
+			dependencies: [
+				"211AAF212C876632"
+				"1B612D5DE77FE0B0"
+				"2EB70FEFC0559770"
+				"77C1FA4885C276D7"
+			]
+			shape: "hexagon"
+			size: 2.0d
+		}
+	]
+}

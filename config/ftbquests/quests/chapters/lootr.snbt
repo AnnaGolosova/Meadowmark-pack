@@ -1,0 +1,169 @@
+{
+	default_quest_shape: "circle"
+	filename: "lootr"
+	group: "334F313D1F70DFF4"
+	icon: {
+		id: "lootr:lootr_chest"
+	}
+	id: "358733BDA64775D0"
+	order_index: 23
+	quests: [
+		{
+			id: "0344B44C62337785"
+			rewards: [
+				{
+					count: 5
+					id: "428762913B34A8DA"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "04A507C41585DF71"
+					type: "checkmark"
+				}
+			]
+			x: 0.00d
+			y: 0.00d
+			shape: "gear"
+			size: 1.5d
+		}
+		{
+			id: "3897F3F86D4F7A90"
+			rewards: [
+				{
+					count: 5
+					id: "1775968B2BC46138"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0C6B3EF6B924B2AB"
+					type: "checkmark"
+				}
+			]
+			x: 1.80d
+			y: -0.90d
+			dependencies: [
+				"0344B44C62337785"
+			]
+		}
+		{
+			id: "600DE24E5277DCDA"
+			rewards: [
+				{
+					count: 1
+					id: "5534BCD26928F315"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "67B67E428DD92798"
+					item: {
+						count: 1
+						id: "minecraft:brush"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: 0.90d
+			dependencies: [
+				"0344B44C62337785"
+			]
+		}
+		{
+			id: "136DEEE7ABADBE53"
+			rewards: [
+				{
+					count: 1
+					id: "6AB5F62324B18E87"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "56CE77CD179884E3"
+					type: "checkmark"
+				}
+			]
+			x: 3.60d
+			y: -0.90d
+			dependencies: [
+				"3897F3F86D4F7A90"
+			]
+		}
+		{
+			id: "5885834F12F2BA58"
+			rewards: [
+				{
+					count: 5
+					id: "38B9E5927CAA7A28"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4A574A0033077DFD"
+					type: "checkmark"
+				}
+			]
+			x: 3.60d
+			y: 0.90d
+			dependencies: [
+				"0344B44C62337785"
+			]
+		}
+		{
+			id: "2A57A1ED19B4899D"
+			rewards: [
+				{
+					count: 2
+					id: "0A97347A95C5FA22"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5B7125837705B828"
+					type: "checkmark"
+				}
+			]
+			x: 5.40d
+			y: 0.00d
+			dependencies: [
+				"136DEEE7ABADBE53"
+				"600DE24E5277DCDA"
+				"5885834F12F2BA58"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}

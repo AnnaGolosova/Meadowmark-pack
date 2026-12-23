@@ -1,7 +1,7 @@
 {
 	default_quest_shape: "circle"
 	filename: "kitchen"
-	group: ""
+	group: "035811E4007D6AC3"
 	icon: {
 		id: "farmersdelight:cooking_pot"
 	}

@@ -1,7 +1,7 @@
 {
 	default_quest_shape: "circle"
 	filename: "animals"
-	group: ""
+	group: "035811E4007D6AC3"
 	icon: {
 		id: "animalhusbandry:brush"
 	}

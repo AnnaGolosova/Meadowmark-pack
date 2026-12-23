@@ -1,0 +1,739 @@
+{
+	default_quest_shape: "circle"
+	filename: "backpacks"
+	group: "334F313D1F70DFF4"
+	icon: {
+		id: "sophisticatedbackpacks:gold_backpack"
+	}
+	id: "03268C7D7239E012"
+	order_index: 21
+	quests: [
+		{
+			id: "1089C9687BB6F1C9"
+			rewards: [
+				{
+					count: 5
+					id: "3EF75392F4DCEC3B"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1586FA42195ED4B1"
+					type: "checkmark"
+				}
+			]
+			x: 0.00d
+			y: 0.00d
+			dependencies: [
+				"3CBEAA09E0AA8A33"
+			]
+			shape: "gear"
+			size: 1.5d
+		}
+		{
+			id: "4AEC18676E55F922"
+			rewards: [
+				{
+					count: 1
+					id: "5BBABB571A0D3294"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "11EF9574FD94EDAB"
+					type: "checkmark"
+				}
+			]
+			x: 0.00d
+			y: 1.80d
+			dependencies: [
+				"1089C9687BB6F1C9"
+			]
+		}
+		{
+			id: "5535F6318E2F0C9B"
+			rewards: [
+				{
+					count: 5
+					id: "60C6FE09BCF1A327"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "353936FCB0ED1C98"
+					type: "checkmark"
+				}
+			]
+			x: 1.80d
+			y: 1.80d
+			dependencies: [
+				"1089C9687BB6F1C9"
+			]
+		}
+		{
+			id: "0DBE30B735673E4E"
+			rewards: [
+				{
+					count: 5
+					id: "494919AA28A79222"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5E3DEA7503D80DB8"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:upgrade_base"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: 0.00d
+			dependencies: [
+				"1089C9687BB6F1C9"
+			]
+		}
+		{
+			id: "089E501409BEE28F"
+			rewards: [
+				{
+					count: 1
+					id: "353DC88F557B615E"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "718A0A4BA5A9B02C"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:copper_backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 1.80d
+			y: -2.40d
+			dependencies: [
+				"1089C9687BB6F1C9"
+			]
+		}
+		{
+			id: "68C59C11094F0FBF"
+			rewards: [
+				{
+					count: 1
+					id: "3C71F74C84388B85"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "47ED7851003F889D"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:gold_backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: -2.40d
+			dependencies: [
+				"136C2D86225877D6"
+			]
+		}
+		{
+			id: "664698E2862F09C9"
+			rewards: [
+				{
+					count: 2
+					id: "5B8C97981C90B04E"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6B4C1F5794E64F4F"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:diamond_backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: -2.40d
+			dependencies: [
+				"68C59C11094F0FBF"
+			]
+		}
+		{
+			id: "17041A9EFEC3CC17"
+			rewards: [
+				{
+					count: 5
+					id: "28DC6C831A517ACC"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5E62B48082D850C8"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:netherite_backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 7.20d
+			y: -2.40d
+			dependencies: [
+				"664698E2862F09C9"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "6019F7B27488866C"
+			rewards: [
+				{
+					count: 1
+					id: "58AE21B30B4112A1"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "497192CEE4342BC0"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:magnet_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: -0.90d
+			dependencies: [
+				"0DBE30B735673E4E"
+				"55C0F445EEDB6D50"
+			]
+		}
+		{
+			id: "4F72A172D67107D3"
+			rewards: [
+				{
+					count: 1
+					id: "463D2DC56710BD1C"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7AAC3564CB992104"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:void_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: -0.90d
+			dependencies: [
+				"6019F7B27488866C"
+			]
+		}
+		{
+			id: "518AFC7725C2416E"
+			rewards: [
+				{
+					count: 1
+					id: "1A211F3582704468"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "120BB6E5AFD97E11"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:compacting_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 7.20d
+			y: -0.90d
+			dependencies: [
+				"4F72A172D67107D3"
+			]
+		}
+		{
+			id: "2974BD84CF983F57"
+			rewards: [
+				{
+					count: 1
+					id: "06F7B1934CA04C7F"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "56DD95EFDB712382"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:stack_upgrade_tier_1"
+					}
+					type: "item"
+				}
+			]
+			x: 9.00d
+			y: -0.90d
+			dependencies: [
+				"518AFC7725C2416E"
+			]
+		}
+		{
+			id: "11327AEF21106EFD"
+			rewards: [
+				{
+					count: 1
+					id: "17273BF0564EA7E7"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "792AA1DB1622CAF7"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:feeding_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: 0.00d
+			dependencies: [
+				"0DBE30B735673E4E"
+			]
+		}
+		{
+			id: "620910238790F31E"
+			rewards: [
+				{
+					count: 1
+					id: "6C001E3EB953A576"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "13D1C1177F5BBA45"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:refill_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: 0.00d
+			dependencies: [
+				"11327AEF21106EFD"
+			]
+		}
+		{
+			id: "07AA66AC8DE431C7"
+			rewards: [
+				{
+					count: 1
+					id: "53652DF7B27F8BBB"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "69F9C0F85512D1C5"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:tool_swapper_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 7.20d
+			y: 0.00d
+			dependencies: [
+				"620910238790F31E"
+			]
+		}
+		{
+			id: "547EE688902BEB80"
+			rewards: [
+				{
+					count: 2
+					id: "4FBF17701E9C776E"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "316D891466413F9D"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:inception_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 9.00d
+			y: 0.00d
+			dependencies: [
+				"2974BD84CF983F57"
+				"07AA66AC8DE431C7"
+			]
+		}
+		{
+			id: "383C99D65A859044"
+			rewards: [
+				{
+					count: 5
+					id: "4D483EA65B0AFCDE"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6BD4168F3EEF2895"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:everlasting_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 10.80d
+			y: -1.50d
+			dependencies: [
+				"17041A9EFEC3CC17"
+				"547EE688902BEB80"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "220E94887FF2E449"
+			rewards: [
+				{
+					count: 1
+					id: "64104CEEEE18560E"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2B176FBDFC3A6F5A"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:deposit_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "007E1A441BDE35B9"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:restock_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: 0.90d
+			dependencies: [
+				"0DBE30B735673E4E"
+			]
+		}
+		{
+			id: "5D31976E02593749"
+			rewards: [
+				{
+					count: 1
+					id: "22CC0BD3F5CF6264"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "40B51E1947F4203B"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:filter_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: 0.90d
+			dependencies: [
+				"220E94887FF2E449"
+			]
+		}
+		{
+			id: "446625AAB5719C35"
+			rewards: [
+				{
+					count: 1
+					id: "07413707A759D081"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2E076C336EC07694"
+					type: "checkmark"
+				}
+			]
+			x: 7.20d
+			y: 0.90d
+			dependencies: [
+				"5D31976E02593749"
+				"229B511140DD6691"
+			]
+		}
+		{
+			id: "4D1F25D0CB7B732E"
+			rewards: [
+				{
+					count: 1
+					id: "6D117F716B755FF9"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "15D62B60339503F1"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:crafting_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: 1.80d
+			dependencies: [
+				"220E94887FF2E449"
+			]
+		}
+		{
+			id: "39D6423929845D61"
+			rewards: [
+				{
+					count: 1
+					id: "4FCF0A9872DDF2B0"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "616A1DD3BD8E3ED8"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:smelting_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: 1.80d
+			dependencies: [
+				"4D1F25D0CB7B732E"
+			]
+		}
+		{
+			id: "62354C10EE041073"
+			rewards: [
+				{
+					count: 2
+					id: "79D30110904164DC"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "11E8909B76CCAFE6"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:tank_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 7.20d
+			y: 1.80d
+			dependencies: [
+				"39D6423929845D61"
+			]
+		}
+		{
+			id: "4B47E766B7ACD454"
+			rewards: [
+				{
+					count: 1
+					id: "4D38CF0614E70D24"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "506362419AA19B73"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:jukebox_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: 2.70d
+			dependencies: [
+				"4D1F25D0CB7B732E"
+			]
+		}
+		{
+			id: "1600E80D7541D94D"
+			rewards: [
+				{
+					count: 2
+					id: "6B0136FEF504737F"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "417B63AE6DE2366F"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:mob_catcher_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: 2.70d
+			dependencies: [
+				"4B47E766B7ACD454"
+			]
+		}
+	]
+}

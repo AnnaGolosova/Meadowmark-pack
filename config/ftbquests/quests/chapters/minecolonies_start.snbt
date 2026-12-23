@@ -1,0 +1,699 @@
+{
+	default_quest_shape: "circle"
+	filename: "minecolonies_start"
+	group: "7433FACB0C436F3E"
+	icon: {
+		id: "minecolonies:blockhutcitizen"
+	}
+	id: "4D68257BE3E64FEC"
+	order_index: 17
+	quests: [
+		{
+			id: "7F9E48769DC955D7"
+			rewards: [
+				{
+					count: 10
+					id: "3341CF5BB2710006"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "750A48088D6E9627"
+					type: "checkmark"
+				}
+			]
+			x: 0.00d
+			y: 0.00d
+			dependencies: [
+				"0D99ABD5E58EBD22"
+			]
+			shape: "gear"
+			icon: {
+				id: "minecolonies:blockhuttownhall"
+			}
+			size: 1.5d
+		}
+		{
+			id: "55B77B88CA1F2C6F"
+			rewards: [
+				{
+					count: 5
+					id: "48C5D8B1608EDA4D"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "79A45C98BBA36912"
+					type: "checkmark"
+				}
+			]
+			x: 1.80d
+			y: -1.50d
+			dependencies: [
+				"7F9E48769DC955D7"
+			]
+			icon: {
+				id: "structurize:sceptergold"
+			}
+		}
+		{
+			id: "4C4367D1C6D07CB1"
+			rewards: [
+				{
+					count: 5
+					id: "2CADF083BF7DA7B4"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "52C4196BBAEC083D"
+					type: "checkmark"
+				}
+			]
+			x: 1.80d
+			y: 1.50d
+			dependencies: [
+				"7F9E48769DC955D7"
+			]
+			icon: {
+				id: "minecolonies:colony_banner"
+			}
+		}
+		{
+			id: "020981E0D29885A9"
+			rewards: [
+				{
+					count: 1
+					id: "05559776FE02922F"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4D0CC83EEC57E0BE"
+					type: "checkmark"
+				}
+			]
+			x: 3.60d
+			y: -3.00d
+			dependencies: [
+				"55B77B88CA1F2C6F"
+				"538C863C36A22199"
+			]
+			icon: {
+				id: "minecolonies:blockhutbuilder"
+			}
+		}
+		{
+			id: "0B41D5105C1A6E8D"
+			rewards: [
+				{
+					count: 5
+					id: "3B8EE1988A689D52"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "37EFFB246449455A"
+					type: "checkmark"
+				}
+			]
+			x: 3.60d
+			y: 0.00d
+			dependencies: [
+				"7F9E48769DC955D7"
+			]
+			icon: {
+				id: "minecraft:bread"
+			}
+		}
+		{
+			id: "5C229C85ACA7CC08"
+			rewards: [
+				{
+					count: 1
+					id: "48A21589369BCBA4"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "50875958855093CC"
+					item: {
+						count: 1
+						id: "colonyautopilot:zone_marker"
+					}
+					type: "item"
+				}
+			]
+			x: 3.60d
+			y: 3.00d
+			dependencies: [
+				"4C4367D1C6D07CB1"
+			]
+		}
+		{
+			id: "2C2B0860782F57D4"
+			rewards: [
+				{
+					count: 1
+					id: "5AA6EDAEFA6A4A49"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4FFE979EE04DB084"
+					item: {
+						count: 1
+						id: "minecolonies:resourcescroll"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: -4.50d
+			dependencies: [
+				"020981E0D29885A9"
+			]
+		}
+		{
+			id: "6D5BAF3C117E8572"
+			rewards: [
+				{
+					count: 1
+					id: "711E3D4BCF16B14F"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "009E0D7E0EF43B55"
+					item: {
+						count: 1
+						id: "minecolonies:build_goggles"
+					}
+					type: "item"
+				}
+			]
+			x: 5.40d
+			y: -3.00d
+			dependencies: [
+				"020981E0D29885A9"
+			]
+		}
+		{
+			id: "712CD9173D944343"
+			rewards: [
+				{
+					count: 1
+					id: "0BB0EE5A23194E02"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "016007A36E6FEC6F"
+					type: "checkmark"
+				}
+			]
+			x: 5.40d
+			y: -1.50d
+			dependencies: [
+				"0B41D5105C1A6E8D"
+				"6AD292256C16F1C0"
+			]
+			icon: {
+				id: "minecolonies:blockhutfield"
+			}
+		}
+		{
+			id: "55637652EEE293AA"
+			rewards: [
+				{
+					count: 1
+					id: "5C8B046E11509B1B"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1422C4234CF7730E"
+					type: "checkmark"
+				}
+			]
+			x: 5.40d
+			y: 0.00d
+			dependencies: [
+				"0B41D5105C1A6E8D"
+			]
+			icon: {
+				id: "minecolonies:blockhutfisherman"
+			}
+		}
+		{
+			id: "483596F8A310FA86"
+			rewards: [
+				{
+					count: 1
+					id: "7F9D85CEA83F1612"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "48952C4A5E41CA55"
+					type: "checkmark"
+				}
+			]
+			x: 5.40d
+			y: 1.50d
+			dependencies: [
+				"4C4367D1C6D07CB1"
+			]
+			icon: {
+				id: "minecolonies:blockhutcitizen"
+			}
+		}
+		{
+			id: "296022AC3455E7BE"
+			rewards: [
+				{
+					count: 10
+					id: "6779C0CF2997B686"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "10CC00272E06935D"
+					type: "checkmark"
+				}
+			]
+			x: 5.40d
+			y: 3.00d
+			dependencies: [
+				"5C229C85ACA7CC08"
+			]
+			icon: {
+				id: "minecolonies:clipboard"
+			}
+		}
+		{
+			id: "67287E8EAE8AD1F5"
+			rewards: [
+				{
+					count: 2
+					id: "61E933BAB041E1E2"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "38295AB155776DB1"
+					item: {
+						count: 1
+						id: "minecolonies:assistanthammer_gold"
+					}
+					type: "item"
+				}
+			]
+			x: 7.20d
+			y: -4.50d
+			dependencies: [
+				"2C2B0860782F57D4"
+			]
+		}
+		{
+			id: "539C319BFC0959BF"
+			rewards: [
+				{
+					count: 1
+					id: "7DC85C42F1AFF9A9"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "411FCB0169029A99"
+					type: "checkmark"
+				}
+			]
+			x: 7.20d
+			y: -3.00d
+			dependencies: [
+				"6D5BAF3C117E8572"
+			]
+			icon: {
+				id: "minecraft:torch"
+			}
+		}
+		{
+			id: "15F442A64602F933"
+			rewards: [
+				{
+					count: 1
+					id: "64C22F184A3A5A52"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5CA02B7180458ABE"
+					type: "checkmark"
+				}
+			]
+			x: 7.20d
+			y: -1.50d
+			dependencies: [
+				"712CD9173D944343"
+			]
+			icon: {
+				id: "minecolonies:blockhutcowboy"
+			}
+		}
+		{
+			id: "4E570B23CDCF48B2"
+			rewards: [
+				{
+					count: 1
+					id: "6125933649DCF729"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6BC21B2745364693"
+					type: "checkmark"
+				}
+			]
+			x: 7.20d
+			y: 0.00d
+			dependencies: [
+				"020981E0D29885A9"
+			]
+			icon: {
+				id: "minecolonies:blockhutlumberjack"
+			}
+		}
+		{
+			id: "2B324F7458B3D3F8"
+			rewards: [
+				{
+					count: 1
+					id: "0AA9B0612D3A8BB9"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2C123D727C72B052"
+					type: "checkmark"
+				}
+			]
+			x: 7.20d
+			y: 1.50d
+			dependencies: [
+				"020981E0D29885A9"
+			]
+			icon: {
+				id: "minecolonies:blockhutminer"
+			}
+		}
+		{
+			id: "7C5CEA32779988CB"
+			rewards: [
+				{
+					count: 5
+					id: "378766A8252B0532"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "09E896E2CA4B7518"
+					type: "checkmark"
+				}
+			]
+			x: 7.20d
+			y: 3.00d
+			dependencies: [
+				"296022AC3455E7BE"
+			]
+			icon: {
+				id: "minecolonies:blockhuttownhall"
+			}
+		}
+		{
+			id: "2812CA025EA74CE0"
+			rewards: [
+				{
+					count: 1
+					id: "379A70CD50E0339D"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7E5BFC30C7C902C5"
+					item: {
+						count: 1
+						id: "farmersdelight:iron_knife"
+					}
+					type: "item"
+				}
+			]
+			x: 9.00d
+			y: -1.50d
+			dependencies: [
+				"15F442A64602F933"
+			]
+		}
+		{
+			id: "3A91234619ED433C"
+			rewards: [
+				{
+					count: 1
+					id: "1C55516CD7B9F086"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "29AF9B7C77021420"
+					item: {
+						count: 1
+						id: "minecolonies:blockstash"
+					}
+					type: "item"
+				}
+			]
+			x: 9.00d
+			y: 3.00d
+			dependencies: [
+				"296022AC3455E7BE"
+				"39085B6C4CFB2451"
+			]
+		}
+		{
+			id: "3992D5AC9732941C"
+			rewards: [
+				{
+					count: 1
+					id: "515DC70E7E06CBB0"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7BAA428C58FA4BFA"
+					type: "checkmark"
+				}
+			]
+			x: 9.00d
+			y: 0.90d
+			dependencies: [
+				"483596F8A310FA86"
+				"15284B1A3F28A65C"
+			]
+			icon: {
+				id: "minecolonies:blockhuttavern"
+			}
+		}
+		{
+			id: "0E8AE67EC62685B1"
+			rewards: [
+				{
+					count: 1
+					id: "3AC0EBEBE382C915"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "07BF1B99983EBF41"
+					type: "checkmark"
+				}
+			]
+			x: 10.80d
+			y: -1.50d
+			dependencies: [
+				"2812CA025EA74CE0"
+			]
+			icon: {
+				id: "minecolonies:blockhutshepherd"
+			}
+		}
+		{
+			id: "4BE849FB47B749CB"
+			rewards: [
+				{
+					count: 2
+					id: "7436E43A2F7EF6DF"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7655CA3471B576C5"
+					type: "checkmark"
+				}
+			]
+			x: 10.80d
+			y: 0.90d
+			dependencies: [
+				"3992D5AC9732941C"
+			]
+			icon: {
+				id: "minecolonies:blockhutschool"
+			}
+		}
+		{
+			id: "19F05495916E8E5A"
+			rewards: [
+				{
+					count: 5
+					id: "19BB4C9AFF20ADF9"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6EDE97D1F353C3D7"
+					type: "checkmark"
+				}
+			]
+			x: 12.60d
+			y: 0.00d
+			dependencies: [
+				"4BE849FB47B749CB"
+				"0E8AE67EC62685B1"
+			]
+			shape: "hexagon"
+			icon: {
+				id: "minecraft:bell"
+			}
+			size: 1.5d
+		}
+	]
+}

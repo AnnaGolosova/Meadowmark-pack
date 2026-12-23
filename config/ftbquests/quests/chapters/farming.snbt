@@ -1,12 +1,12 @@
 {
 	default_quest_shape: "circle"
 	filename: "farming"
-	group: ""
+	group: "035811E4007D6AC3"
 	icon: {
 		id: "minecraft:wheat"
 	}
 	id: "496529E4CB5DA7AF"
-	order_index: 1
+	order_index: 2
 	quests: [
 		{
 			id: "0AF7D0F02179EA56"

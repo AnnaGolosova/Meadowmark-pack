@@ -1,12 +1,12 @@
 {
 	default_quest_shape: "circle"
 	filename: "colonies"
-	group: ""
+	group: "7433FACB0C436F3E"
 	icon: {
 		id: "minecolonies:blockhuttownhall"
 	}
 	id: "3C5553994C705868"
-	order_index: 8
+	order_index: 16
 	quests: [
 		{
 			id: "7EA459396922A192"
