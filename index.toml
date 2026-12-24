@@ -10,7 +10,7 @@ hash = "0edbdf3e5d9ccff08bb243363e68d3f72b4968258c9d9dfaf89f55c7ef8b7cc4"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "1af44775ae75d60c774e862eed45be8e928a3ec17aba9897e75f79a0aa0841bb"
+hash = "3602c17c4d563e3f456a602006ecb0ae341c13a20a160427b383f034df57e9f9"
 
 [[files]]
 file = "config/coldsweat/client.toml"
@@ -186,7 +186,7 @@ hash = "aa20925498a12a858bcbbe7e887d8cabe85392a910a5c4567652a99de9da6c93"
 
 [[files]]
 file = "config/lightmanscurrency-common.txt"
-hash = "2e11192b7d0dab6616612f7dc449ce503ab231b570eb24de226b76e15ffec530"
+hash = "25a6e4f6033622e2ed561ecf415d03a1f7df00dd5fbfcedbee5fabbb9a34fa1c"
 
 [[files]]
 file = "config/mca.json"
@@ -194,7 +194,7 @@ hash = "39c9f1d4e912bec52126513b1b1fc070b10a4c081eb716fa6e71cd8b82935a39"
 
 [[files]]
 file = "config/meadowmark_core-common.toml"
-hash = "df73f6b00ae8d66a2bc66e63fe4b6e70105436e0f03f082b9cedf277c7542226"
+hash = "51f50f273fd95cc3a69b5aef0661122427a5d57b7bb950bd4745273eab8a1452"
 
 [[files]]
 file = "config/minecolonies-server.toml"
@@ -1030,8 +1030,8 @@ hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
 metafile = true
 
 [[files]]
-file = "mods/meadowmark_core-0.20.0.jar"
-hash = "15150debbfd7dd251d39d2ae961a82c62c44281bfad1b9a11095e5ca31f163fc"
+file = "mods/meadowmark_core-0.21.0.jar"
+hash = "df35ccdb98be0d50da0f91a40b6e50e37844f6c4ae2a0d8f9caa066cb212f577"
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"

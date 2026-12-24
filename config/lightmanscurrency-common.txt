@@ -212,22 +212,22 @@ debugLevel=0
 		[loot.entities.lists]
 			#List of Entities that will drop loot from the "lightmanscurrency:loot_addons/entity/tier1" loot table.
 			#Requires a player kill to trigger coin drops.
-			T1=["minecraft:slime","minecraft:silverfish","alexsmobs:cosmic_cod","alexsmobs:fly","alexsmobs:raccoon","alexsmobs:stradpole"]
+			T1=["minecraft:slime","minecraft:magma_cube","minecraft:silverfish","minecraft:endermite","naturalist:rat","naturalist:snake","naturalist:desert_scorpion","naturalist:jungle_scorpion","naturalist:piranha","naturalist:vulture","naturalist:deer","naturalist:zebra","naturalist:ostrich","naturalist:giraffe"]
 			#List of Entities that will drop loot from the "lightmanscurrency:loot_addons/entity/tier2" loot table.
 			#Requires a player kill to trigger coin drops.
-			T2=["minecraft:zombie","minecraft:skeleton","minecraft:creeper","minecraft:spider","minecraft:cave_spider","minecraft:husk","minecraft:stray","minecraft:zombie_villager","minecraft:drowned","alexsmobs:bone_serpent","alexsmobs:anaconda","alexsmobs:froststalker","alexsmobs:rattlesnake","alexsmobs:rockey_roller","alexsmobs:skreecher","alexsmobs:soul_vulture","alexsmobs:tarantula_hawk"]
+			T2=["minecraft:zombie","minecraft:skeleton","minecraft:creeper","minecraft:spider","minecraft:cave_spider","minecraft:husk","minecraft:stray","minecraft:bogged","minecraft:zombie_villager","minecraft:drowned","mca:female_zombie_villager","mca:male_zombie_villager","minecolonies:barbarian","minecolonies:archerbarbarian","minecolonies:pirate","minecolonies:archerpirate","minecolonies:drownedpirate","minecolonies:drownedarcherpirate","minecolonies:mummy","minecolonies:archermummy","minecolonies:amazon","minecolonies:amazonspearman","minecolonies:shieldmaiden","minecolonies:norsemenarcher","minecolonies:campbarbarian","minecolonies:camparcherbarbarian","minecolonies:camppirate","minecolonies:camparcherpirate","minecolonies:campdrownedpirate","minecolonies:campdrownedarcherpirate","minecolonies:campmummy","minecolonies:camparchermummy","minecolonies:campamazon","minecolonies:campamazonspearman","minecolonies:campshieldmaiden","minecolonies:campnorsemenarcher","naturalist:boar","naturalist:alligator","naturalist:komodo_dragon","naturalist:black_bear","naturalist:elephant"]
 			#List of Entities that will drop loot from the "lightmanscurrency:loot_addons/entity/tier3" loot table.
 			#Requires a player kill to trigger coin drops.
-			T3=["minecraft:guardian","minecraft:elder_guardian","minecraft:phantom","minecraft:blaze","minecraft:ghast","minecraft:hoglin","minecraft:piglin_brute","minecraft:piglin","minecraft:zombified_piglin","alexsmobs:crimson_mosquito","alexsmobs:dropbear","alexsmobs:guster","alexsmobs:skelewag","alexsmobs:tusklin"]
+			T3=["minecraft:guardian","minecraft:elder_guardian","minecraft:phantom","minecraft:blaze","minecraft:breeze","minecraft:ghast","minecraft:hoglin","minecraft:zoglin","minecraft:piglin_brute","minecraft:piglin","minecraft:zombified_piglin","mca:ancient_cultist","artifacts:mimic","brewery:beer_elemental","minecolonies:chiefbarbarian","minecolonies:chiefpirate","minecolonies:drownedchiefpirate","minecolonies:pharao","minecolonies:amazonchief","minecolonies:norsemenchief","minecolonies:campchiefbarbarian","minecolonies:campchiefpirate","minecolonies:campdrownedchiefpirate","minecolonies:camppharao","minecolonies:campamazonchief","minecolonies:campnorsemenchief","naturalist:bear","naturalist:lion","naturalist:tiger","naturalist:great_white_shark","naturalist:hippo","naturalist:rhino","naturalist:mammoth"]
 			#List of Entities that will drop loot from the "lightmanscurrency:loot_addons/entity/tier4" loot table.
 			#Requires a player kill to trigger coin drops.
-			T4=["minecraft:enderman","minecraft:shulker","#minecraft:raiders","alexsmobs:enderiophage","alexsmobs:farseer","alexsmobs:murmur","alexsmobs:straddler"]
+			T4=["minecraft:enderman","minecraft:shulker","#minecraft:raiders","supplementaries:plunderer"]
 			#List of Entities that will drop loot from the "lightmanscurrency:loot_addons/entity/tier5" loot table.
 			#Requires a player kill to trigger coin drops.
 			T5=["minecraft:wither_skeleton"]
 			#List of Entities that will drop loot from the "lightmanscurrency:loot_addons/entity/tier6" loot table.
 			#Requires a player kill to trigger coin drops.
-			T6=["alexsmobs:mimicube"]
+			T6=[]
 			#List of Entities that will drop loot from the "lightmanscurrency:loot_addons/boss/tier1" loot table.
 			#Does NOT require a player kill to trigger coin drops.
 			BossT1=[]
@@ -239,13 +239,13 @@ debugLevel=0
 			BossT3=[]
 			#List of Entities that will drop loot from the "lightmanscurrency:loot_addons/boss/tier4" loot table.
 			#Does NOT require a player kill to trigger coin drops.
-			BossT4=["minecraft:warden"]
+			BossT4=["minecraft:warden","mca:grim_reaper"]
 			#List of Entities that will drop loot from the "lightmanscurrency:loot_addons/boss/tier5" loot table.
 			#Does NOT require a player kill to trigger coin drops.
 			BossT5=["minecraft:ender_dragon"]
 			#List of Entities that will drop loot from the "lightmanscurrency:loot_addons/boss/tier6" loot table.
 			#Does NOT require a player kill to trigger coin drops.
-			BossT6=["minecraft:wither","alexsmobs:void_worm"]
+			BossT6=["minecraft:wither"]
 	#Chest Loot Settings
 	[loot.chests]
 		#Whether coins can spawn in chests.
