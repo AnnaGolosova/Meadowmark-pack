@@ -3,8 +3,8 @@
 // zombies from killing a player inside the server claim (checked on the test server), so this script does it:
 // inside the zone hostile mobs do not spawn, explosions break no blocks, and players take no damage of the types mobs, players, projectiles and
 // explosions deal (matched by damage type, see below). Not covered: lingering effects such as poison or wither, crop
-// trample, explosion damage to item frames and paintings. Fire spread is off world-wide (doFireTick=false, set by
-// Colony Autopilot); the claim itself does not stop it.
+// trample, explosion damage to item frames and paintings. Fire does not spread here: the core's FireGuard keeps it out of
+// every Open Parties and Claims claim (the claim itself does not stop it), colonies and villages.
 // The zone must match the server claim by hand: chunks (36, -33) to (73, 3) in the overworld
 // (docs/04-test-pack.md, section 9 item 17, has the oclaims command).
 const SAFE_ZONE = { dimension: 'minecraft:overworld', minX: 576, maxX: 1183, minZ: -528, maxZ: 63 }

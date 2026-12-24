@@ -10,7 +10,7 @@ hash = "0edbdf3e5d9ccff08bb243363e68d3f72b4968258c9d9dfaf89f55c7ef8b7cc4"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "3602c17c4d563e3f456a602006ecb0ae341c13a20a160427b383f034df57e9f9"
+hash = "5d7a747e2d499bf4a9bd4a0de72696d779e37f81f69e22868985179a45900cb3"
 
 [[files]]
 file = "config/coldsweat/client.toml"
@@ -23,6 +23,10 @@ hash = "c2fb444f5a3f866b5b05d31e486711646d036d28728b92e834227f49fe9e0476"
 [[files]]
 file = "config/coldsweat/world.toml"
 hash = "cf358b2b159a491e55db1e02b55aad8cde63c48b1969733eec029db8cc894aef"
+
+[[files]]
+file = "config/colonyautopilot-server.toml"
+hash = "28051206d6d400b4ab4c8b9aafcbaa30e1553f70d54e29186c9b4964f51abffe"
 
 [[files]]
 file = "config/customwindowtitle-client.toml"
@@ -194,7 +198,7 @@ hash = "39c9f1d4e912bec52126513b1b1fc070b10a4c081eb716fa6e71cd8b82935a39"
 
 [[files]]
 file = "config/meadowmark_core-common.toml"
-hash = "51f50f273fd95cc3a69b5aef0661122427a5d57b7bb950bd4745273eab8a1452"
+hash = "72be0effed4da318df8fa60ff88a893a6da6c15c5519e09bf4aaafd44204e0b6"
 
 [[files]]
 file = "config/minecolonies-server.toml"
@@ -523,7 +527,7 @@ hash = "d54dc609a58e70bf60e8fde66ef043cbd5baf3bca7976fe7e4b0d0923371f5fb"
 
 [[files]]
 file = "kubejs/server_scripts/meadowmark_spawn_safety.js"
-hash = "2bc25c551993b3cb741064d85bd1af82a13f7cfb5fa4f7c0a6cecdede3b2c214"
+hash = "35fb8c64bcbb4dac204ab01d7ee61c5edf80c9e3de944d78ea4aca1e63355ec7"
 
 [[files]]
 file = "kubejs/server_scripts/meadowmark_troughs.js"
@@ -1031,7 +1035,7 @@ metafile = true
 
 [[files]]
 file = "mods/meadowmark_core-0.21.0.jar"
-hash = "df35ccdb98be0d50da0f91a40b6e50e37844f6c4ae2a0d8f9caa066cb212f577"
+hash = "9fd41e098d95ed005a23c12327e73ce911a0ca0b8cadfa8bf7e489d9a8fb5335"
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
