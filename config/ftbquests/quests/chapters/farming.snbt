@@ -6,7 +6,7 @@
 		id: "minecraft:wheat"
 	}
 	id: "496529E4CB5DA7AF"
-	order_index: 2
+	order_index: 4
 	quests: [
 		{
 			id: "0AF7D0F02179EA56"
@@ -387,6 +387,31 @@
 			y: 0.90d
 			dependencies: [
 				"08949FD01A31C166"
+			]
+		}
+		{
+			id: "6ACB5C108FCF2BA6"
+			rewards: [
+				{
+					count: 1
+					id: "50A3829006661C07"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "33A018383181C491"
+					type: "checkmark"
+				}
+			]
+			x: 5.40d
+			y: 1.80d
+			dependencies: [
+				"11A9BEBA2748E665"
 			]
 		}
 		{

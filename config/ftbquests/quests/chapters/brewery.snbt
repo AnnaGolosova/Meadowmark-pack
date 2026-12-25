@@ -6,7 +6,7 @@
 		id: "brewery:beer_mug"
 	}
 	id: "7DFC895A992D6B20"
-	order_index: 9
+	order_index: 11
 	quests: [
 		{
 			id: "6BBFE1AC27314D6D"

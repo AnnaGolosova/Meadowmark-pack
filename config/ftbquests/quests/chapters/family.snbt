@@ -1,0 +1,340 @@
+{
+	default_quest_shape: "circle"
+	filename: "family"
+	group: "7433FACB0C436F3E"
+	icon: {
+		id: "mca:wedding_ring"
+	}
+	id: "433F059B0CA7725F"
+	order_index: 18
+	quests: [
+		{
+			id: "7CFA23F0E81C346F"
+			rewards: [
+				{
+					count: 5
+					id: "59DF8382679F278E"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4832615FC9E49A7E"
+					type: "checkmark"
+				}
+			]
+			x: 0.00d
+			y: 0.00d
+			dependencies: [
+				"7B9291D97690D947"
+			]
+			shape: "gear"
+			size: 1.5d
+		}
+		{
+			id: "66A04886D4737FEA"
+			rewards: [
+				{
+					count: 1
+					id: "01B977098CC9EC0E"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "59CFB3699A5FFD24"
+					item: {
+						count: 1
+						id: "mca:engagement_ring"
+					}
+					type: "item"
+				}
+			]
+			x: 1.50d
+			y: -0.90d
+			dependencies: [
+				"7CFA23F0E81C346F"
+			]
+		}
+		{
+			id: "355706E86DD22C0E"
+			rewards: [
+				{
+					count: 2
+					id: "0138936AF7ED241B"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3C100E8E45557F2F"
+					item: {
+						count: 1
+						id: "mca:wedding_ring"
+					}
+					type: "item"
+				}
+			]
+			x: 3.00d
+			y: -0.90d
+			dependencies: [
+				"66A04886D4737FEA"
+			]
+		}
+		{
+			id: "272D9E9F0D4EFEB5"
+			rewards: [
+				{
+					count: 1
+					id: "060850A283B6514A"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "53CFC3A5DB7C4148"
+					item: {
+						count: 1
+						id: "mca:whistle"
+					}
+					type: "item"
+				}
+			]
+			x: 4.50d
+			y: -1.80d
+			dependencies: [
+				"355706E86DD22C0E"
+			]
+		}
+		{
+			id: "3D8784431DB148AA"
+			rewards: [
+				{
+					count: 1
+					id: "7042B5E0743DF610"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "52A2260BE7F67976"
+					type: "checkmark"
+				}
+			]
+			x: 4.50d
+			y: -0.90d
+			dependencies: [
+				"355706E86DD22C0E"
+			]
+		}
+		{
+			id: "031FD15EB92E8EF5"
+			rewards: [
+				{
+					count: 1
+					id: "4C3901905BC3B147"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "34233AA530E9DA9A"
+					type: "checkmark"
+				}
+			]
+			x: 6.00d
+			y: -0.90d
+			dependencies: [
+				"3D8784431DB148AA"
+			]
+		}
+		{
+			id: "682C15F5DABBD639"
+			rewards: [
+				{
+					count: 1
+					id: "2B153EF17EFA27B4"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "572CE7DA67207505"
+					item: {
+						count: 1
+						id: "mca:matchmakers_ring"
+					}
+					type: "item"
+				}
+			]
+			x: 1.50d
+			y: 0.90d
+			dependencies: [
+				"7CFA23F0E81C346F"
+			]
+		}
+		{
+			id: "0C35025222725708"
+			rewards: [
+				{
+					count: 1
+					id: "1BA4DE3FB7013387"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "502564FF184C50B8"
+					item: {
+						count: 1
+						id: "mca:villager_tracker"
+					}
+					type: "item"
+				}
+			]
+			x: 3.00d
+			y: 0.90d
+			dependencies: [
+				"682C15F5DABBD639"
+			]
+		}
+		{
+			id: "58308B159EE5C209"
+			rewards: [
+				{
+					count: 5
+					id: "568F7F3B7E95C279"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "347AEFF454C259D4"
+					type: "checkmark"
+				}
+			]
+			x: 1.50d
+			y: 2.10d
+			dependencies: [
+				"7CFA23F0E81C346F"
+			]
+		}
+		{
+			id: "793B347B37AF1F8A"
+			rewards: [
+				{
+					count: 5
+					id: "0FC4D63B682DBE0D"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "47C2EA8C5876FA54"
+					type: "checkmark"
+				}
+			]
+			x: 3.00d
+			y: 2.10d
+			dependencies: [
+				"58308B159EE5C209"
+			]
+		}
+		{
+			id: "7D3A67AEFDC8A031"
+			rewards: [
+				{
+					count: 2
+					id: "4160148A0D25A5E6"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "61DFB47B923AF0A7"
+					type: "checkmark"
+				}
+			]
+			x: 4.50d
+			y: 2.10d
+			dependencies: [
+				"793B347B37AF1F8A"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "44674533FF17594C"
+			rewards: [
+				{
+					count: 2
+					id: "5E473C0EBCAF6088"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "07F0D389258F0A5B"
+					item: {
+						count: 1
+						id: "mca:staff_of_life"
+					}
+					type: "item"
+				}
+			]
+			x: 6.00d
+			y: 2.10d
+			dependencies: [
+				"7D3A67AEFDC8A031"
+			]
+		}
+	]
+}

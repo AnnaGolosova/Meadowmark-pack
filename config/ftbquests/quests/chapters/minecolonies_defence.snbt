@@ -6,7 +6,7 @@
 		id: "minecolonies:blockhutguardtower"
 	}
 	id: "00C28584649A5BC9"
-	order_index: 19
+	order_index: 22
 	quests: [
 		{
 			id: "17A7DBAE39F70CB1"

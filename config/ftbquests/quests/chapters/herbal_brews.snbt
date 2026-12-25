@@ -6,7 +6,7 @@
 		id: "herbalbrews:tea_kettle"
 	}
 	id: "61159E403D6BF1F5"
-	order_index: 8
+	order_index: 10
 	quests: [
 		{
 			id: "6B3C647F1297E54D"

@@ -6,7 +6,7 @@
 		id: "bakery:baker_station"
 	}
 	id: "3849545DBEED4C31"
-	order_index: 7
+	order_index: 9
 	quests: [
 		{
 			id: "53FCEE326F2F7962"

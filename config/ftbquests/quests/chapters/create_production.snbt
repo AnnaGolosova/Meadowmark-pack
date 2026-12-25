@@ -6,7 +6,7 @@
 		id: "create:brass_ingot"
 	}
 	id: "14B3AC48FBE2F228"
-	order_index: 13
+	order_index: 15
 	quests: [
 		{
 			id: "3387B3A5B89FE432"

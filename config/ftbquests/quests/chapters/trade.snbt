@@ -1,0 +1,410 @@
+{
+	default_quest_shape: "circle"
+	filename: "trade"
+	group: "520042A0F9159BC8"
+	icon: {
+		id: "lightmanscurrency:vending_machine"
+	}
+	id: "6F3EB703DCABCB06"
+	order_index: 2
+	quests: [
+		{
+			id: "13908485D080B51F"
+			rewards: [
+				{
+					count: 5
+					id: "05B2574EBE111E06"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "06374D363BE1E961"
+					item: {
+						count: 1
+						id: "lightmanscurrency:trading_core"
+					}
+					type: "item"
+				}
+			]
+			x: 0.00d
+			y: 0.00d
+			dependencies: [
+				"77C1FA4885C276D7"
+			]
+			shape: "gear"
+			size: 1.5d
+		}
+		{
+			id: "0AEFD9B7F019F9C3"
+			rewards: [
+				{
+					count: 1
+					id: "3F12A01509D58E67"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "381ADAE200B345EE"
+					item: {
+						count: 1
+						id: "lightmanscurrency:vending_machine"
+					}
+					type: "item"
+				}
+			]
+			x: 1.50d
+			y: -0.90d
+			dependencies: [
+				"13908485D080B51F"
+			]
+		}
+		{
+			id: "39DFD1C86B331263"
+			rewards: [
+				{
+					count: 1
+					id: "002DAB4D9F42AE25"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0DAED264D2EBDAB9"
+					type: "checkmark"
+				}
+			]
+			x: 3.00d
+			y: -1.80d
+			dependencies: [
+				"0AEFD9B7F019F9C3"
+			]
+		}
+		{
+			id: "686D83855620E70E"
+			rewards: [
+				{
+					count: 1
+					id: "017B90A6B4586F3B"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "61B1BB97D6EE2EC1"
+					item: {
+						count: 1
+						id: "lightmanscurrency:item_capacity_upgrade_1"
+					}
+					type: "item"
+				}
+			]
+			x: 3.00d
+			y: -0.90d
+			dependencies: [
+				"0AEFD9B7F019F9C3"
+			]
+		}
+		{
+			id: "2B1DC6D22EC59FA3"
+			rewards: [
+				{
+					count: 5
+					id: "36F11090F1636C5A"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0EBF63BE0D073B1E"
+					type: "checkmark"
+				}
+			]
+			x: 3.00d
+			y: 0.00d
+			dependencies: [
+				"0AEFD9B7F019F9C3"
+			]
+		}
+		{
+			id: "14CCC70B8392B3FC"
+			rewards: [
+				{
+					count: 1
+					id: "6B81376AACA30D69"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "05EAC2D2394514F3"
+					item: {
+						count: 1
+						id: "lightmanscurrency:cash_register"
+					}
+					type: "item"
+				}
+			]
+			x: 4.50d
+			y: -1.80d
+			dependencies: [
+				"39DFD1C86B331263"
+			]
+		}
+		{
+			id: "1ECF892164A1A934"
+			rewards: [
+				{
+					count: 1
+					id: "2D8963EC013A16CE"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "62F86B8CFCFA6FDB"
+					item: {
+						count: 1
+						id: "lightmanscurrency:terminal"
+					}
+					type: "item"
+				}
+			]
+			x: 4.50d
+			y: 0.00d
+			dependencies: [
+				"2B1DC6D22EC59FA3"
+				"686D83855620E70E"
+			]
+		}
+		{
+			id: "688F68AD6A7F5304"
+			rewards: [
+				{
+					count: 2
+					id: "47A266F3BB9D1132"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "09FE663E50E1B083"
+					item: {
+						count: 1
+						id: "lightmanscurrency:item_trader_server_sml"
+					}
+					type: "item"
+				}
+			]
+			x: 6.00d
+			y: 0.00d
+			dependencies: [
+				"1ECF892164A1A934"
+			]
+		}
+		{
+			id: "09AF52340A0E3EB2"
+			rewards: [
+				{
+					count: 1
+					id: "59B7F61CC0F9C1B3"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2A4D90BADE2AB8AA"
+					item: {
+						count: 1
+						id: "lightmanscurrency:auction_stand_oak"
+					}
+					type: "item"
+				}
+			]
+			x: 6.00d
+			y: 0.90d
+			dependencies: [
+				"1ECF892164A1A934"
+			]
+		}
+		{
+			id: "4A775457C3C7259D"
+			rewards: [
+				{
+					count: 2
+					id: "2423CECBD68084EE"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7BCD11835A37F8E4"
+					item: {
+						count: 1
+						id: "lightmanscurrency:item_trader_interface"
+					}
+					type: "item"
+				}
+			]
+			x: 7.50d
+			y: 0.00d
+			dependencies: [
+				"688F68AD6A7F5304"
+			]
+		}
+		{
+			id: "3625B9C4B1E066C7"
+			rewards: [
+				{
+					count: 1
+					id: "1A991F42630A9C22"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "197CFA27F3354282"
+					item: {
+						count: 1
+						id: "lightmanscurrency:paygate"
+					}
+					type: "item"
+				}
+			]
+			x: 4.50d
+			y: 1.80d
+			dependencies: [
+				"2B1DC6D22EC59FA3"
+			]
+		}
+		{
+			id: "54C9FC39BC7E96E8"
+			rewards: [
+				{
+					count: 5
+					id: "52BBF8E2DD31FBE0"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4771F27EB0618AAF"
+					type: "checkmark"
+				}
+			]
+			x: 6.00d
+			y: -1.80d
+			dependencies: [
+				"14CCC70B8392B3FC"
+			]
+		}
+		{
+			id: "06A0E42D3D7DECBC"
+			rewards: [
+				{
+					count: 5
+					id: "5D3B7DED1AF87E09"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3D11787D396B5C1E"
+					item: {
+						count: 1
+						id: "lightmanscurrency:money_bag"
+					}
+					type: "item"
+				}
+			]
+			x: 7.50d
+			y: -1.80d
+			dependencies: [
+				"54C9FC39BC7E96E8"
+			]
+		}
+		{
+			id: "623CBBEFBB4F5FAF"
+			rewards: [
+				{
+					count: 2
+					id: "5903F49153F4550B"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "682A42743A34E9DD"
+					type: "checkmark"
+				}
+			]
+			x: 9.00d
+			y: 0.00d
+			dependencies: [
+				"4A775457C3C7259D"
+				"09AF52340A0E3EB2"
+				"06A0E42D3D7DECBC"
+				"3625B9C4B1E066C7"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}

@@ -11,7 +11,7 @@
 	#On the server: turn away players whose pack version differs from packVersion below.
 	checkVersion = true
 	#Version of the Meadowmark pack, the same as `version` in pack/pack.toml (CI checks it).
-	packVersion = "0.26.0"
+	packVersion = "0.27.0"
 
 [crops]
 	#С9: crops grow only inside their temperature range, frost can kill them (see CropClimate).
@@ -358,3 +358,25 @@
 	# Default: 2500
 	# Range: 100 ~ 20000
 	roadMaxLength = 2500
+
+[tools]
+	#Scythe, rake and snow shovel (see AreaTools): how many blocks on each side of the clicked block they
+	#work, by material (1 = 3 x 3, 2 = 5 x 5, 3 = 7 x 7, 4 = 9 x 9).
+	# Default: 1
+	# Range: 0 ~ 8
+	radiusWood = 1
+	# Default: 1
+	# Range: 0 ~ 8
+	radiusStone = 1
+	# Default: 2
+	# Range: 0 ~ 8
+	radiusIron = 2
+	# Default: 2
+	# Range: 0 ~ 8
+	radiusGold = 2
+	# Default: 3
+	# Range: 0 ~ 8
+	radiusDiamond = 3
+	# Default: 4
+	# Range: 0 ~ 8
+	radiusNetherite = 4

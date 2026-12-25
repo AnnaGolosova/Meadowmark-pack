@@ -10,7 +10,7 @@ hash = "0edbdf3e5d9ccff08bb243363e68d3f72b4968258c9d9dfaf89f55c7ef8b7cc4"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "5d7a747e2d499bf4a9bd4a0de72696d779e37f81f69e22868985179a45900cb3"
+hash = "58d519fc64607e06680e778d87463272859d787188caaa58fddcebbc6f358091"
 
 [[files]]
 file = "config/coldsweat/client.toml"
@@ -50,23 +50,27 @@ hash = "c45ed8bea838583a7c51a3b674c92ba0eeaa63a86aa91cdb44c9a9215f53dd9d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/animals.snbt"
-hash = "f65cb245fe2017fc44d1f407fd4c45e88b5bc216b6dc25b8b76ce9cfc1bfb071"
+hash = "e1f3010b6009d3e5026617a85449f6a477e45bfacb558c5f41dbe7ab867906c1"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/artifacts.snbt"
+hash = "b2cbdcb10b5212e901f49b079e83edb11d9715cb9d5908c49878bcadb43faad1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/backpacks.snbt"
-hash = "d186f273650d794d895eea8e983d5e3e923290537615badc1a8ae2da87a8a813"
+hash = "8f08b84678952727ebed491172a54126dcf698ecf53742710d20916b4e272596"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bakery.snbt"
-hash = "22e85e36813fe737c2246534e5d973e261b261107a2d69dcd2942602e8106962"
+hash = "3b8292e16085efce1a5ecf92c1618df20c01db5e4c8930ed77966d789bbab1aa"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/brewery.snbt"
-hash = "40a4f6e1da5b70d469891dfc31cf6544751bd3f67029258e99c69aeaa2f985d1"
+hash = "2bc76dbfe2ac8de15ab74bcabe7fed6f436d45c02ef88f995210c847fc4ef7b9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chests.snbt"
-hash = "944349df2cf59389a48806290a71bc636b7976d8430ea5581c37923b7c55f47c"
+hash = "60bf5b0db9b54b88902acb2f01b225e81f48d2ba033314dddbe0b782f4c9e0c4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/coins.snbt"
@@ -74,83 +78,95 @@ hash = "13d7c5be09da422f0fc7e9d2b8c9251d617d27ef34b1cd08de2da76e5f4ed99e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/colonies.snbt"
-hash = "3626e78e8740495791af8a9c39216c6d0e95e2b54f955edfdfb2b4ba5aacc182"
+hash = "0b460e528434139c582c01fa67cf7a063cf8bb4e46b6865d32d52654576dadcb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
-hash = "5a26ab2fa92ba6cf2366d0b235e30ff1ed5dfb77bdf6431475144e5c12c3e13f"
+hash = "d131f523c2c6c250563167236b96e2a1efe1681aa6eee1358457d3c5cbdab2bb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_basics.snbt"
-hash = "8d50b91216e249fc6d829ec6c0c1a20e9b202e15ed8493760637ad8a3d65ee65"
+hash = "4005a39e00184d726b3f52c8644f4698db4ae99926b63d9c508d0dcf004b797c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_contraptions.snbt"
-hash = "83e79f91afaeb952136153100b18853bafe5bfbbd350df5859eda9e9b62a41cb"
+hash = "4b2ba0d37f47ca8dd85ce5b10fed8447f7e4192c1d1dee096875b4877c3c588b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_kitchen.snbt"
-hash = "d7340e2436f31aaee336da1fe514f809998f8d67156591ad9f6e045a19694de9"
+hash = "3f57c3fcc97a098d019df6817856df93c21933fe691102b4ed5b21af18745667"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_production.snbt"
-hash = "48dfb4b6438393ab9eeca579780840be83f0875d229d48d06df8417ad30d151d"
+hash = "8ee76b6acf7158da191eef96ccfb07500f87e2329f52e7cbe9a48353cf5d5ca6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/decor.snbt"
-hash = "04e09e61ad457f5f385a93a4030af503b06558c6f25c107d1c2fb7c164ccf73c"
+hash = "bb879e95e378f89f8898c34161e2ece6dd33c845596a65195155446f64db317b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/family.snbt"
+hash = "77053816905d52e092be5cc8e0e93c449cbea34f043adc0b46ad3d88c6f24fe9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/farmers_delight.snbt"
-hash = "80558d413f63485e241b0cc7cf1e75499d970447ffd121772d30cd4176821930"
+hash = "4b18c7c12de7f502ef37b1afa359d976dc0af211a80cca67562526c77c9fabd2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/farming.snbt"
-hash = "9e5a136a4e6ad67cb558e368cfb62491b108cc9323a147cb167852cd98363ef3"
+hash = "5666ef5c0254f08e1948c72842a20451e0b8df484342d77fe0a26b0c41eff745"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/handy.snbt"
+hash = "b0fd7b0133ebae3ba4252e7f9898ae6cdb1b0e63b9964256504737423bd37173"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/herbal_brews.snbt"
-hash = "c409d6e9c8a83c828e624efeacd38db96b2f396803f007746bd06f913f770e21"
+hash = "c480794ed362832bb5eb4cba38408fa731343e2adb1cfcc3aedd14d9b96fe1c6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kitchen.snbt"
-hash = "4c4faeea52baaf5285bbf83e60502edec3f44b96783506dcbfbc593d62036da2"
+hash = "a74a26327594c16eea29a0369242ef2fe21cffaba89f7dcae066f1cdd76ee282"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/lootr.snbt"
-hash = "b710ff646621ec88bd458d8ccd8636ad258f53b6bd5c4a3895af1a40cdfb65df"
+hash = "12d4422fd590e4d050745e8564cefd9e82839a9373897a7510a542e07a22ae61"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/minecolonies_defence.snbt"
-hash = "08ccc29530151d30a3d4d4e25a398c798f7dfd8d43242ad917f310eddfc9349c"
+hash = "d960d0f25dfce43ef3efbb59eff326e3c3a5a73f2c5934524aa6b83a6b5c7ad8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/minecolonies_start.snbt"
-hash = "0412543eba73930986922036280d8cfc74f9ece427ad504389fe559695600758"
+hash = "d3695a459840b7c51ffe25e3f1e4d5631935db903e138fa6a44bc7623bcd85dc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/minecolonies_town.snbt"
-hash = "ea355863191bdd0c7f39f09de26ff33ea81b60abfce73445e58c8376449f4d38"
+hash = "a036bf9516040b3ec864181e7a06681866fbc386b85a3f5c9a970eef62790918"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/storage.snbt"
-hash = "9aa6165f626ed73a5340b25202ef9ce02e935acd35800ce55e22b1469737b07c"
+hash = "ecf5f012e39d28f35cb49a314589625ee9d6d9c8c78b9b81011bc734aa93a044"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/supplementaries.snbt"
-hash = "0f996f6581e1b365e1cdc52a97d950d36f73c3ab26b07119a6a4a087b44082c7"
+hash = "4d09d4a52a9557cb15fd4769193995e0dcfa10c4def0a18b6b08683e2e0d995c"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/trade.snbt"
+hash = "badf6a507b7b49d47a680f7a8719fe1eab9c4728f7608aa1e30daba500ffc08e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/travel.snbt"
-hash = "73c35363638cbe05cfda587b565d48f1bd585ddbfa073deabcd7d4e9d08128e0"
+hash = "d300458b6be2252ffae3a49e2c6099aba27bf4b92c4f2e5b9412771b1192f19a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/villages.snbt"
-hash = "1522abdf5358499d2df9e5327e4a5ce1a9105953c5c3d4414f7473069811db2a"
+hash = "aebc0b80ffa90e15e6c3d4b92c4ec0fca2fced49d2bbc55da56545d4164a2ced"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/warmth.snbt"
-hash = "f5147acc762ed16756f7a6f27cdd3d16e4aba11c7de975492111b0ba9db7f007"
+hash = "1d900917136e216c621df4e809136dfc5c327e39d05510efcc3d39eba9cf7191"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/welcome.snbt"
@@ -158,11 +174,11 @@ hash = "4a9dde4ddf4f0838aabc5cb086fb772683da1f3b36104147ea8e5dff54a8767d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/wildlife.snbt"
-hash = "4438aa3473a4df12ab86c09ec8252b60cf078968585cec325bb65a1cd4114da6"
+hash = "19e919e2cb9bbcc4edf882c70e5a8c86313e96e64a7e880018469bde61cb8d64"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/wine.snbt"
-hash = "814a0dc1a8c6342562a3b65f862b97b5aaca4d2033a9a2aa97bec62cb3a5dd55"
+hash = "04fa693f2d52d36b8f4ecab4ad2a4061db5ad39c99332c7241f0535c6ed68871"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -170,11 +186,11 @@ hash = "baa45686808fad90448052aee88020a366cfa92eb3e0dcf3e2996d5ffa032650"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "0ff493478e46b2bbe267576d8da74d226942eca3aba20b4645ff844fc885debe"
+hash = "2a5c03c571f589695529f92ec607e2529e92db08baf51e5a02e48d49093060d4"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "0ff493478e46b2bbe267576d8da74d226942eca3aba20b4645ff844fc885debe"
+hash = "2a5c03c571f589695529f92ec607e2529e92db08baf51e5a02e48d49093060d4"
 
 [[files]]
 file = "config/guardvillagers-common.toml"
@@ -190,7 +206,7 @@ hash = "aa20925498a12a858bcbbe7e887d8cabe85392a910a5c4567652a99de9da6c93"
 
 [[files]]
 file = "config/lightmanscurrency-common.txt"
-hash = "25a6e4f6033622e2ed561ecf415d03a1f7df00dd5fbfcedbee5fabbb9a34fa1c"
+hash = "fee6b05a0f3852e116704c89b542f3af547d2a1a284f35bfdf5722253ddf6009"
 
 [[files]]
 file = "config/mca.json"
@@ -198,7 +214,7 @@ hash = "39c9f1d4e912bec52126513b1b1fc070b10a4c081eb716fa6e71cd8b82935a39"
 
 [[files]]
 file = "config/meadowmark_core-common.toml"
-hash = "72be0effed4da318df8fa60ff88a893a6da6c15c5519e09bf4aaafd44204e0b6"
+hash = "8808a4ac93928b6c96e2075a2999d7a5af59d9fb598a4846d2b40e483338e4bc"
 
 [[files]]
 file = "config/minecolonies-server.toml"
@@ -1034,8 +1050,8 @@ hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
 metafile = true
 
 [[files]]
-file = "mods/meadowmark_core-0.21.0.jar"
-hash = "9fd41e098d95ed005a23c12327e73ce911a0ca0b8cadfa8bf7e489d9a8fb5335"
+file = "mods/meadowmark_core-0.22.0.jar"
+hash = "7b94ad6d60199641c66077dc080d115da40145a5b8b9a54fa28cb48726d02838"
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
