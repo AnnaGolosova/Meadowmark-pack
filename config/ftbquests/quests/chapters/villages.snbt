@@ -318,6 +318,35 @@
 			]
 		}
 		{
+			id: "443AF9EAF90F03CF"
+			rewards: [
+				{
+					count: 2
+					id: "288DFA3C05DAA115"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "39E0B6413EFF9F0E"
+					item: {
+						count: 1
+						id: "meadowmark_core:buyer_desk"
+					}
+					type: "item"
+				}
+			]
+			x: 7.20d
+			y: 2.70d
+			dependencies: [
+				"35E2372E0DC4A90C"
+			]
+		}
+		{
 			id: "1DFB17FC452CFBDF"
 			rewards: [
 				{

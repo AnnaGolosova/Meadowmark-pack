@@ -17,7 +17,7 @@ spawnRadiusMax = 40.0
 #If a trade's price is greater than this multiplier times the item's fair value, shoppers will refuse to buy it.
 # Default: 3.0
 # Range: 1.0 ~ 100.0
-overpriceMultiplier = 2.0
+overpriceMultiplier = 1.25
 #How often (in ticks) the background simulator runs simulated visits for shops in unloaded chunks.
 # Default: 1200
 # Range: > 100
