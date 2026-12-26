@@ -390,6 +390,31 @@
 			]
 		}
 		{
+			id: "32B5F68C240C4748"
+			rewards: [
+				{
+					count: 5
+					id: "483BCF02F7251185"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3FDA8D11BEE0D7DF"
+					type: "checkmark"
+				}
+			]
+			x: 3.60d
+			y: 2.70d
+			dependencies: [
+				"2A550F34956D9389"
+			]
+		}
+		{
 			id: "6ACB5C108FCF2BA6"
 			rewards: [
 				{

@@ -10,7 +10,7 @@ hash = "0edbdf3e5d9ccff08bb243363e68d3f72b4968258c9d9dfaf89f55c7ef8b7cc4"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "58d519fc64607e06680e778d87463272859d787188caaa58fddcebbc6f358091"
+hash = "a176a9058583bd1a3cb443f6d8fe67b7b766485a1a93abc9c40b4ea8717e4ab6"
 
 [[files]]
 file = "config/coldsweat/client.toml"
@@ -114,7 +114,7 @@ hash = "4b18c7c12de7f502ef37b1afa359d976dc0af211a80cca67562526c77c9fabd2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/farming.snbt"
-hash = "5666ef5c0254f08e1948c72842a20451e0b8df484342d77fe0a26b0c41eff745"
+hash = "09669114330a816832a2201b259b3762052864c7b15869f056c6eb647f82f9bb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/handy.snbt"
@@ -186,11 +186,11 @@ hash = "baa45686808fad90448052aee88020a366cfa92eb3e0dcf3e2996d5ffa032650"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "2a5c03c571f589695529f92ec607e2529e92db08baf51e5a02e48d49093060d4"
+hash = "b48b9aedb39c917d2af473399c3b4644dd9800f86a652d5b13b81a8d6427166b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "2a5c03c571f589695529f92ec607e2529e92db08baf51e5a02e48d49093060d4"
+hash = "b48b9aedb39c917d2af473399c3b4644dd9800f86a652d5b13b81a8d6427166b"
 
 [[files]]
 file = "config/guardvillagers-common.toml"
@@ -214,7 +214,7 @@ hash = "39c9f1d4e912bec52126513b1b1fc070b10a4c081eb716fa6e71cd8b82935a39"
 
 [[files]]
 file = "config/meadowmark_core-common.toml"
-hash = "8808a4ac93928b6c96e2075a2999d7a5af59d9fb598a4846d2b40e483338e4bc"
+hash = "abfb121514d69e7c305a1d837be4c8cf6e36c6d127860cd715d7d540037036c1"
 
 [[files]]
 file = "config/minecolonies-server.toml"
@@ -347,7 +347,7 @@ hash = "a30b08fbedd84ee57f8a76b12f9455b7f1b6b07447d3fdc759e2b4ba6d027c53"
 
 [[files]]
 file = "config/paxi/resourcepacks/meadowmark/assets/colonyautopilot/lang/ru_ru.json"
-hash = "160a1091eef3895fa0af9472b1e4c9bc0d2f8794a3c98da73c685ae3b301de4b"
+hash = "cc76437f8045b6fcb786650f45677e2ba7708c7acf6a6006d20d8f5f4887b4b5"
 
 [[files]]
 file = "config/paxi/resourcepacks/meadowmark/assets/countryroads/lang/ru_ru.json"
@@ -1050,8 +1050,8 @@ hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
 metafile = true
 
 [[files]]
-file = "mods/meadowmark_core-0.22.0.jar"
-hash = "7b94ad6d60199641c66077dc080d115da40145a5b8b9a54fa28cb48726d02838"
+file = "mods/meadowmark_core-0.23.0.jar"
+hash = "2d90d6790a23eb9b400d4ef0bbba5ecda384028663dc658853e7cad6ced1e1cc"
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
