@@ -10,7 +10,7 @@ hash = "0edbdf3e5d9ccff08bb243363e68d3f72b4968258c9d9dfaf89f55c7ef8b7cc4"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "405b2c2b623ec1ea4b47b78fc44df4bbec4896e97300799ccff02b2a5c5e7787"
+hash = "8399e62dcd1f422acb22667f73b1acfbbdea0a606c1b6e1d0786ee9819cbb1e8"
 
 [[files]]
 file = "config/coldsweat/client.toml"
@@ -214,7 +214,7 @@ hash = "39c9f1d4e912bec52126513b1b1fc070b10a4c081eb716fa6e71cd8b82935a39"
 
 [[files]]
 file = "config/meadowmark_core-common.toml"
-hash = "aff0361dc9f5cb8652b54199f756bf26544697490ab99ae08c9e8fdd3fab5d8d"
+hash = "c19902360da639de900b420db3bb16ac7cfbc09cb6061dc68bad6255e386b86f"
 
 [[files]]
 file = "config/minecolonies-server.toml"
@@ -403,7 +403,7 @@ hash = "7a524f39c089add6f8890cbb5813e5d1c57a32c6a3189bf4777df527057b27b7"
 
 [[files]]
 file = "config/paxi/resourcepacks/meadowmark/assets/mca/lang/ru_ru.json"
-hash = "6fd4107266d25b777438bbfce9c800647f643685ae778a661caeedbca4627fac"
+hash = "75fa4c8aad5835b909db324a598cf949f43da1efcdc75953709d2e07b35c0a66"
 
 [[files]]
 file = "config/paxi/resourcepacks/meadowmark/assets/mca/textures/buildings.png"
@@ -1078,8 +1078,8 @@ hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
 metafile = true
 
 [[files]]
-file = "mods/meadowmark_core-0.29.1.jar"
-hash = "28a48aadc218e8b19ef9adaec1b24e000318dc56685a244c384f0ae61ab5d3fd"
+file = "mods/meadowmark_core-0.30.0.jar"
+hash = "fdaf518e0a72cece64b10dc88f2869b34b5331b54228b52cd5d549118e92e37a"
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
