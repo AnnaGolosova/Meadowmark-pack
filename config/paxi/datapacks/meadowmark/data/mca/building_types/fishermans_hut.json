@@ -1,0 +1,11 @@
+{
+  "color": "ff4488ff",
+  "visible": true,
+  "priority": 2,
+  "blocks": {
+    "minecraft:barrel": 1,
+    "#minecraft:campfires": 1
+  },
+  "iconU": 0,
+  "iconV": 2
+}

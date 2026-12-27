@@ -1,0 +1,11 @@
+{
+  "color": "ffffcc66",
+  "visible": true,
+  "priority": 2,
+  "blocks": {
+    "minecraft:cake": 1,
+    "minecraft:smoker": 1
+  },
+  "iconU": 4,
+  "iconV": 0
+}

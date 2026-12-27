@@ -11,7 +11,7 @@
 	#On the server: turn away players whose pack version differs from packVersion below.
 	checkVersion = true
 	#Version of the Meadowmark pack, the same as `version` in pack/pack.toml (CI checks it).
-	packVersion = "0.30.0"
+	packVersion = "0.30.1"
 
 [crops]
 	#С9: crops grow only inside their temperature range, frost can kill them (see CropClimate).
@@ -456,6 +456,9 @@
 	#Every player becomes an officer of the director's colonies (Colony Autopilot builds only while an owner or
 	#officer is online). Officers cannot take money out of a director colony.
 	officers = true
+	#News of the director's colonies (buildings finished, claims grown, citizens, Colony Autopilot's milestones
+	#and reminders) reach only players standing inside that colony, not every officer on the server.
+	quietNews = true
 	#Each director colony gets a road to its nearest MCA village, laid a stretch a minute while someone plays
 	#(see market/Roads): dirt path on earth, gravel on sand, cobblestone on stone, planks over water; not in claims,
 	#colonies or villages.

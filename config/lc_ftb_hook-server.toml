@@ -107,7 +107,7 @@
 	#Default: 1000000 (= 100000 copper; Lightman's Currency: 1 netherite, Numismatics: 24 sun 3 crown 2 cog 2 sprocket).
 	# Default: 1000000
 	# Range: 0 ~ 9223372036854775807
-	forceLoadUpkeepPrice = 1000000
+	forceLoadUpkeepPrice = 200
 	#How often upkeep is charged, in real-time minutes
 	# Default: 5
 	# Range: 1 ~ 10080

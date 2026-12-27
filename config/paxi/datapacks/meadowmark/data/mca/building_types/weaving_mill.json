@@ -1,0 +1,10 @@
+{
+  "color": "ffdd88ff",
+  "visible": true,
+  "priority": 2,
+  "blocks": {
+    "minecraft:loom": 1
+  },
+  "iconU": 3,
+  "iconV": 2
+}

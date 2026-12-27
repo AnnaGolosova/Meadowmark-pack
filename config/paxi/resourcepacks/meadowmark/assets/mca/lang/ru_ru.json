@@ -277,10 +277,10 @@
   "buildingType.cartographer": "Картограф",
   "buildingType.fishermans_hut": "Рыбацкая хижина",
   "buildingType.fletcher": "Мастер по изготовлению луков",
-  "buildingType.leatherworker": "Кожевник",
+  "buildingType.leatherworker": "Кожевенная мастерская",
   "buildingType.bookkeeper": "Бухгалтер",
   "buildingType.mason": "Каменщик",
-  "buildingType.weaving_mill": "Ткацкая фабрика",
+  "buildingType.weaving_mill": "Ткацкая мастерская",
   "buildingType.toolsmith": "Мастер по изготовлению инструментов",
   "buildingType.weaponsmith": "Оружейник",
   "buildingType.blocked": "Доступ ограничен",
@@ -1209,5 +1209,10 @@
   "gui.blueprint.useAutomaticMainRoom.tooltip": "Пусть игра снова сама выберет главную комнату.",
   "blueprint.mainRoomAutomatic": "Игра будет выбирать главную комнату автоматически.",
   "gui.blueprint.roomInheritance.disable": "Отключить всё наследование",
-  "gui.blueprint.roomInheritance.disable.tooltip": "Комнаты этого здания перестанут передавать особые блоки (POI) главной комнате."
+  "gui.blueprint.roomInheritance.disable.tooltip": "Комнаты этого здания перестанут передавать особые блоки (POI) главной комнате.",
+  "buildingType.bakery.description": "Пекарь печёт хлеб из пшеницы деревни: около 15 буханок в день из 45 пшеницы и немного угля. Нужны торт и коптильня.",
+  "buildingType.butcher.description": "Мясник жарит свинину и говядину деревни: по 6 кусков в день из сырого мяса и немного угля. Нужны коптильня и разделочная доска.",
+  "buildingType.fishermans_hut.description": "Рыбак ловит и жарит треску: около 6 рыбин в день за немного угля. Нужны бочка и костёр.",
+  "buildingType.weaving_mill.description": "Ткачи дают деревне около 6 белой шерсти в день. Нужен ткацкий станок.",
+  "buildingType.leatherworker.description": "Кожевник выделывает около 3 кожи в день. Нужны два котла."
 }

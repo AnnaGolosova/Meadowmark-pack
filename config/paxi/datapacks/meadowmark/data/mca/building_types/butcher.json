@@ -1,0 +1,11 @@
+{
+  "color": "ffcc4444",
+  "visible": true,
+  "priority": 2,
+  "blocks": {
+    "minecraft:smoker": 1,
+    "farmersdelight:cutting_board": 1
+  },
+  "iconU": 1,
+  "iconV": 2
+}

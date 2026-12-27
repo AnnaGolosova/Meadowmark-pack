@@ -1,0 +1,10 @@
+{
+  "color": "ffaa7744",
+  "visible": true,
+  "priority": 2,
+  "blocks": {
+    "#minecraft:cauldrons": 2
+  },
+  "iconU": 2,
+  "iconV": 2
+}
