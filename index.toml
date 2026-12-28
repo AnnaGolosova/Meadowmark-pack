@@ -6,11 +6,11 @@ hash = "f1215fb152d3428f665ba524c2cdffcc8581029a9c6516919d9e82b5271ad531"
 
 [[files]]
 file = "config/advancementdisable.toml"
-hash = "0edbdf3e5d9ccff08bb243363e68d3f72b4968258c9d9dfaf89f55c7ef8b7cc4"
+hash = "89887c28e92fce1e67c885071addcc21d95f1cd8fcdcb7eccd6aade2e79f36c6"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "8399e62dcd1f422acb22667f73b1acfbbdea0a606c1b6e1d0786ee9819cbb1e8"
+hash = "b59428e33a0fb6250bc1c6e10b400b141d0f990353fda330efb4d59413125a99"
 
 [[files]]
 file = "config/coldsweat/client.toml"
@@ -214,7 +214,7 @@ hash = "39c9f1d4e912bec52126513b1b1fc070b10a4c081eb716fa6e71cd8b82935a39"
 
 [[files]]
 file = "config/meadowmark_core-common.toml"
-hash = "c19902360da639de900b420db3bb16ac7cfbc09cb6061dc68bad6255e386b86f"
+hash = "38e81eb982cd175b99d76f5c824b47b69a3e92b462e2551d9b7c1f2e031d57a9"
 
 [[files]]
 file = "config/minecolonies-server.toml"
@@ -648,8 +648,18 @@ hash = "a680f13dea4ffe89f04607877ea30ed670097500ca16ecbfaa72af8b4f547ea7"
 metafile = true
 
 [[files]]
+file = "mods/beautify-refoxed.pw.toml"
+hash = "d6848ba101d2d81b0f2cad168ffb3cf3115d114708de67bd0159ea5bdd1788e4"
+metafile = true
+
+[[files]]
 file = "mods/better-advanced-tooltips.pw.toml"
 hash = "03084ff4f74cedc1b8ac6c85a98842f75956fb4fa811d285d8ca7caa8d54da5d"
+metafile = true
+
+[[files]]
+file = "mods/better-animations-collection.pw.toml"
+hash = "a97e9879873319e5f6731e48b430544461a43974029c99b9702a3c8245c88a7d"
 metafile = true
 
 [[files]]
@@ -660,6 +670,11 @@ metafile = true
 [[files]]
 file = "mods/better-village.pw.toml"
 hash = "e86098eaa2e7d9ae6602787711615a5c6ec7ecddd3dc36acbd36c2532ee95757"
+metafile = true
+
+[[files]]
+file = "mods/bl4cks-sit.pw.toml"
+hash = "2cfa9768cc635d7ec8cbc0172e62db5ad0fc79117b927344d7f2484b78ebd7b7"
 metafile = true
 
 [[files]]
@@ -948,6 +963,11 @@ hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
 metafile = true
 
 [[files]]
+file = "mods/improved-village-placement.pw.toml"
+hash = "dd065ae60316b8d48d31d1a086b3bfd5ca4b858f33a70385782e87f4cd11cdeb"
+metafile = true
+
+[[files]]
 file = "mods/ingeniumapi.pw.toml"
 hash = "f90ec6622af5b4549f08935e6f19c9ad8aa19c36ca7b4ff073034c14eb268f32"
 metafile = true
@@ -1078,8 +1098,8 @@ hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
 metafile = true
 
 [[files]]
-file = "mods/meadowmark_core-0.30.0.jar"
-hash = "fdaf518e0a72cece64b10dc88f2869b34b5331b54228b52cd5d549118e92e37a"
+file = "mods/meadowmark_core-0.31.0.jar"
+hash = "b25a67ac2922e914669f348ef86f17a0ce86dc596536a4495420e4cbfe995d84"
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
@@ -1109,6 +1129,11 @@ metafile = true
 [[files]]
 file = "mods/moonlight.pw.toml"
 hash = "bfd585d193a73549fd3276833f477a2405a2da45c8764f9ca38c6d3bc65a6b79"
+metafile = true
+
+[[files]]
+file = "mods/more-villagers-re-employed.pw.toml"
+hash = "f644b1183b596fc1c33eb0e9c6f80918e82d86191e9e99d36ad569a019e08ff2"
 metafile = true
 
 [[files]]
@@ -1194,6 +1219,11 @@ metafile = true
 [[files]]
 file = "mods/puzzles-lib.pw.toml"
 hash = "d465abcc806c0d4fdeefb6a5e774cca4fff0ffd27d7c75954ab4688f4c9eaf05"
+metafile = true
+
+[[files]]
+file = "mods/repeatable-trial-vaults.pw.toml"
+hash = "3d3a587878a644531bd912305ad0d58ce582d957c085544f5d4dd0703a5f3a0a"
 metafile = true
 
 [[files]]
@@ -1342,6 +1372,11 @@ hash = "fbc5dd20b9be04ba6d851cff4308a81e3f9c5b6ecb8a22653dc9af536f691465"
 metafile = true
 
 [[files]]
+file = "mods/stylecolonies.pw.toml"
+hash = "f04f42b37c442cb9eaa46bb6f3577b6409c052cfb1b29d534b07aed88278fcbd"
+metafile = true
+
+[[files]]
 file = "mods/supermartijn642s-config-lib.pw.toml"
 hash = "62bd7012826fdcccf17a089055be67f87fb7335c88e73efc52bc9e51a1bf3188"
 metafile = true
@@ -1394,6 +1429,11 @@ metafile = true
 [[files]]
 file = "mods/via-romana.pw.toml"
 hash = "9e26a9936491607f08239c18d8d41327172a401ae70dbce5c5277573f9c05be2"
+metafile = true
+
+[[files]]
+file = "mods/villagerapi.pw.toml"
+hash = "beec603460df83423f74ab26304b9f4163f1548679b9146e7504933ba939a4de"
 metafile = true
 
 [[files]]
