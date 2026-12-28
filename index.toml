@@ -10,7 +10,7 @@ hash = "89887c28e92fce1e67c885071addcc21d95f1cd8fcdcb7eccd6aade2e79f36c6"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "b59428e33a0fb6250bc1c6e10b400b141d0f990353fda330efb4d59413125a99"
+hash = "91c85938fcb486e489e3c8df86e1abb2504f6d24f9be1b5a1ee12196260387e5"
 
 [[files]]
 file = "config/coldsweat/client.toml"
@@ -214,7 +214,7 @@ hash = "39c9f1d4e912bec52126513b1b1fc070b10a4c081eb716fa6e71cd8b82935a39"
 
 [[files]]
 file = "config/meadowmark_core-common.toml"
-hash = "38e81eb982cd175b99d76f5c824b47b69a3e92b462e2551d9b7c1f2e031d57a9"
+hash = "409d4152cddf0bd98b01112811b2a2302f4757ec1f1dd7883d75506dda91a474"
 
 [[files]]
 file = "config/minecolonies-server.toml"
@@ -1098,8 +1098,8 @@ hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
 metafile = true
 
 [[files]]
-file = "mods/meadowmark_core-0.31.0.jar"
-hash = "b25a67ac2922e914669f348ef86f17a0ce86dc596536a4495420e4cbfe995d84"
+file = "mods/meadowmark_core-0.32.0.jar"
+hash = "4a50fce0cb5005e8beedbedee0db675c1cf954bba7c296b1e5b5a6ef3ac4aff7"
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
