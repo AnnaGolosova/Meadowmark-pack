@@ -1,0 +1,8 @@
+{
+  "com.minecolonies.coremod.setting.minecolonies:stewing_amount": "Попытки сварить рагу:",
+  "com.minecolonies.coremod.setting.minecolonies:retreat": "Отступать при ранении:",
+  "com.minecolonies.coremod.setting.minecolonies:closeportal": "Закрыть портал за собой:",
+  "com.minecolonies.coremod.setting.minecolonies:patrolinterval": "Интервал патруля (мин):",
+  "com.minecolonies.coremod.setting.minecolonies:dynamictreeharvestsize": "Радиус динам. деревьев:",
+  "com.minecolonies.coremod.setting.minecolonies:warehousemin": "Мин. запас на складе:"
+}

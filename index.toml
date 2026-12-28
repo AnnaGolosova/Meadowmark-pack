@@ -10,7 +10,7 @@ hash = "89887c28e92fce1e67c885071addcc21d95f1cd8fcdcb7eccd6aade2e79f36c6"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "91c85938fcb486e489e3c8df86e1abb2504f6d24f9be1b5a1ee12196260387e5"
+hash = "300503bad2389d7a403f6b08c15461052faf6f5b3ec9e27c96f71019e0469ef9"
 
 [[files]]
 file = "config/coldsweat/client.toml"
@@ -214,7 +214,7 @@ hash = "39c9f1d4e912bec52126513b1b1fc070b10a4c081eb716fa6e71cd8b82935a39"
 
 [[files]]
 file = "config/meadowmark_core-common.toml"
-hash = "409d4152cddf0bd98b01112811b2a2302f4757ec1f1dd7883d75506dda91a474"
+hash = "b810831b1b1a98ed44919fe22cf9297d1fffb34e827191e48f012c497f41f05f"
 
 [[files]]
 file = "config/minecolonies-server.toml"
@@ -428,6 +428,10 @@ hash = "76f7052f3755f5ad30f67fb578727268d3c3a67ee4a966ffdaf508a218855bd5"
 [[files]]
 file = "config/paxi/resourcepacks/meadowmark/assets/mca_dialogue_relaxed/lang/ru_ru.json"
 hash = "262286feff7068a423aea2d1a6ee55108b6b2dac09de68bb62cb49a27a83e27f"
+
+[[files]]
+file = "config/paxi/resourcepacks/meadowmark/assets/minecolonies/lang/ru_ru.json"
+hash = "1c107c40d7bb39ad2453844e9c42734deda9cd55c486d60b483b0d5cfc66b700"
 
 [[files]]
 file = "config/paxi/resourcepacks/meadowmark/assets/minecraft/optifine/emissive.properties"
@@ -1098,8 +1102,8 @@ hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
 metafile = true
 
 [[files]]
-file = "mods/meadowmark_core-0.32.0.jar"
-hash = "4a50fce0cb5005e8beedbedee0db675c1cf954bba7c296b1e5b5a6ef3ac4aff7"
+file = "mods/meadowmark_core-0.32.1.jar"
+hash = "958d4d1840920698f01627d4fef244fe5c8e965f1ee203eafbe49a082b92b3ab"
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
