@@ -1,0 +1,18 @@
+name = "Foxy shader"
+filename = "Foxy-shader-1.5.1-beta.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/r0nZtcNz/versions/D4GRCu1K/Foxy-shader-1.5.1-beta.zip"
+hash-format = "sha512"
+hash = "59f66f96f66b4ef658d6f767463fe77126489f11fee25d4545bde9d731d627acb76a1200dfd81c5c4ffb53b5fd9d4bf7450a02f249dacd794df535049c57ed87"
+
+[update]
+[update.modrinth]
+mod-id = "r0nZtcNz"
+version = "D4GRCu1K"
+
+[option]
+optional = true
+default = false
+description = "Трассировка лучей: набор шейдеров Foxy shader. Нужна видеокарта уровня RTX 3060. Включается в настройках лаунчера."

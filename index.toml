@@ -10,7 +10,7 @@ hash = "89887c28e92fce1e67c885071addcc21d95f1cd8fcdcb7eccd6aade2e79f36c6"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "fa48cd3adb6ac72b18d08a7722bccbffb67ea75271b4169068cdd8dc0234227a"
+hash = "dc9198a54578474d4b6f1f8486407f0bdc2428a9d8ac58a1b0d04cee59a42918"
 
 [[files]]
 file = "config/coldsweat/client.toml"
@@ -214,7 +214,7 @@ hash = "39c9f1d4e912bec52126513b1b1fc070b10a4c081eb716fa6e71cd8b82935a39"
 
 [[files]]
 file = "config/meadowmark_core-common.toml"
-hash = "e31f6eb6f90ab7e3a3d08598e99f199e6d9f22cb9aa9b9da165a64c63e10b6cd"
+hash = "d1851c6daaee9887a1e999abdc01f30ad398203f520d5561339e661cbc443c1c"
 
 [[files]]
 file = "config/minecolonies-server.toml"
@@ -1386,6 +1386,11 @@ hash = "f04f42b37c442cb9eaa46bb6f3577b6409c052cfb1b29d534b07aed88278fcbd"
 metafile = true
 
 [[files]]
+file = "mods/super-resolution.pw.toml"
+hash = "ed97c215bfbd79d41ed67c38f5c569c5f8e2e1f7c1660bc96851bb969c91b48d"
+metafile = true
+
+[[files]]
 file = "mods/supermartijn642s-config-lib.pw.toml"
 hash = "62bd7012826fdcccf17a089055be67f87fb7335c88e73efc52bc9e51a1bf3188"
 metafile = true
@@ -1482,4 +1487,9 @@ hash = "3d9b24e054064a34a0ecc93e47c9122d0baeb852b5a3de835384a34fce07fb9b"
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
 hash = "a61b5c0effaec6e4ce935e6bb2966ddf6f530ba807aecd1512375f74bd5324c0"
+metafile = true
+
+[[files]]
+file = "shaderpacks/foxyshader.pw.toml"
+hash = "3d2b34b6d78a4596b88168d6c41d167b3de9af762cbba0b92522453608cdc9f4"
 metafile = true

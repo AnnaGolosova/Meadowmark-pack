@@ -1,0 +1,18 @@
+name = "Super Resolution"
+filename = "super_resolution-neoforge-1.21..1.21.1-0.9.3-alpha.2-opengl.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "fdf5f735cc1645372cb1aa6c2048d9d1efba731e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10270185
+project-id = 1461023
+
+[option]
+optional = true
+default = false
+description = "DLSS (Super Resolution): нужна видеокарта NVIDIA RTX. Включается в настройках лаунчера."
