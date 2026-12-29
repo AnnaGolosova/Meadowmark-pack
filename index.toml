@@ -10,7 +10,7 @@ hash = "89887c28e92fce1e67c885071addcc21d95f1cd8fcdcb7eccd6aade2e79f36c6"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "300503bad2389d7a403f6b08c15461052faf6f5b3ec9e27c96f71019e0469ef9"
+hash = "fa48cd3adb6ac72b18d08a7722bccbffb67ea75271b4169068cdd8dc0234227a"
 
 [[files]]
 file = "config/coldsweat/client.toml"
@@ -214,7 +214,7 @@ hash = "39c9f1d4e912bec52126513b1b1fc070b10a4c081eb716fa6e71cd8b82935a39"
 
 [[files]]
 file = "config/meadowmark_core-common.toml"
-hash = "b810831b1b1a98ed44919fe22cf9297d1fffb34e827191e48f012c497f41f05f"
+hash = "e31f6eb6f90ab7e3a3d08598e99f199e6d9f22cb9aa9b9da165a64c63e10b6cd"
 
 [[files]]
 file = "config/minecolonies-server.toml"
@@ -982,6 +982,11 @@ hash = "ab503e89461dff879ee793253e173625b6ab868f570a371323ef725e567cf5ea"
 metafile = true
 
 [[files]]
+file = "mods/iris.pw.toml"
+hash = "01acc19445a17f05b6001504d0ea38b945783b9354e40bd0f7fa22c10cdf2b10"
+metafile = true
+
+[[files]]
 file = "mods/iron-chests.pw.toml"
 hash = "dece537517d18acee6cb2d7078200f0476b5d7e2424676d1b290994fd40b2b48"
 metafile = true
@@ -1473,3 +1478,8 @@ metafile = true
 [[files]]
 file = "server-icon.png"
 hash = "3d9b24e054064a34a0ecc93e47c9122d0baeb852b5a3de835384a34fce07fb9b"
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+hash = "a61b5c0effaec6e4ce935e6bb2966ddf6f530ba807aecd1512375f74bd5324c0"
+metafile = true
