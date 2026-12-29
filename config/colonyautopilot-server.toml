@@ -219,7 +219,7 @@
 	#for builders, a sane fill block for the miner, the cowhand's milkings and stews a day raised to
 	#two a hut level, at least 2). An apiary with no flower on its list keeps your
 	#Breeding switch. Off: the huts keep whatever you set.
-	keepSettings = true
+	keepSettings = false
 	#Tend the fisher's pond and the farmer's fields on every grounds patrol (about every 30 seconds
 	#of game time: re-water, re-rim, clear what fell in, thaw). Off: the patrol writes no more blocks
 	#there. A pond or field is still dug or laid when its hut is completed, and a pond that is GONE

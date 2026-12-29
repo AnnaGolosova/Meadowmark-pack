@@ -10,7 +10,7 @@ hash = "89887c28e92fce1e67c885071addcc21d95f1cd8fcdcb7eccd6aade2e79f36c6"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "dc9198a54578474d4b6f1f8486407f0bdc2428a9d8ac58a1b0d04cee59a42918"
+hash = "fbeeba72d7a23b4b4a323b2f10f3c218e6e599fc8bd7b0b6bc8833967bea6756"
 
 [[files]]
 file = "config/coldsweat/client.toml"
@@ -26,7 +26,7 @@ hash = "cf358b2b159a491e55db1e02b55aad8cde63c48b1969733eec029db8cc894aef"
 
 [[files]]
 file = "config/colonyautopilot-server.toml"
-hash = "28051206d6d400b4ab4c8b9aafcbaa30e1553f70d54e29186c9b4964f51abffe"
+hash = "cdc473ba0ac20c968fb8abc3b1b46cb04d2e237136ae48f7ad825ef85d2fde8d"
 
 [[files]]
 file = "config/customwindowtitle-client.toml"
@@ -214,7 +214,7 @@ hash = "39c9f1d4e912bec52126513b1b1fc070b10a4c081eb716fa6e71cd8b82935a39"
 
 [[files]]
 file = "config/meadowmark_core-common.toml"
-hash = "d1851c6daaee9887a1e999abdc01f30ad398203f520d5561339e661cbc443c1c"
+hash = "88c85bdf4894a4f587690fc7363befe52ccb62597056f846547f2d317efade54"
 
 [[files]]
 file = "config/minecolonies-server.toml"
@@ -552,6 +552,10 @@ hash = "721b7e5b204e5bf28c2a4c45e5e2da8e0767071fb0600e9834a218bdd3d66f12"
 [[files]]
 file = "config/shoppers-common.toml"
 hash = "cd81daee4cd1e22cf32b102d051a37097e3c051dab1f6c552dfb0854b365dd57"
+
+[[files]]
+file = "config/structurize-client.toml"
+hash = "9d5dd42ebdd4ab5ca248c1658eb4c4fac6526384382162262e52343888867fc8"
 
 [[files]]
 file = "config/via_romana.json"
@@ -1107,8 +1111,8 @@ hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
 metafile = true
 
 [[files]]
-file = "mods/meadowmark_core-0.32.1.jar"
-hash = "958d4d1840920698f01627d4fef244fe5c8e965f1ee203eafbe49a082b92b3ab"
+file = "mods/meadowmark_core-0.33.0.jar"
+hash = "a329ce4fd8c2507f778facc9af96ceff986ff780ab78c252eff6b373efb701d4"
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"

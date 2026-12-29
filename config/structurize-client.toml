@@ -1,0 +1,12 @@
+#Blueprint previews without the placeholder cubes: "any block" is not drawn, "solid" and "fluid" are drawn as the block
+#they stand for. With ray tracing (Foxy shader) the cubes turned white or into mirrors and hid the building.
+[blueprint]
+	[blueprint.renderer]
+		render_placeholders_nice = true
+		share_previews = false
+		see_shared_previews = false
+		light_level = 15
+		transparency = -1.0
+
+[gameplay]
+	scan_tool_scrolling = false
