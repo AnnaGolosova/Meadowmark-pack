@@ -10,7 +10,7 @@ hash = "89887c28e92fce1e67c885071addcc21d95f1cd8fcdcb7eccd6aade2e79f36c6"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "d48be41fa8549d9fc9753d506b1b3c62b1b12694848742446087f3e12513127f"
+hash = "7f50f8c194a60acea21df079fc210cc41b1bbae1c7ab563d4b8fb9591dd5bcc8"
 
 [[files]]
 file = "config/coldsweat/client.toml"
@@ -214,7 +214,7 @@ hash = "39c9f1d4e912bec52126513b1b1fc070b10a4c081eb716fa6e71cd8b82935a39"
 
 [[files]]
 file = "config/meadowmark_core-common.toml"
-hash = "af228a44a1a5e327b09a156ecd68ce841a00336008d2237837027e6c6ae37744"
+hash = "1707425e80d887c9a5c7ee1ec85133e0f4e2de42eaab546ea87429ae3457670b"
 
 [[files]]
 file = "config/minecolonies-server.toml"
@@ -227,6 +227,10 @@ hash = "64df7050d99ac58f06fff6fdbae38188e27cc6c43d2daac082224235300c43a8"
 [[files]]
 file = "config/particlerain/config.json"
 hash = "7268a7423ba5595317466ad84d8b3332d68ec84ec0c6bbe70f30ae595651e21d"
+
+[[files]]
+file = "config/paxi/datapacks/meadowmark/data/c/tags/item/foods/cabbage.json"
+hash = "780fe1ded7936b6985e29a56ea989566b6632a1e1be1124a7b93b9a61fd7fd6f"
 
 [[files]]
 file = "config/paxi/datapacks/meadowmark/data/mca/building_types/bakery.json"
@@ -570,12 +574,20 @@ file = "kubejs/client_scripts/meadowmark_troughs.js"
 hash = "46fd57fef19d7a4c119d39373b9cadacb03a80ee13f9e7cc057d4b027512d20b"
 
 [[files]]
+file = "kubejs/server_scripts/meadowmark_grain_dough.js"
+hash = "fd6f2b844ca397fccd32f1033a5ddc8e1b0bb49226d26374d1b9d069f6b018d7"
+
+[[files]]
 file = "kubejs/server_scripts/meadowmark_iron_chests.js"
 hash = "dc52bb0fa88d9ffc768216d97176f5dc44a6e08dff01fb1571535d3af2f293dd"
 
 [[files]]
 file = "kubejs/server_scripts/meadowmark_item_cleanup.js"
 hash = "d54dc609a58e70bf60e8fde66ef043cbd5baf3bca7976fe7e4b0d0923371f5fb"
+
+[[files]]
+file = "kubejs/server_scripts/meadowmark_leafy_greens.js"
+hash = "f6bc1bc8f08446a5e06bf9b10593dfb4df530a5b9a5869a17785c968facc95d9"
 
 [[files]]
 file = "kubejs/server_scripts/meadowmark_spawn_safety.js"
@@ -1111,8 +1123,8 @@ hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
 metafile = true
 
 [[files]]
-file = "mods/meadowmark_core-0.34.0.jar"
-hash = "7a5b990daefa29c4d62655d9782eede844107aae1d0446a987a2c372128aa5c3"
+file = "mods/meadowmark_core-0.35.0.jar"
+hash = "24796db79f8a89f05dd0d7d42923c058d2b0bb1a4b456be02108ddc953d43359"
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"

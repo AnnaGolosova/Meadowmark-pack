@@ -11,7 +11,7 @@
 	#On the server: turn away players whose pack version differs from packVersion below.
 	checkVersion = true
 	#Version of the Meadowmark pack, the same as `version` in pack/pack.toml (CI checks it).
-	packVersion = "0.37.0"
+	packVersion = "0.38.0"
 
 [crops]
 	#С9: crops grow only inside their temperature range, frost can kill them (see CropClimate).
@@ -381,7 +381,8 @@
 	#(see PetProtection).
 	protectPets = true
 	#The owner and the officers of a colony cannot hurt its guards or their horses, so the guards do not strike
-	#back (see colony/GuardProtection).
+	#back (see colony/GuardProtection). The same for iron golems there and in the villages where the player
+	#has [villages] shareHearts hearts.
 	protectGuards = true
 	#Using an item frame with an item on a chest, barrel or other storage opens the storage; sneak to turn
 	#the frame (see FrameClickThrough).
