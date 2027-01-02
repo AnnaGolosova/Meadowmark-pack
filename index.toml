@@ -10,7 +10,7 @@ hash = "89887c28e92fce1e67c885071addcc21d95f1cd8fcdcb7eccd6aade2e79f36c6"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "be39db01a95cd79f615f2c4871c3115641da5d090e958673b76c3235f4ecde9e"
+hash = "fb43891a3168bc9f23705244771bbcc75d164c1c5691d4f66135a8000db096ab"
 
 [[files]]
 file = "config/coldsweat/client.toml"
@@ -186,11 +186,11 @@ hash = "baa45686808fad90448052aee88020a366cfa92eb3e0dcf3e2996d5ffa032650"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "dd651c33de9aa6e54a5568884923b5c189a2ffad5e116939203c2808599a4383"
+hash = "0ce8f686eb3c5238a4e20a6b99d2efbd9a58abab6e2887375504fcfdbc73fc48"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "dd651c33de9aa6e54a5568884923b5c189a2ffad5e116939203c2808599a4383"
+hash = "0ce8f686eb3c5238a4e20a6b99d2efbd9a58abab6e2887375504fcfdbc73fc48"
 
 [[files]]
 file = "config/guardvillagers-common.toml"
@@ -214,7 +214,7 @@ hash = "39c9f1d4e912bec52126513b1b1fc070b10a4c081eb716fa6e71cd8b82935a39"
 
 [[files]]
 file = "config/meadowmark_core-common.toml"
-hash = "f8a5d3a39985b4f0dc48aa12c3e8427aa8298bbdf270f62f7ff331b8dbfef2e5"
+hash = "ab742a0d0bc5ac60f26db69cdd5ab2333c5242a27e5a51f018566d378c09c2f9"
 
 [[files]]
 file = "config/minecolonies-server.toml"
@@ -223,6 +223,10 @@ hash = "94575bb30b60ddaf4e2dac20f5c45951722439a95554bc999b05fc87e78906f0"
 [[files]]
 file = "config/moreculling.toml"
 hash = "64df7050d99ac58f06fff6fdbae38188e27cc6c43d2daac082224235300c43a8"
+
+[[files]]
+file = "config/openpartiesandclaims-server.toml"
+hash = "4e63ddde0520357f69cde5b49fdc09329a88425c3c47d01fa2349a068f831fec"
 
 [[files]]
 file = "config/particlerain/config.json"
@@ -523,7 +527,7 @@ hash = "82249d46e5b453cd7b29e5b5a0e5f2bb47e86eaf5dd0296546c10e8f37520650"
 
 [[files]]
 file = "config/paxi/resourcepacks/meadowmark/assets/openpartiesandclaims/lang/ru_ru.json"
-hash = "50a61195b4599f0927283842a99b234d72f0cc50da27c930b04ac7a5f51641c2"
+hash = "f6ff661cde9abf90072fcd75852f1369241608d42d3ebdb7ab75f78165c75b21"
 
 [[files]]
 file = "config/paxi/resourcepacks/meadowmark/assets/shippy_ships/lang/ru_ru.json"
@@ -1123,8 +1127,8 @@ hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
 metafile = true
 
 [[files]]
-file = "mods/meadowmark_core-0.36.0.jar"
-hash = "00a66bfa5a6aedf15804a75a240300085290add55105ae8a79fbe750bb2ade57"
+file = "mods/meadowmark_core-0.39.0.jar"
+hash = "8b2af59424f710ffdf49ee81ddd7dfb6cf3f01961036102eabdf1cfb89a207c7"
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"

@@ -777,5 +777,5 @@
   "gui.xaero_parties_rename_defaulted": "На этом сервере название группы нельзя изменить в настройках игрока!",
   "gui.xaero_parties_rename_not_admin": "Чтобы изменить название группы, нужен ранг в группе не ниже ADMIN.",
   "gui.xaero_parties_rename_success": "%1$s переименовывает группу в %2$s!",
-  "gui.xaero_pac_key_open_party_screen": "Открыть экран группы"
+  "gui.xaero_pac_key_open_party_screen": "Открыть «Мою команду»"
 }

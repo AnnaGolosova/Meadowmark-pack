@@ -11,7 +11,7 @@
 	#On the server: turn away players whose pack version differs from packVersion below.
 	checkVersion = true
 	#Version of the Meadowmark pack, the same as `version` in pack/pack.toml (CI checks it).
-	packVersion = "0.39.0"
+	packVersion = "0.40.0"
 
 [crops]
 	#С9: crops grow only inside their temperature range, frost can kill them (see CropClimate).
@@ -67,7 +67,7 @@
 	# Default: 10
 	# Range: 0 ~ 100
 	hardKeepingPenalty = 10
-	#Players of the owner's Open Parties and Claims party count as co-owners of its farm animals: they may tend
+	#Players of the owner's group (FTB Teams team or Open Parties and Claims party) count as co-owners of its farm animals: they may tend
 	#them and keep a pregnancy going while online, as if added with the farm ledger (see AnimalCarePartyMixin).
 	partyCoOwners = true
 	#A sick domesticated animal sneezes green particles every 3 seconds (see AnimalLife).
@@ -100,6 +100,9 @@
 	# Default: 10
 	# Range: 1 ~ 64
 	animalsPerTrough = 10
+	#A herder moves a trough standing beside his pen's outer fence, where animals jump over the fence from it,
+	#to the middle of the pen.
+	moveTroughs = true
 	#Seeds Colony Autopilot may give a new colony field besides wheat, potato, carrot and beetroot.
 	crops = ["farmersdelight:cabbage_seeds", "farmersdelight:onion", "farmersdelight:tomato_seeds", "farm_and_charm:oat_seeds", "farm_and_charm:barley_seeds", "farm_and_charm:lettuce_seeds", "farm_and_charm:strawberry_seeds", "farm_and_charm:kernels"]
 	#Share of a colony's fields (0..1) Colony Autopilot sows with the crops above, the least grown first.
@@ -387,6 +390,9 @@
 	#Players of one Open Parties and Claims party or one FTB Teams team cannot hurt each other until both turn
 	#PvP on with /meadowmark pvp (see PartyPeace).
 	protectParty = true
+	#Players use only "My team" of FTB Teams: /oparties of Open Parties and Claims is left to operators, and that
+	#mod's party window, its key and the party part of its menu lead to "My team" (see OldParties).
+	oneGroup = true
 	#Using an item frame with an item on a chest, barrel or other storage opens the storage; sneak to turn
 	#the frame (see FrameClickThrough).
 	frameClickThrough = true
